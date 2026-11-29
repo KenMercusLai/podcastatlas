@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "b"
-wiki_total_pages: 14931
+wiki_total_pages: 14937
 wiki_pages:
   - key: "BecauseSong"
     title: "\"Because\" / Beatles Song"
@@ -1478,6 +1478,9 @@ wiki_pages:
   - key: "Bump"
     title: "Bump"
     url: "/wiki/entities/bump/"
+  - key: "BureauOfIndustryAndSecurity"
+    title: "Bureau of Industry and Security / BIS"
+    url: "/wiki/entities/bureauofindustryandsecurity/"
   - key: "BureauOfLaborStatistics"
     title: "Bureau of Labor Statistics"
     url: "/wiki/entities/bureauoflaborstatistics/"

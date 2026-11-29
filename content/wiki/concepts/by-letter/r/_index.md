@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "r"
-wiki_total_pages: 11867
+wiki_total_pages: 11872
 wiki_pages:
   - key: "RabiesExposurePostExposureCare"
     title: "Rabies Exposure and Post-Exposure Care / 狂犬病暴露与暴露后处置"
@@ -662,6 +662,9 @@ wiki_pages:
   - key: "RemoteCardiacMonitoringAndWarning"
     title: "Remote Cardiac Monitoring and Warning / 远程心脏监测与预警"
     url: "/wiki/concepts/remotecardiacmonitoringandwarning/"
+  - key: "RemoteComputeExportControls"
+    title: "Remote Compute Export Controls / 境外远程算力管制"
+    url: "/wiki/concepts/remotecomputeexportcontrols/"
   - key: "RemoteReportingPresence"
     title: "Remote Reporting Presence / 远程采访现场感"
     url: "/wiki/concepts/remotereportingpresence/"

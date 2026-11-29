@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](sources/3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493.md) — 晚点聊从美国对外投资、境外算力和晶圆代工三条管制线，分析中国科技公司的融资、架构、供应链与资本应对。
 - [黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？](sources/9522787e0b45-9522787e0b45.md) — 科技乱炖连接英伟达治理与融资、持续智能体成本、模型工具选择，以及AI短剧剪辑、平台闭环和出海实践，并保留传闻与亲历的证据边界。
 - [CAN AI PRESERVE HUMAN EXPERTISE BEFORE IT DISAPPEARS | DREW HARRIS & DR. ALAN KADISH | SHEKHAR NATARAJAN](sources/default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036.md) — Tomorrow Today on named digital expert representation, contextual questioning, human escalation, institutional knowledge transfer, and unresolved labor and capability risks.
 - [The economics of podcasting and NPR+](sources/the-economics-of-podcasting-and-npr-plus.md) — Planet Money explains NPR+'s bundle, public-radio revenue allocation, direct-versus-Apple enrollment, churn, advertising, and supporter relationship.
@@ -5451,6 +5452,12 @@ This file is maintained by the LLM. Updated on every ingest.
 - [697. Whose Game Are You Playing?](sources/default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825-default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825.md) — Freakonomics Radio conversation on voluntary game constraints, playfulness, metric value capture, and preserving plural values alongside useful measurement.
 
 ## Entities
+- [刘夏益 / Liu Xiayi](entities/LiuXiayi.md) — 汉坤合伙人，从法律实务解释美国对外投资、算力、代工与跨境科技管制。
+- [熊伟铭 / Xiong Weiming](entities/XiongWeiming.md) — Argo Venture Partners联合创始人，从投资视角分析中国科技创业的结构、资本与市场选择。
+- [汉坤律师事务所 / Han Kun Law Offices](entities/HanKunLawOffices.md) — 刘夏益在本期节目中的律所 affiliation 与跨境科技法律实务背景。
+- [Argo Venture Partners](entities/ArgoVenturePartners.md) — 熊伟铭在本期节目中的风险投资机构 affiliation。
+- [COINS Act](entities/COINSAct.md) — 节目所述把美国对华敏感科技投资限制上升至立法层级的框架。
+- [Bureau of Industry and Security / BIS](entities/BureauOfIndustryAndSecurity.md) — 美国商务部下负责芯片、境外算力与代工出口管制的机构。
 - [Apex Replicate](entities/ApexReplicate.md) — AI platform presented as creating named digital expert protégés for marketplace access and enterprise knowledge retention.
 - [Drew Harris](entities/DrewHarris.md) — Apex Replicate representative connecting instructional design, expert interviewing, and AI supervision.
 - [Alan Kadish](entities/AlanKadish.md) — Apex Replicate representative focused on expert access, enterprise retention, escalation, and worker development.
@@ -20488,6 +20495,11 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Jin Xing (So-Young) / 金星（新氧）](entities/JinXingSoYoung.md) — 新氧创始人兼CEO，以供给端控制、长期复购和资本纪律解释公司的二次创业。
 
 ## Concepts
+- [U.S. Outbound Investment Controls / 美国对外投资管制](concepts/USOutboundInvestmentControls.md) — 限制美国资本、决策参与及非资金资源支持特定境外敏感科技活动的制度。
+- [Remote Compute Export Controls / 境外远程算力管制](concepts/RemoteComputeExportControls.md) — 将先进芯片管制延伸至第三国数据中心远程算力访问与最终用户核验的机制。
+- [Semiconductor Foundry Customer Verification / 晶圆代工客户核验](concepts/SemiconductorFoundryCustomerVerification.md) — 晶圆厂在制造或交付前核验客户、最终用途、产品分类与许可的合规门槛。
+- [Cross-Border Tech Startup Structuring / 跨境科技创业架构](concepts/CrossBorderTechStartupStructuring.md) — 从创业初期统一市场、主体、控制、资本、技术、算力、制造与本地运营的设计。
+- [State-Directed Hard-Tech Capital / 国家导向硬科技资本](concepts/StateDirectedHardTechCapital.md) — 面向前沿科技和国产替代配置政府、产业与政策协同型长期资本的模式。
 - [Digital Protégé](concepts/DigitalProtege.md) — Named-expert AI interface combining contextual dialogue, knowledge-boundary disclosure, and human escalation.
 - [Socratic Expert Dialogue](concepts/SocraticExpertDialogue.md) — AI interaction pattern that asks targeted contextual questions before offering bounded advice.
 - [Podcast Subscription Bundling](concepts/PodcastSubscriptionBundling.md) — Consolidation of show-level paid offers into a network bundle with shared benefits, infrastructure, and funding.

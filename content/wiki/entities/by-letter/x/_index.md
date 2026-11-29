@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "x"
-wiki_total_pages: 14931
+wiki_total_pages: 14937
 wiki_pages:
   - key: "XFold6"
     title: "vivo X Fold6"
@@ -626,6 +626,9 @@ wiki_pages:
   - key: "XiangshanShrine"
     title: "湘山祠 / Xiangshan Shrine"
     url: "/wiki/entities/xiangshanshrine/"
+  - key: "XiongWeiming"
+    title: "熊伟铭 / Xiong Weiming"
+    url: "/wiki/entities/xiongweiming/"
   - key: "Xuanzang"
     title: "玄奘"
     url: "/wiki/entities/xuanzang/"

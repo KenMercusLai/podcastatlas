@@ -44256,3 +44256,19 @@ Downstream synthesis found no dirty controlled topic. The max-age gate triggered
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | 191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
+
+Added the [[LateTalk|晚点聊 LateTalk]] discussion with [[LiuXiayi|刘夏益]] of [[HanKunLawOffices|汉坤律师事务所]] and [[XiongWeiming|熊伟铭]] of [[ArgoVenturePartners|Argo Venture Partners]] on the interaction among U.S. outbound-investment controls, remote-compute rules, semiconductor-foundry verification, and Chinese technology-company strategy.
+
+Created synthesis-first profiles for both guests, their organizations, [[COINSAct|COINS]], and the [[BureauOfIndustryAndSecurity|BIS]], plus [[USOutboundInvestmentControls]], [[RemoteComputeExportControls]], [[SemiconductorFoundryCustomerVerification]], [[CrossBorderTechStartupStructuring]], and [[StateDirectedHardTechCapital]].
+
+Core synthesis: restrictions increasingly follow capability formation rather than one transaction or border crossing. Capital, investor influence, compute, foundry access, customer identity, technology origin, company control, and local operations now interact, so startups need coherent market, financing, infrastructure, and intellectual-property choices from the beginning. China-centered hard-tech projects may rely more on state and industrial resources, while overseas-facing firms need deeper localization.
+
+No settled contradiction was adopted. Threshold-removal and 12-million-TPP claims appear to concern different instruments and remain separated. COINS/OISP status, consultation dates, LP and greenfield exemptions, penalties, grace periods, aggregation, TSMC actions, product classifications, and market forecasts remain episode-scoped because the supplied file is a structured summary rather than primary law, agency text, enforcement records, legal advice, company records, or audited market data. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,317 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "l"
-wiki_total_pages: 14931
+wiki_total_pages: 14937
 wiki_pages:
   - key: "LiuBeiHanzhongKingship219LateHan"
     title: "219年刘备称汉中王后的布局 / Liu Bei's Post-Hanzhong Kingship Settlement (219 CE)"
@@ -1610,6 +1610,9 @@ wiki_pages:
   - key: "LiuBei"
     title: "刘备 / Liu Bei"
     url: "/wiki/entities/liubei/"
+  - key: "LiuXiayi"
+    title: "刘夏益 / Liu Xiayi"
+    url: "/wiki/entities/liuxiayi/"
   - key: "LiuTianzhao"
     title: "刘天昭 / Liu Tianzhao"
     url: "/wiki/entities/liutianzhao/"

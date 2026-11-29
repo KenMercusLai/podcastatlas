@@ -4990,6 +4990,13 @@
       "url": "/topics/history/"
     }
   ],
+  "3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "4-dongxifang-de-taijian-cong-supeisheng-dao-naersaisi-ltz5ibhvlh7g2ss-udowhi9ejho4": [
     {
       "key": "history",
@@ -17221,6 +17228,13 @@
       "url": "/topics/science/"
     }
   ],
+  "ArgoVenturePartners": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "Argonautica": [
     {
       "key": "culture",
@@ -22188,6 +22202,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "BureauOfIndustryAndSecurity": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "BureauOfLaborStatistics": [
     {
       "key": "economics",
@@ -22490,6 +22511,18 @@
       "key": "culture",
       "label": "Culture",
       "url": "/topics/culture/"
+    }
+  ],
+  "COINSAct": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "COPPA": [
@@ -30038,6 +30071,18 @@
       "key": "politics",
       "label": "Politics",
       "url": "/topics/politics/"
+    }
+  ],
+  "CrossBorderTechStartupStructuring": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
+    {
+      "key": "economics",
+      "label": "Economics",
+      "url": "/topics/economics/"
     }
   ],
   "CrossBorderWealthManagementConnect": [
@@ -81219,6 +81264,13 @@
       "url": "/topics/science/"
     }
   ],
+  "RemoteComputeExportControls": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "RemoteRoadAccessTransformation": [
     {
       "key": "technology",
@@ -85832,6 +85884,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "SemiconductorFoundryCustomerVerification": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "SemiconductorIndexConcentration": [
     {
       "key": "technology",
@@ -90287,6 +90346,13 @@
       "key": "politics",
       "label": "Politics",
       "url": "/topics/politics/"
+    }
+  ],
+  "StateDirectedHardTechCapital": [
+    {
+      "key": "economics",
+      "label": "Economics",
+      "url": "/topics/economics/"
     }
   ],
   "StateManagedProstitution": [
@@ -98371,6 +98437,18 @@
       "url": "/topics/culture/"
     }
   ],
+  "USOutboundInvestmentControls": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "USRecessionRisk": [
     {
       "key": "economics",
@@ -104066,6 +104144,13 @@
       "key": "history",
       "label": "History",
       "url": "/topics/history/"
+    }
+  ],
+  "XiongWeiming": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
     }
   ],
   "Xiongnu": [

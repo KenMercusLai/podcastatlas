@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "a"
-wiki_total_pages: 14931
+wiki_total_pages: 14937
 wiki_pages:
   - key: "Arabica"
     title: "% Arabica"
@@ -1922,6 +1922,9 @@ wiki_pages:
   - key: "ArgoFloats"
     title: "Argo floats"
     url: "/wiki/entities/argofloats/"
+  - key: "ArgoVenturePartners"
+    title: "Argo Venture Partners"
+    url: "/wiki/entities/argoventurepartners/"
   - key: "Argonautica"
     title: "Argonautica"
     url: "/wiki/entities/argonautica/"

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "u"
-wiki_total_pages: 11867
+wiki_total_pages: 11872
 wiki_pages:
   - key: "UnknownRiskInformedConsent"
     title: "Informed Consent Under Unknown Risk"
@@ -38,6 +38,9 @@ wiki_pages:
   - key: "USMegaCapTechRightSideTrade"
     title: "U.S. Mega-Cap Tech Right-Side Trade"
     url: "/wiki/concepts/usmegacaptechrightsidetrade/"
+  - key: "USOutboundInvestmentControls"
+    title: "U.S. Outbound Investment Controls / 美国对外投资管制"
+    url: "/wiki/concepts/usoutboundinvestmentcontrols/"
   - key: "USRecessionRisk"
     title: "U.S. Recession Risk"
     url: "/wiki/concepts/usrecessionrisk/"

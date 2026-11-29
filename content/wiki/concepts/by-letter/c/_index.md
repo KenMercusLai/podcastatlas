@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "c"
-wiki_total_pages: 11867
+wiki_total_pages: 11872
 wiki_pages:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -3443,6 +3443,9 @@ wiki_pages:
   - key: "CrossBorderPlatformSpeechRegulation"
     title: "Cross-Border Platform Speech Regulation"
     url: "/wiki/concepts/crossborderplatformspeechregulation/"
+  - key: "CrossBorderTechStartupStructuring"
+    title: "Cross-Border Tech Startup Structuring / 跨境科技创业架构"
+    url: "/wiki/concepts/crossbordertechstartupstructuring/"
   - key: "CrossBorderWealthManagementConnect"
     title: "Cross-Border Wealth Management Connect"
     url: "/wiki/concepts/crossborderwealthmanagementconnect/"

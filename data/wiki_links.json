@@ -3039,6 +3039,10 @@
     "title": "3D printing was supposed to disrupt prosthetic costs. It hasn't.",
     "url": "/wiki/sources/3d-printing-was-supposed-to-disrupt-prosthetic-costs-it-hasnt/"
   },
+  "3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493": {
+    "title": "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招",
+    "url": "/wiki/sources/3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493/"
+  },
   "4-dongxifang-de-taijian-cong-supeisheng-dao-naersaisi-ltz5ibhvlh7g2ss-udowhi9ejho4": {
     "title": "4 东西方的太监：从苏培盛到纳尔塞斯",
     "url": "/wiki/sources/4-dongxifang-de-taijian-cong-supeisheng-dao-naersaisi-ltz5ibhvlh7g2ss-udowhi9ejho4/"
@@ -11923,6 +11927,10 @@
     "title": "Argo floats",
     "url": "/wiki/entities/argofloats/"
   },
+  "ArgoVenturePartners": {
+    "title": "Argo Venture Partners",
+    "url": "/wiki/entities/argoventurepartners/"
+  },
   "Argonautica": {
     "title": "Argonautica",
     "url": "/wiki/entities/argonautica/"
@@ -17459,6 +17467,10 @@
     "title": "布桥 / Buqiao (Qiang leader)",
     "url": "/wiki/entities/buqiaoqiangleader/"
   },
+  "BureauOfIndustryAndSecurity": {
+    "title": "Bureau of Industry and Security / BIS",
+    "url": "/wiki/entities/bureauofindustryandsecurity/"
+  },
   "BureauOfLaborStatistics": {
     "title": "Bureau of Labor Statistics",
     "url": "/wiki/entities/bureauoflaborstatistics/"
@@ -17770,6 +17782,10 @@
   "CODIS": {
     "title": "CODIS",
     "url": "/wiki/entities/codis/"
+  },
+  "COINSAct": {
+    "title": "COINS Act",
+    "url": "/wiki/entities/coinsact/"
   },
   "COPPA": {
     "title": "COPPA",
@@ -26442,6 +26458,10 @@
   "CrossBorderPlatformSpeechRegulation": {
     "title": "Cross-Border Platform Speech Regulation",
     "url": "/wiki/concepts/crossborderplatformspeechregulation/"
+  },
+  "CrossBorderTechStartupStructuring": {
+    "title": "Cross-Border Tech Startup Structuring / 跨境科技创业架构",
+    "url": "/wiki/concepts/crossbordertechstartupstructuring/"
   },
   "CrossBorderWealthManagementConnect": {
     "title": "Cross-Border Wealth Management Connect",
@@ -44707,6 +44727,10 @@
     "title": "韩康子 / Han Kangzi",
     "url": "/wiki/entities/hankangzi/"
   },
+  "HanKunLawOffices": {
+    "title": "汉坤律师事务所 / Han Kun Law Offices",
+    "url": "/wiki/entities/hankunlawoffices/"
+  },
   "HanLengEasternHan": {
     "title": "韩棱 / Han Leng (Eastern Han)",
     "url": "/wiki/entities/hanlengeasternhan/"
@@ -60902,6 +60926,10 @@
   "LiuXiaoyang": {
     "title": "刘晓漾 / Liu Xiaoyang",
     "url": "/wiki/entities/liuxiaoyang/"
+  },
+  "LiuXiayi": {
+    "title": "刘夏益 / Liu Xiayi",
+    "url": "/wiki/entities/liuxiayi/"
   },
   "LiuXijunPrincessWesternHan": {
     "title": "刘细君 / Princess Liu Xijun",
@@ -83115,6 +83143,10 @@
     "title": "Remote Cardiac Monitoring and Warning / 远程心脏监测与预警",
     "url": "/wiki/concepts/remotecardiacmonitoringandwarning/"
   },
+  "RemoteComputeExportControls": {
+    "title": "Remote Compute Export Controls / 境外远程算力管制",
+    "url": "/wiki/concepts/remotecomputeexportcontrols/"
+  },
   "RemoteReportingPresence": {
     "title": "Remote Reporting Presence / 远程采访现场感",
     "url": "/wiki/concepts/remotereportingpresence/"
@@ -88027,6 +88059,10 @@
     "title": "Semiconductor 3D Stacking",
     "url": "/wiki/concepts/semiconductor3dstacking/"
   },
+  "SemiconductorFoundryCustomerVerification": {
+    "title": "Semiconductor Foundry Customer Verification / 晶圆代工客户核验",
+    "url": "/wiki/concepts/semiconductorfoundrycustomerverification/"
+  },
   "SemiconductorIndexConcentration": {
     "title": "Semiconductor Index Concentration",
     "url": "/wiki/concepts/semiconductorindexconcentration/"
@@ -92570,6 +92606,10 @@
   "StateDependentSelfControl": {
     "title": "State-Dependent Self-Control / 状态依赖的自控",
     "url": "/wiki/concepts/statedependentselfcontrol/"
+  },
+  "StateDirectedHardTechCapital": {
+    "title": "State-Directed Hard-Tech Capital / 国家导向硬科技资本",
+    "url": "/wiki/concepts/statedirectedhardtechcapital/"
   },
   "StateGrainPriceStabilization": {
     "title": "国家粮价平准 / State Grain Price Stabilization",
@@ -100127,6 +100167,10 @@
     "title": "U.S. News and World Report",
     "url": "/wiki/entities/usnewsandworldreport/"
   },
+  "USOutboundInvestmentControls": {
+    "title": "U.S. Outbound Investment Controls / 美国对外投资管制",
+    "url": "/wiki/concepts/usoutboundinvestmentcontrols/"
+  },
   "USRecessionRisk": {
     "title": "U.S. Recession Risk",
     "url": "/wiki/concepts/usrecessionrisk/"
@@ -106782,6 +106826,10 @@
   "XinyuanYan": {
     "title": "新垣衍 / Xinyuan Yan",
     "url": "/wiki/entities/xinyuanyan/"
+  },
+  "XiongWeiming": {
+    "title": "熊伟铭 / Xiong Weiming",
+    "url": "/wiki/entities/xiongweiming/"
   },
   "Xiongnu": {
     "title": "匈奴 / Xiongnu",

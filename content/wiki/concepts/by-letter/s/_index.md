@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "s"
-wiki_total_pages: 11867
+wiki_total_pages: 11872
 wiki_pages:
   - key: "SixtyFortyPortfolio"
     title: "60/40 Portfolio"
@@ -755,6 +755,9 @@ wiki_pages:
   - key: "Semiconductor3DStacking"
     title: "Semiconductor 3D Stacking"
     url: "/wiki/concepts/semiconductor3dstacking/"
+  - key: "SemiconductorFoundryCustomerVerification"
+    title: "Semiconductor Foundry Customer Verification / 晶圆代工客户核验"
+    url: "/wiki/concepts/semiconductorfoundrycustomerverification/"
   - key: "SemiconductorIndexConcentration"
     title: "Semiconductor Index Concentration"
     url: "/wiki/concepts/semiconductorindexconcentration/"
@@ -2225,6 +2228,9 @@ wiki_pages:
   - key: "StateDependentSelfControl"
     title: "State-Dependent Self-Control / 状态依赖的自控"
     url: "/wiki/concepts/statedependentselfcontrol/"
+  - key: "StateDirectedHardTechCapital"
+    title: "State-Directed Hard-Tech Capital / 国家导向硬科技资本"
+    url: "/wiki/concepts/statedirectedhardtechcapital/"
   - key: "StateManagedProstitution"
     title: "State-Managed Prostitution / 国家管制女闾"
     url: "/wiki/concepts/statemanagedprostitution/"

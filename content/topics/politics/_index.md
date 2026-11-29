@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3621
+topic_total_pages: 3623
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -4783,6 +4783,9 @@ topic_concepts:
   - key: "USHealthInsuranceDenialPolitics"
     title: "U.S. Health Insurance Denial Politics"
     url: "/wiki/concepts/ushealthinsurancedenialpolitics/"
+  - key: "USOutboundInvestmentControls"
+    title: "U.S. Outbound Investment Controls / 美国对外投资管制"
+    url: "/wiki/concepts/usoutboundinvestmentcontrols/"
   - key: "USChinaAITechnicalCooperation"
     title: "U.S.-China AI Technical Cooperation"
     url: "/wiki/concepts/uschinaaitechnicalcooperation/"
@@ -6326,6 +6329,9 @@ topic_entities:
   - key: "CleomenesI"
     title: "Cleomenes I"
     url: "/wiki/entities/cleomenesi/"
+  - key: "COINSAct"
+    title: "COINS Act"
+    url: "/wiki/entities/coinsact/"
   - key: "ColinKaepernick"
     title: "Colin Kaepernick"
     url: "/wiki/entities/colinkaepernick/"

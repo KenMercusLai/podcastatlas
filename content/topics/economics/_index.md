@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2435
+topic_total_pages: 2437
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -901,6 +901,9 @@ topic_concepts:
   - key: "CrossBorderInfrastructureTradeTension"
     title: "Cross-Border Infrastructure Trade Tension"
     url: "/wiki/concepts/crossborderinfrastructuretradetension/"
+  - key: "CrossBorderTechStartupStructuring"
+    title: "Cross-Border Tech Startup Structuring / 跨境科技创业架构"
+    url: "/wiki/concepts/crossbordertechstartupstructuring/"
   - key: "CrossBorderWealthManagementConnect"
     title: "Cross-Border Wealth Management Connect"
     url: "/wiki/concepts/crossborderwealthmanagementconnect/"
@@ -3148,6 +3151,9 @@ topic_concepts:
   - key: "StateResourceMonopoly"
     title: "State Resource Monopoly / 资源垄断式国家统制"
     url: "/wiki/concepts/stateresourcemonopoly/"
+  - key: "StateDirectedHardTechCapital"
+    title: "State-Directed Hard-Tech Capital / 国家导向硬科技资本"
+    url: "/wiki/concepts/statedirectedhardtechcapital/"
   - key: "StateMediatedRemittanceSystem"
     title: "State-Mediated Remittance System / 国家中介汇款体系"
     url: "/wiki/concepts/statemediatedremittancesystem/"
