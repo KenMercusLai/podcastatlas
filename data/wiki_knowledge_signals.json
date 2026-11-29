@@ -6798,9 +6798,9 @@
       "url": "/wiki/concepts/aishoppingdemanddiscovery/"
     },
     "AIShortDrama": {
-      "episode_count": 7,
-      "show_count": 4,
-      "source_note_count": 7,
+      "episode_count": 8,
+      "show_count": 5,
+      "source_note_count": 8,
       "sources": [
         {
           "episode_file": "266.从红果到AI短剧：谁在革谁的命？ [lgZf6BU7bfaLR5QvNhlFZkuFAHOb].md",
@@ -6850,9 +6850,16 @@
           "show": "无时差研究所",
           "title": "EP395-AI漫剧的天量风口，究竟是谁拿到了大结果？",
           "url": "/wiki/sources/gkwrirwo23ybaabwuwuauyns-gkwrirwo23ybaabwuwuauyns/"
+        },
+        {
+          "episode_file": "9522787e0b45 [9522787e0b45].md",
+          "key": "9522787e0b45-9522787e0b45",
+          "show": "科技乱炖",
+          "title": "黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？",
+          "url": "/wiki/sources/9522787e0b45-9522787e0b45/"
         }
       ],
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/aishortdrama/"
     },
     "AIShortDramaBoutiqueStrategy": {
@@ -13101,9 +13108,9 @@
       "url": "/wiki/concepts/agenttoagentprompting/"
     },
     "AgentTokenBudgeting": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "All-In with Chamath, Jason, Sacks & Friedberg - Debt Spiral or NEW Golden Age？ Super Bowl Insider Trading, Booming Token Budgets, Ferrari's New EV [40104725].md",
@@ -13111,9 +13118,16 @@
           "show": "All-In with Chamath, Jason, Sacks & Friedberg",
           "title": "Debt Spiral or NEW Golden Age? Super Bowl Insider Trading, Booming Token Budgets, Ferrari's New EV",
           "url": "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-debt-spiral-or-new-golden-age-super-bowl-insider-trading-booming-token-budgets-ferraris-new-ev-40104725/"
+        },
+        {
+          "episode_file": "9522787e0b45 [9522787e0b45].md",
+          "key": "9522787e0b45-9522787e0b45",
+          "show": "科技乱炖",
+          "title": "黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？",
+          "url": "/wiki/sources/9522787e0b45-9522787e0b45/"
         }
       ],
-      "updated": "2026-10-08",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/agenttokenbudgeting/"
     },
     "AgentTrustCalibration": {
@@ -154468,9 +154482,9 @@
       "url": "/wiki/entities/hongguo/"
     },
     "HongguoShortDrama": {
-      "episode_count": 2,
+      "episode_count": 3,
       "show_count": 2,
-      "source_note_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "GKwRIW4OwNzzAErVcQT1rzsR [GKwRIW4OwNzzAErVcQT1rzsR].md",
@@ -154485,9 +154499,16 @@
           "show": "科技乱炖",
           "title": "从抖音到红果短剧，我们为什么开始争论“字节时间”？",
           "url": "/wiki/sources/99e9bb96133f-99e9bb96133f/"
+        },
+        {
+          "episode_file": "9522787e0b45 [9522787e0b45].md",
+          "key": "9522787e0b45-9522787e0b45",
+          "show": "科技乱炖",
+          "title": "黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？",
+          "url": "/wiki/sources/9522787e0b45-9522787e0b45/"
         }
       ],
-      "updated": "2026-11-06",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/hongguoshortdrama/"
     },
     "HongjunSiliconValley101": {
@@ -302525,9 +302546,9 @@
       "url": "/wiki/concepts/shortdailymeditationattentiontraining/"
     },
     "ShortDramaEconomics": {
-      "episode_count": 7,
-      "show_count": 4,
-      "source_note_count": 7,
+      "episode_count": 8,
+      "show_count": 5,
+      "source_note_count": 8,
       "sources": [
         {
           "episode_file": "蓝箭航天完成中国首次陆地火箭回收，宇树科技市值超过 3000 亿 [1007302506].md",
@@ -302577,15 +302598,22 @@
           "show": "乱翻书",
           "title": "278.在红果做AI漫剧的人，是骆驼祥子吗？一个人、16亿播放、七位数收入",
           "url": "/wiki/sources/lhhrwpwmn7e-unjt7wpxdixllxgs-lhhrwpwmn7e-unjt7wpxdixllxgs/"
+        },
+        {
+          "episode_file": "9522787e0b45 [9522787e0b45].md",
+          "key": "9522787e0b45-9522787e0b45",
+          "show": "科技乱炖",
+          "title": "黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？",
+          "url": "/wiki/sources/9522787e0b45-9522787e0b45/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/shortdramaeconomics/"
     },
     "ShortDramaOverseasExpansion": {
-      "episode_count": 3,
-      "show_count": 3,
-      "source_note_count": 3,
+      "episode_count": 4,
+      "show_count": 4,
+      "source_note_count": 4,
       "sources": [
         {
           "episode_file": "EP240 “霸总甜宠”在海外：短剧出海的产业密码 [ltVXvfj5ko6DJhsjatipHdy-DzeK].md",
@@ -302607,9 +302635,16 @@
           "show": "声动早咖啡",
           "title": "达霏欣｜国内航司调整航线布局，减肥药流行或影响啤酒业",
           "url": "/wiki/sources/dafeixin-guonei-hangsi-tiaozheng-hangxian-buju-jianfeiyao-liuxing-huo-yingxiang-pijiuye-gkwriaiotragi7matv3jls/"
+        },
+        {
+          "episode_file": "9522787e0b45 [9522787e0b45].md",
+          "key": "9522787e0b45-9522787e0b45",
+          "show": "科技乱炖",
+          "title": "黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？",
+          "url": "/wiki/sources/9522787e0b45-9522787e0b45/"
         }
       ],
-      "updated": "2026-10-27",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/shortdramaoverseasexpansion/"
     },
     "ShortDramaPaidTrafficDistribution": {

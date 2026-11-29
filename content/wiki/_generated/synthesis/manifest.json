@@ -1,25 +1,25 @@
 {
   "content_date": "2026-11-23",
   "corpus": {
-    "episode_count": 5315,
-    "source_count": 5315
+    "episode_count": 5316,
+    "source_count": 5316
   },
   "generated": true,
   "global": {
     "candidate_digest": "38e455b76c8061ebd8251295ae60fd7df545c9360a9ca880028e6bf11e186ef6",
-    "compacted_at": "2026-11-27T18:28:11.584565Z",
+    "compacted_at": "2026-11-29T16:38:36.427372Z",
     "content_date": "2026-11-23",
     "corpus": {
-      "episode_count": 5313,
-      "source_count": 5313
+      "episode_count": 5316,
+      "source_count": 5316
     },
-    "output_digest": "5e688cee4dfa59eace17668f9d275739247533f23a37dcd5480fa1bd83dafaec",
-    "overview_commit": "61335978e5c7962d886a18529eeaebf969faf31f",
+    "output_digest": "455b61a60f4f3759ceec8f250e9eb7438e42c798acb193fd7e2dcd4882233c22",
+    "overview_commit": "04fd2bb60b7c6b14e9f6d381c8248d04e78a2e27",
     "overview_digest": "3cf58b26bac0e8c206c5447daf8ad3cbfa966384984d98f82baa015076b11f3c",
     "pending_ingests": 0,
     "pending_topics": []
   },
-  "overview_commit": "2ea7a7e6011a0c1ba0df4aa01098a948af2104ff",
+  "overview_commit": "04fd2bb60b7c6b14e9f6d381c8248d04e78a2e27",
   "overview_digest": "3cf58b26bac0e8c206c5447daf8ad3cbfa966384984d98f82baa015076b11f3c",
   "paragraph_count": 812,
   "schema_version": 1,

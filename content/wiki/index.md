@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？](sources/9522787e0b45-9522787e0b45.md) — 科技乱炖连接英伟达治理与融资、持续智能体成本、模型工具选择，以及AI短剧剪辑、平台闭环和出海实践，并保留传闻与亲历的证据边界。
 - [CAN AI PRESERVE HUMAN EXPERTISE BEFORE IT DISAPPEARS | DREW HARRIS & DR. ALAN KADISH | SHEKHAR NATARAJAN](sources/default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036.md) — Tomorrow Today on named digital expert representation, contextual questioning, human escalation, institutional knowledge transfer, and unresolved labor and capability risks.
 - [The economics of podcasting and NPR+](sources/the-economics-of-podcasting-and-npr-plus.md) — Planet Money explains NPR+'s bundle, public-radio revenue allocation, direct-versus-Apple enrollment, churn, advertising, and supporter relationship.
 - [153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务](sources/ep153-ep153.md) — 疯投圈访谈新氧创始人金星，以平台转直营诊所拆解复杂服务的供给控制、标准化、无预付信任、复购、单店模型与AI诊所边界。

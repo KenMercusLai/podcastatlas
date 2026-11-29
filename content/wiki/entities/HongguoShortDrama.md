@@ -5,7 +5,8 @@ tags: [short-drama, platform, bytedance, china]
 sources:
   - jinghu-gaotie-qiansanjidu-jingzhuan-baiyi-ruixing-cheng-xinjiapo-dierda-kafei-pinpai-gkwriw4ownzzaervcqt1rzsr
   - 99e9bb96133f-99e9bb96133f
-last_updated: 2026-11-06
+  - 9522787e0b45-9522787e0b45
+last_updated: 2026-11-30
 knowledge_schema: synthesis-v1
 ---
 
@@ -17,7 +18,7 @@ Hongguo Short Drama / 红果短剧 is a [[ByteDance|字节跳动]] free short-dr
 
 ## Current Profile
 
-One episode reports 430 million monthly active users in September and describes rapid growth from roughly 10 million to 400 million users in less than three years. A later discussion explains the operating model: free viewing lowers the user payment barrier, advertising supports monetization, creator revenue sharing expands supply, and paid traffic can influence which works scale. Short video can provide discovery while Hongguo carries longer serialized viewing, but this integrated funnel also makes creator returns and content diversity dependent on platform rules.
+One episode reports 430 million monthly active users in September and describes rapid growth from roughly 10 million to 400 million users in less than three years. Later discussions explain the operating model: free viewing lowers the user payment barrier, advertising supports monetization, creator revenue sharing expands supply, and paid traffic can influence which works scale. Short video can provide discovery while Hongguo carries longer serialized viewing. The newest episode interprets video-model incentives, content procurement, Hongguo, Fanqie, Douyin, and Doubao as a reinforcing ByteDance loop; without contracts or internal accounting, the wiki treats that as a platform-system hypothesis rather than a verified circular transfer.
 
 ## Key Characteristics
 
@@ -27,6 +28,7 @@ One episode reports 430 million monthly active users in September and describes 
 - Traffic relationship with short-video platforms rather than simple audience substitution.
 - Platform position spanning discovery, distribution, monetization, and increasingly AI-enabled supply.
 - Scale achieved in a market where many smaller apps and mini-programs have short operating lives.
+- Possible demand and procurement link with ByteDance's generation and fiction products, subject to contract-level verification.
 
 ## Evidence
 
@@ -50,14 +52,18 @@ One episode reports 430 million monthly active users in September and describes 
 
 - [[jinghu-gaotie-qiansanjidu-jingzhuan-baiyi-ruixing-cheng-xinjiapo-dierda-kafei-pinpai-gkwriw4ownzzaervcqt1rzsr]] contrasts a few leading products with many short-lived short-drama apps and mini-programs.
 
+### Generation-and-procurement loop
+
+- [[9522787e0b45-9522787e0b45]] describes a host's use of Douyin, Hongguo, Fanqie, and Doubao and reports incentives connecting short-drama procurement to a ByteDance video model, while providing no underlying contracts or platform accounts.
+
 ## Qualifications
 
-The audience figures and ranking are episode-reported market-research claims, not platform disclosures reviewed here. Monthly active users do not reveal unique viewers across ByteDance products, retention, viewing time, acquisition cost, revenue, or profitability. Neither source provides contracts, payout data, ad-load data, ranking audits, or causal evidence isolating cross-promotion, paid traffic, or AI supply effects. Claims about creator surplus and content homogeneity remain reasoned concerns rather than measured outcomes.
+The audience figures and ranking are episode-reported market-research claims, not platform disclosures reviewed here. Monthly active users do not reveal unique viewers across ByteDance products, retention, viewing time, acquisition cost, revenue, or profitability. The sources provide no procurement contracts, payout data, ad-load data, ranking audits, or causal evidence isolating cross-promotion, paid traffic, model incentives, or AI supply effects. The newest episode's “short-drama central bank” metaphor is an interpretation, not verified consolidated accounting. Claims about creator surplus and content homogeneity remain reasoned concerns rather than measured outcomes.
 
 ## What Changed
 
-- Created the entity to capture Hongguo's reported scale and its short-video-to-short-drama funnel position.
-- Added the free-viewing, advertising, revenue-share, paid-traffic, and platform-responsibility layers.
+- Added the hypothesized generation-procurement-viewing loop while withholding a verified circular-finance conclusion.
+- Connected a firsthand production account to Hongguo's wider discovery, fiction, assistant, and model context.
 
 ## Relationships
 
@@ -67,3 +73,4 @@ The audience figures and ranking are episode-reported market-research claims, no
 - [[PlatformAttentionResponsibility]] - responsibility frame created when viewing scale and ecosystem control converge.
 - [[AIConsumerGrowthMetrics]] - framework for separating audience scale from retention and monetization quality.
 - [[MicroDramaFormBoundary]] - content-form constraint governing the serialized dramas Hongguo distributes.
+- [[FanqieNovel]] - fiction and adaptation-supply relationship inside the reported ecosystem.

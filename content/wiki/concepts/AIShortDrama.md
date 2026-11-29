@@ -11,7 +11,8 @@ sources:
   - gkwrijiorooxafjycwtsvi3u-gkwrijiorooxafjycwtsvi3u
   - lhhrwpwmn7e-unjt7wpxdixllxgs-lhhrwpwmn7e-unjt7wpxdixllxgs
   - gkwrirwo23ybaabwuwuauyns-gkwrirwo23ybaabwuwuauyns
-last_updated: 2026-11-25
+  - 9522787e0b45-9522787e0b45
+last_updated: 2026-11-30
 ---
 
 # AI Short Drama
@@ -26,11 +27,11 @@ The six-month creator follow-up strengthens both the opportunity and the selecti
 
 The newest studio account makes the production frontier explicitly bimodal. One-click output can compress a roughly 100-minute work to one person-day and several thousand RMB, while boutique work may require weeks or months, hundreds of designed assets, a specialized team, multiple models, and hundreds of thousands of RMB. [[MiaAIShortDrama|Mia]] reports that her domestic one-click trials mostly lost money and that fewer than 10% of boutique works generated roughly 90% of company revenue. This supports [[AIShortDramaBoutiqueStrategy]] without making quality a guarantee: higher spend increases differentiation and loss exposure at the same time.
 
-The category is also described as having heavy token use and an established commercial loop, but this exposes a measurement error. A reported share of token use cannot be translated directly into a share of national compute, energy, or cost; [[TokenComputeMetricMismatch]] must be resolved before infrastructure conclusions are drawn. High usage supports category relevance, not the claim that “half of domestic compute” serves short dramas.
+The newest firsthand venture account reinforces the human bottleneck. A team that initially tried to automate the whole pipeline retained final editing because selection, rhythm, emotion, continuity, and meaning function as directing rather than mechanical assembly. It also shows commercial fit can conflict with conventional narrative craft: stronger causal plotting and richer assets may be rejected when a market rewards faster stimulation and cheaper regeneration. The category is also described as having heavy token use and an established commercial loop, but a reported share of token use cannot be translated directly into a share of national compute, energy, or cost.
 
 ## Key Claims
 - Lower unit cost expands creator entry and the set of genres that can be economically tested.
-- Production can split between one-click volume and asset-heavy boutique work; higher quality remains labor- and judgment-intensive even when generation cost falls.
+- Production can split between one-click volume and asset-heavy boutique work; higher quality, final editing, emotion, pacing, continuity, and regeneration control remain labor- and judgment-intensive even when generation cost falls.
 - Platform review, rights access, paid distribution, ad yield, and settlement determine whether reach becomes creator income.
 - AI and live-action short drama are adjacent lanes: AI is strong in iteration and imagined spectacle, while performers and collaborative craft remain valuable for relational nuance.
 - Overseas success requires cultural and commercial localization, not merely translation.
@@ -45,14 +46,15 @@ The category is also described as having heavy token use and an established comm
 - **Usage and measurement:** [[gkwrijiorooxafjycwtsvi3u-gkwrijiorooxafjycwtsvi3u]] says video and image generation are leading token-call categories in its industry account but explicitly separates token share from compute share.
 - **Six-month creator portfolio:** [[lhhrwpwmn7e-unjt7wpxdixllxgs-lhhrwpwmn7e-unjt7wpxdixllxgs]] adds ten solo works, source-reported seven-figure income, quality-linked payout differences, review failures, losing peers, and the warning that prior experience and persistence make the result non-representative.
 - **Boutique studio portfolio:** [[gkwrirwo23ybaabwuwuauyns-gkwrirwo23ybaabwuwuauyns]] contrasts one-click and boutique cost, workflow, labor, compute, cycle time, domestic results, overseas experiments, and concentrated hit returns.
+- **Firsthand venture and editing boundary:** [[9522787e0b45-9522787e0b45]] describes a team that began with an all-AI ambition, retained human final editing, accepted some continuity tradeoffs to control regeneration cost, and had begun recouping investment without yet reporting a clear profit.
 
 ## Counterevidence & Qualifications
-Market size, audience, cost, payout, ROI, platform-policy, token-use, and compute-share figures are source-reported and use inconsistent scopes. One breakout, one profitable portfolio, or one boutique studio does not establish repeatable economics. AI cost reduction does not prove that live action disappears, and the strongest practitioner accounts still say labor, story judgment, directing, platform power, rights, review, and distribution constrain the category. The low-cost solo case and loss-making one-click studio case are not direct contradictions because their routes, platforms, timing, stories, quality grades, and distribution differ.
+Market size, audience, cost, payout, ROI, platform-policy, token-use, and compute-share figures are source-reported and use inconsistent scopes. One breakout, one profitable portfolio, one boutique studio, or one early-stage venture does not establish repeatable economics. The newest team reports partial receipts but not a settled profit-and-loss result. AI cost reduction does not prove that live action disappears, and the strongest practitioner accounts still say labor, story judgment, directing, platform power, rights, review, and distribution constrain the category. Low-cost solo success and loss-making one-click production are not direct contradictions because their routes, platforms, timing, stories, quality grades, and distribution differ.
 
 ## What Changed
-- Added the one-click versus boutique-production split as a strategic rather than purely technical distinction.
-- Added concentrated studio returns, domestic one-click losses, compute-share variation, and overseas experimentation.
-- Preserved the exceptional solo-profit case as counterevidence to any universal boutique-only rule.
+- Added a firsthand case in which human final editing remained necessary after an attempted all-AI workflow.
+- Added the tension between conventional narrative coherence and short-drama cost, asset, and stimulation constraints.
+- Preserved the venture's partial payback as an unresolved result rather than proof of profitability.
 
 ## Related Concepts
 - [[ShortDramaEconomics]] - cost, monetization, traffic, and settlement relationship.
@@ -64,3 +66,4 @@ Market size, audience, cost, payout, ROI, platform-policy, token-use, and comput
 - [[AIContentProvenance]] - rights, likeness, and traceability relationship.
 - [[AIShortDramaBoutiqueStrategy]] - asset-heavy quality and portfolio-differentiation relationship.
 - [[AIShortDramaSupplyGlut]] - payout and attention pressure that intensifies route selection.
+- [[AIDirectorCoreWorkflow]] - human judgment layer spanning performance, selection, pacing, and emotional intent.
