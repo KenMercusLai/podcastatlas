@@ -44384,3 +44384,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-01] ingest | How Our Possessions Come to Possess Us
+
+Added the [[HiddenBrain]] episode with psychologist [[StephaniePreston]] on why acquiring, storing, signaling through, and defending possessions can be adaptive under scarcity yet harmful in a consumer environment of cheap abundance.
+
+Created synthesis-first pages for [[StephaniePreston]], [[Acquisitiveness]], [[ScarcityDrivenStockpiling]], [[CompulsiveAcquisitionLoop]], and [[PsychologicalOwnershipConservation]]. The synthesis distinguishes threat-driven functional stockpiling from sadness-linked pleasurable purchasing, treats loss of control rather than desire alone as the key addiction boundary, and preserves a constructive branch in which attachment to shared natural places supports stewardship and face-to-face contact supports cooperation.
+
+No settled contradiction was adopted. The evolutionary mismatch account is explanatory rather than deterministic; animal-human parallels, laboratory effects, prevalence, clinical boundaries, intervention benefits, environmental costs, and historical or survey figures remain episode-scoped because the supplied file is a structured summary rather than the transcript, underlying studies, clinical records, or lifecycle evidence. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic. The max-age gate triggered global compaction; rendered artifacts validate 5,325 sources across 812 overview paragraphs and nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-01] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

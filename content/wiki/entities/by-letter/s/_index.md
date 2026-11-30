@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "s"
-wiki_total_pages: 14952
+wiki_total_pages: 14953
 wiki_pages:
   - key: "StatenIslandSecession1993"
     title: "1993 Staten Island Secession Referendum"
@@ -1766,6 +1766,9 @@ wiki_pages:
   - key: "StephaniePesta"
     title: "Stephanie Pesta"
     url: "/wiki/entities/stephaniepesta/"
+  - key: "StephaniePreston"
+    title: "Stephanie Preston"
+    url: "/wiki/entities/stephaniepreston/"
   - key: "StephanieValdezStreaty"
     title: "Stephanie Valdez Streaty"
     url: "/wiki/entities/stephanievaldezstreaty/"

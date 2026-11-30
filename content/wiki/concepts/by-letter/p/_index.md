@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "p"
-wiki_total_pages: 11884
+wiki_total_pages: 11888
 wiki_pages:
   - key: "PHacking"
     title: "P-Hacking"
@@ -2810,6 +2810,9 @@ wiki_pages:
   - key: "PsychologicalMythModernization"
     title: "Psychological Myth Modernization / 神话心理化改编"
     url: "/wiki/concepts/psychologicalmythmodernization/"
+  - key: "PsychologicalOwnershipConservation"
+    title: "Psychological Ownership for Conservation"
+    url: "/wiki/concepts/psychologicalownershipconservation/"
   - key: "PsychologicalPositioning"
     title: "Psychological Positioning / 心理定位"
     url: "/wiki/concepts/psychologicalpositioning/"

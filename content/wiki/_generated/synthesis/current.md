@@ -4,10 +4,10 @@ schema_version: 1
 generated: true
 synthesis_source: compact
 last_updated: 2026-11-23
-as_of_overview_commit: 04fd2bb60b7c6b14e9f6d381c8248d04e78a2e27
+as_of_overview_commit: c7eb7d8bc8b5db3462cd90916498d53c5ba9e0c9
 summary: "Durable knowledge and value are systems problems: capability matters when evidence, infrastructure, economics, institutions, judgment, and implementation stay aligned."
-episode_count: 5316
-source_count: 5316
+episode_count: 5325
+source_count: 5325
 paragraph_count: 812
 topic_count: 9
 ---

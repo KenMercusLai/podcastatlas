@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [How Our Possessions Come to Possess Us](sources/default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950.md) — Hidden Brain and Stephanie Preston connect evolved resource seeking to threat-sensitive stockpiling, emotional purchasing, compulsive acquisition, status signaling, and conservation-oriented attachment.
 - [727. Age of Extinction: The Last Beast of the Ice Age (Part 1)](sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138.md) — The Rest Is History on preserved mammoths, the discovery of extinction, mammoth-steppe loss, and interacting climate and human pressure in megafaunal disappearance.
 - [解讀台灣九合一大選結果：游離選民去了哪裡？](sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282.md) — 端聞以新竹縣、台北、雲林、台中與台南拆解候選人、地方組織、投票率、跨黨流動與總體選票推論邊界。
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.md) — 硅谷101以黎曼猜想候选Lean证明拆解命题形式化、核心编译、内核信任、独立复验、人类理解与学界认可的不同门槛。
@@ -5459,6 +5460,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
 ## Entities
+- [Stephanie Preston](entities/StephaniePreston.md) — Psychologist connecting animal caching, human emotion, consumer abundance, compulsive buying, and psychological ownership.
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
 - [Georges Cuvier](entities/GeorgesCuvier.md) — Comparative anatomist whose mammoth work helped establish extinction as a scientific conclusion.
 - [Alfred Russel Wallace](entities/AlfredRusselWallace.md) — Evolutionary biogeographer whose explanation of megafaunal loss shifted from climate toward human activity.
@@ -20517,6 +20519,10 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
 ## Concepts
+- [Acquisitiveness](concepts/Acquisitiveness.md) — Resource-seeking, storing, signaling, and defensive motivation that can become mismatched with consumer abundance.
+- [Scarcity-Driven Stockpiling](concepts/ScarcityDrivenStockpiling.md) — Threat-sensitive acquisition, storage, concealment, or defense under perceived future insecurity.
+- [Compulsive Acquisition Loop](concepts/CompulsiveAcquisitionLoop.md) — Mood-regulation cycle linking purchase anticipation, diminishing reward, clutter, debt, stress, and repeated buying.
+- [Psychological Ownership for Conservation](concepts/PsychologicalOwnershipConservation.md) — Felt ownership of shared natural places used to motivate stewardship without legal title.
 - [Mammoth Steppe](concepts/MammothSteppe.md) — Cold, dry Pleistocene forage biome whose contraction stressed and fragmented mammoth populations.
 - [Late-Pleistocene Megafaunal Extinction](concepts/LatePleistoceneMegafaunalExtinction.md) — Multicausal loss pattern combining climatic habitat change, demographic fragility, and human pressure.
 - [Human Apex Predation](concepts/HumanApexPredation.md) — Collective hunting capacity produced by cooperation, weapons, fire, dogs, and flexible subsistence.

@@ -13147,6 +13147,13 @@
       "url": "/topics/politics/"
     }
   ],
+  "Acquisitiveness": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
+    }
+  ],
   "ActForTheQueensSafety": [
     {
       "key": "politics",
@@ -110373,6 +110380,13 @@
       "key": "technology",
       "label": "Technology",
       "url": "/topics/technology/"
+    }
+  ],
+  "default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
     }
   ],
   "default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036": [

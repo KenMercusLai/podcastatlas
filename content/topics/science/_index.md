@@ -5,7 +5,7 @@ description: "Medicine, health, biology, space, climate, environment, psychology
 outputs: ["html"]
 topic_page: true
 topic_key: "science"
-topic_total_pages: 1754
+topic_total_pages: 1756
 topic_concepts:
   - key: "OilCrisis1973"
     title: "1973 Oil Crisis"
@@ -22,6 +22,9 @@ topic_concepts:
   - key: "AcquiredTraitInheritanceBoundary"
     title: "Acquired-Trait Inheritance Boundary"
     url: "/wiki/concepts/acquiredtraitinheritanceboundary/"
+  - key: "Acquisitiveness"
+    title: "Acquisitiveness"
+    url: "/wiki/concepts/acquisitiveness/"
   - key: "ActorAutonomyAndBoundary"
     title: "Actor Autonomy and Boundary / 演员职业自主与边界"
     url: "/wiki/concepts/actorautonomyandboundary/"
@@ -4695,6 +4698,9 @@ topic_sources:
   - key: "scim4452883260-scim4452883260"
     title: "How Nature & Other Physical Environments Impact Your Focus, Cognition & Health | Dr. Marc Berman"
     url: "/wiki/sources/scim4452883260-scim4452883260/"
+  - key: "default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950"
+    title: "How Our Possessions Come to Possess Us"
+    url: "/wiki/sources/default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950/"
   - key: "how-placebo-effects-work-to-change-our-biology-psychology-scim2208611274"
     title: "How Placebo Effects Work to Change Our Biology & Psychology"
     url: "/wiki/sources/how-placebo-effects-work-to-change-our-biology-psychology-scim2208611274/"

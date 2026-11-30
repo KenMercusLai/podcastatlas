@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11884
+wiki_total_pages: 11888
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -155,6 +155,9 @@ wiki_pages:
   - key: "AcquisitionContractLanguage"
     title: "Acquisition Contract Language"
     url: "/wiki/concepts/acquisitioncontractlanguage/"
+  - key: "Acquisitiveness"
+    title: "Acquisitiveness"
+    url: "/wiki/concepts/acquisitiveness/"
   - key: "ActOfUnion1801"
     title: "Act of Union 1801"
     url: "/wiki/concepts/actofunion1801/"

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "s"
-wiki_total_pages: 11884
+wiki_total_pages: 11888
 wiki_pages:
   - key: "SixtyFortyPortfolio"
     title: "60/40 Portfolio"
@@ -233,6 +233,9 @@ wiki_pages:
   - key: "ScarcityMindset"
     title: "Scarcity Mindset / 稀缺心态"
     url: "/wiki/concepts/scarcitymindset/"
+  - key: "ScarcityDrivenStockpiling"
+    title: "Scarcity-Driven Stockpiling"
+    url: "/wiki/concepts/scarcitydrivenstockpiling/"
   - key: "ScarcityMarketInquiryAmplification"
     title: "Scarcity-Market Inquiry Amplification / 稀缺市场询价放大"
     url: "/wiki/concepts/scarcitymarketinquiryamplification/"
