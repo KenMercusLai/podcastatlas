@@ -5455,6 +5455,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [697. Whose Game Are You Playing?](sources/default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825-default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825.md) — Freakonomics Radio conversation on voluntary game constraints, playfulness, metric value capture, and preserving plural values alongside useful measurement.
 - [PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business](sources/vmp6932455514-vmp6932455514.md) — How I Built This interview on paid demand tests, a narrow freshness-led offer, centralized dough preparation, founder role fit, and controlled franchise expansion.
 - [Male and Female Differences in Memory | Dr. Larry Cahill](sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130.md) — Huberman Lab interview on constructive memory, stress-hormone modulation, nonlinear arousal effects, sex-aware neuroscience, and clinical-evidence limits.
+- [States are betting on AI to catch SNAP errors](sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128.md) — Marketplace Tech on AI-supported SNAP case review, automation bias, error-rate incentives, and the MIDAS warning for public-benefit administration.
 
 ## Entities
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
@@ -20505,6 +20506,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Adam Goldberg](entities/AdamGoldberg.md) — PopUp Bagels founder and chief brand officer connecting customer-led ritual, menu discipline, specialist delegation, and founder role fit.
 - [PopUp Bagels](entities/PopUpBagels.md) — Premium bagel chain scaling hot locally finished products through a narrow menu, commissaries, and multi-unit franchise partners.
 - [Larry Cahill](entities/LarryCahill.md) — Neuroscientist connecting emotional-memory modulation, stress-hormone timing, constructive recall, and sex-aware experimental design.
+- [Supplemental Nutrition Assistance Program / SNAP](entities/SNAPBenefitsProgram.md) — U.S. nutrition-benefit program used to examine AI-supported case review, payment-error pressure, wrongful-denial risk, and recipient safeguards.
+- [Michigan MIDAS Unemployment System](entities/MichiganMIDASUnemploymentSystem.md) — Automated unemployment system used as a warning about false fraud accusations and severe consequences in public-benefit administration.
 
 ## Concepts
 - [Mammoth Steppe](concepts/MammothSteppe.md) — Cold, dry Pleistocene forage biome whose contraction stressed and fragmented mammoth populations.
@@ -32508,5 +32511,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Commissary-Based Fresh-Food Scaling](concepts/CommissaryBasedFreshFoodScaling.md) — Centralized high-variance preparation paired with local freshness-critical finishing across restaurant locations.
 - [Stress–Memory Inverted-U](concepts/StressMemoryInvertedU.md) — Nonlinear model in which moderate acute activation may strengthen memory while excessive, prolonged, or mismatched activation can impair it.
 - [Sex as a Biological Variable](concepts/SexAsBiologicalVariable.md) — Research-design principle for inclusion, stratified analysis, mechanism testing, and qualified interpretation of sex-associated effects.
+- [Public-Benefits AI Decision Support](concepts/PublicBenefitsAIDecisionSupport.md) — Automated case-file triage with formally human decisions, evaluated across model behavior, workflow incentives, appeals, and recipient outcomes.
+- [Automation Bias](concepts/AutomationBias.md) — Excessive human reliance on automated recommendations, flags, rankings, or apparent findings in consequential decisions.
 
 ## Syntheses

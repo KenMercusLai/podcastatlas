@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "p"
-wiki_total_pages: 11880
+wiki_total_pages: 11882
 wiki_pages:
   - key: "PHacking"
     title: "P-Hacking"
@@ -2996,6 +2996,9 @@ wiki_pages:
   - key: "PublicBenefitPrivateValueCapture"
     title: "Public-Benefit Private Value Capture"
     url: "/wiki/concepts/publicbenefitprivatevaluecapture/"
+  - key: "PublicBenefitsAIDecisionSupport"
+    title: "Public-Benefits AI Decision Support"
+    url: "/wiki/concepts/publicbenefitsaidecisionsupport/"
   - key: "PublicCompanyRegulatoryBurden"
     title: "Public-Company Regulatory Burden"
     url: "/wiki/concepts/publiccompanyregulatoryburden/"

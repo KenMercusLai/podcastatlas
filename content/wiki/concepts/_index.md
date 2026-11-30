@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11880
+wiki_total_pages: 11882
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -3323,6 +3323,9 @@ wiki_pages:
   - key: "AutomaticLicensePlateReader"
     title: "Automatic License Plate Reader"
     url: "/wiki/concepts/automaticlicenseplatereader/"
+  - key: "AutomationBias"
+    title: "Automation Bias"
+    url: "/wiki/concepts/automationbias/"
   - key: "AutomationDisplacementEffect"
     title: "Automation Displacement Effect"
     url: "/wiki/concepts/automationdisplacementeffect/"

@@ -29771,6 +29771,22 @@
       "updated": "2026-10-24",
       "url": "/wiki/concepts/automaticlicenseplatereader/"
     },
+    "AutomationBias": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/automationbias/"
+    },
     "AutomotiveOvercapacityRestructuring": {
       "episode_count": 1,
       "show_count": 1,
@@ -136535,6 +136551,29 @@
       "updated": "2026-10-29",
       "url": "/wiki/entities/goodweave/"
     },
+    "GoodhartsLaw": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_2cb843129c0f5664fd28a8e60e9c1450_31637492 [default.mp3_ywr3ahjkcgo_2cb843129c0f5664fd28a8e60e9c1450_31637492].md",
+          "key": "the-laws-of-the-office-revisited",
+          "show": "Planet Money",
+          "title": "The laws of the office revisited",
+          "url": "/wiki/sources/the-laws-of-the-office-revisited/"
+        },
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/goodhartslaw/"
+    },
     "GoodsAsFutureSelfProjection": {
       "episode_count": 1,
       "show_count": 1,
@@ -225685,6 +225724,22 @@
       "updated": "2026-10-26",
       "url": "/wiki/entities/michellewong/"
     },
+    "MichiganMIDASUnemploymentSystem": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/michiganmidasunemploymentsystem/"
+    },
     "MickJagger": {
       "episode_count": 2,
       "show_count": 1,
@@ -271315,6 +271370,22 @@
       "updated": "2026-10-27",
       "url": "/wiki/concepts/publicbenefitcorporationsafetygovernance/"
     },
+    "PublicBenefitsAIDecisionSupport": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/publicbenefitsaidecisionsupport/"
+    },
     "PublicCompanyRegulatoryBurden": {
       "episode_count": 1,
       "show_count": 1,
@@ -290957,6 +291028,22 @@
       ],
       "updated": "2026-09-08",
       "url": "/wiki/entities/shein/"
+    },
+    "SNAPBenefitsProgram": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/snapbenefitsprogram/"
     },
     "SRSDistribution": {
       "episode_count": 1,
@@ -321000,6 +321087,29 @@
       ],
       "updated": "2026-11-15",
       "url": "/wiki/concepts/symboliccreativerestitution/"
+    },
+    "SymbolicHumanInTheLoop": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "算力狂想曲，我在AI工厂的奇遇 [loRiJULLTfhTTSPka22jNN4qJf_I].md",
+          "key": "suanli-kuangxiangqu-wo-zai-ai-gongchang-de-qiyu-lorijulltfhttspka22jnn4qjf-i",
+          "show": "一劳永逸",
+          "title": "算力狂想曲，我在AI工厂的奇遇",
+          "url": "/wiki/sources/suanli-kuangxiangqu-wo-zai-ai-gongchang-de-qiyu-lorijulltfhttspka22jnn4qjf-i/"
+        },
+        {
+          "episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
+          "key": "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States are betting on AI to catch SNAP errors",
+          "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/symbolichumanintheloop/"
     },
     "SymbolicInclusionWithoutStructuralChange": {
       "episode_count": 1,

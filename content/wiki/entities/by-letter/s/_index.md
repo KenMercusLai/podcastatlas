@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "s"
-wiki_total_pages: 14944
+wiki_total_pages: 14946
 wiki_pages:
   - key: "StatenIslandSecession1993"
     title: "1993 Staten Island Secession Referendum"
@@ -2120,6 +2120,9 @@ wiki_pages:
   - key: "SupiRegime"
     title: "Supi Regime / 苏毗政权"
     url: "/wiki/entities/supiregime/"
+  - key: "SNAPBenefitsProgram"
+    title: "Supplemental Nutrition Assistance Program / SNAP"
+    url: "/wiki/entities/snapbenefitsprogram/"
   - key: "SupremeCourt"
     title: "Supreme Court"
     url: "/wiki/entities/supremecourt/"

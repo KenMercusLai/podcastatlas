@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3626
+topic_total_pages: 3627
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -457,6 +457,9 @@ topic_concepts:
   - key: "AutomaticLicensePlateReader"
     title: "Automatic License Plate Reader"
     url: "/wiki/concepts/automaticlicenseplatereader/"
+  - key: "AutomationBias"
+    title: "Automation Bias"
+    url: "/wiki/concepts/automationbias/"
   - key: "AutonomicStressTraining"
     title: "Autonomic Stress Training"
     url: "/wiki/concepts/autonomicstresstraining/"

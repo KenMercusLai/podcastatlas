@@ -18526,6 +18526,18 @@
       "url": "/topics/politics/"
     }
   ],
+  "AutomationBias": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "AutomationDisplacementEffect": [
     {
       "key": "technology",
@@ -65852,6 +65864,13 @@
       "url": "/topics/politics/"
     }
   ],
+  "MichiganMIDASUnemploymentSystem": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "MickJagger": [
     {
       "key": "culture",
@@ -78424,6 +78443,13 @@
       "key": "politics",
       "label": "Politics",
       "url": "/topics/politics/"
+    }
+  ],
+  "PublicBenefitsAIDecisionSupport": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
     }
   ],
   "PublicCompanyRegulatoryBurden": [
@@ -117571,6 +117597,13 @@
       "key": "science",
       "label": "Science",
       "url": "/topics/science/"
+    }
+  ],
+  "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
     }
   ],
   "tefan-cong-hui-kaiche-dao-hui-zuoshi-ai-ruhe-jinru-zhenshi-shijie-gkwrijeopcilaoo4hwtn2dns": [

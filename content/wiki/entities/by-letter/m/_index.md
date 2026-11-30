@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "m"
-wiki_total_pages: 14944
+wiki_total_pages: 14946
 wiki_pages:
   - key: "MarchOnWashington1963"
     title: "1963 March on Washington"
@@ -1496,6 +1496,9 @@ wiki_pages:
   - key: "Michigan"
     title: "Michigan"
     url: "/wiki/entities/michigan/"
+  - key: "MichiganMIDASUnemploymentSystem"
+    title: "Michigan MIDAS Unemployment System"
+    url: "/wiki/entities/michiganmidasunemploymentsystem/"
   - key: "MickJagger"
     title: "Mick Jagger"
     url: "/wiki/entities/mickjagger/"

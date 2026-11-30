@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3969
+topic_total_pages: 3973
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -1447,6 +1447,9 @@ topic_concepts:
   - key: "AutomatedPerformanceMarketing"
     title: "Automated Performance Marketing"
     url: "/wiki/concepts/automatedperformancemarketing/"
+  - key: "AutomationBias"
+    title: "Automation Bias"
+    url: "/wiki/concepts/automationbias/"
   - key: "AutomationDisplacementEffect"
     title: "Automation Displacement Effect"
     url: "/wiki/concepts/automationdisplacementeffect/"
@@ -4330,6 +4333,9 @@ topic_concepts:
   - key: "PublicWebArchiving"
     title: "Public Web Archiving"
     url: "/wiki/concepts/publicwebarchiving/"
+  - key: "PublicBenefitsAIDecisionSupport"
+    title: "Public-Benefits AI Decision Support"
+    url: "/wiki/concepts/publicbenefitsaidecisionsupport/"
   - key: "PublicSectorVendorDependence"
     title: "Public-Sector Vendor Dependence"
     url: "/wiki/concepts/publicsectorvendordependence/"
@@ -7739,6 +7745,9 @@ topic_entities:
   - key: "MichelleWong"
     title: "Michelle Wong"
     url: "/wiki/entities/michellewong/"
+  - key: "MichiganMIDASUnemploymentSystem"
+    title: "Michigan MIDAS Unemployment System"
+    url: "/wiki/entities/michiganmidasunemploymentsystem/"
   - key: "MicoAILab"
     title: "Mico AI Lab"
     url: "/wiki/entities/micoailab/"
@@ -11205,6 +11214,9 @@ topic_sources:
   - key: "stars-in-their-ais-tech-is-changing-hollywood-6a917d0b63de6f7b41319a4b"
     title: "Stars in their AIs: tech is changing Hollywood"
     url: "/wiki/sources/stars-in-their-ais-tech-is-changing-hollywood-6a917d0b63de6f7b41319a4b/"
+  - key: "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128"
+    title: "States are betting on AI to catch SNAP errors"
+    url: "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
   - key: "tech-20260814-tech-pod-128-tech-20260814-tech-pod-128"
     title: "States rush to police AI deepfakes ahead of midterm elections"
     url: "/wiki/sources/tech-20260814-tech-pod-128-tech-20260814-tech-pod-128/"

@@ -13151,6 +13151,10 @@
     "title": "Automatic License Plate Reader",
     "url": "/wiki/concepts/automaticlicenseplatereader/"
   },
+  "AutomationBias": {
+    "title": "Automation Bias",
+    "url": "/wiki/concepts/automationbias/"
+  },
   "AutomationDisplacementEffect": {
     "title": "Automation Displacement Effect",
     "url": "/wiki/concepts/automationdisplacementeffect/"
@@ -67167,6 +67171,10 @@
     "title": "Michigan",
     "url": "/wiki/entities/michigan/"
   },
+  "MichiganMIDASUnemploymentSystem": {
+    "title": "Michigan MIDAS Unemployment System",
+    "url": "/wiki/entities/michiganmidasunemploymentsystem/"
+  },
   "MickJagger": {
     "title": "Mick Jagger",
     "url": "/wiki/entities/mickjagger/"
@@ -80211,6 +80219,10 @@
     "title": "Public-Benefit Private Value Capture",
     "url": "/wiki/concepts/publicbenefitprivatevaluecapture/"
   },
+  "PublicBenefitsAIDecisionSupport": {
+    "title": "Public-Benefits AI Decision Support",
+    "url": "/wiki/concepts/publicbenefitsaidecisionsupport/"
+  },
   "PublicBenefitsDataChillingEffect": {
     "title": "Public Benefits Data Chilling Effect",
     "url": "/wiki/concepts/publicbenefitsdatachillingeffect/"
@@ -86194,6 +86206,10 @@
   "SMTSolver": {
     "title": "SMT Solver",
     "url": "/wiki/concepts/smtsolver/"
+  },
+  "SNAPBenefitsProgram": {
+    "title": "Supplemental Nutrition Assistance Program / SNAP",
+    "url": "/wiki/entities/snapbenefitsprogram/"
   },
   "SOC2Audit": {
     "title": "SOC 2 Audit",
@@ -119978,6 +119994,10 @@
   "tech-20261127-1127-mp-tech-pod-128-tech-20261127-1127-mp-tech-pod-128": {
     "title": "California wants receipts on AI's impact on climate change",
     "url": "/wiki/sources/tech-20261127-1127-mp-tech-pod-128-tech-20261127-1127-mp-tech-pod-128/"
+  },
+  "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128": {
+    "title": "States are betting on AI to catch SNAP errors",
+    "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
   },
   "tefan-cong-fengwo-wangluo-dao-shouji-geming-yangyang-tan-yidong-tongxin-langchao-sanshinian-lhbvza29-24szqust-nwtm0z09-4": {
     "title": "特番｜从蜂窝网络到手机革命：杨旸谈移动通信浪潮三十年",
