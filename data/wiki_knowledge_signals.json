@@ -190535,6 +190535,22 @@
       "updated": "2026-11-17",
       "url": "/wiki/entities/larryadler/"
     },
+    "LarryCahill": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "SCIM9138229130 [SCIM9138229130].md",
+          "key": "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130",
+          "show": "Huberman Lab",
+          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+          "url": "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/larrycahill/"
+    },
     "LarryDavid": {
       "episode_count": 1,
       "show_count": 1,
@@ -264317,9 +264333,9 @@
       "url": "/wiki/concepts/postinfectiousreturntoactivity/"
     },
     "PostLearningArousalTagging": {
-      "episode_count": 5,
+      "episode_count": 6,
       "show_count": 1,
-      "source_note_count": 5,
+      "source_note_count": 6,
       "sources": [
         {
           "episode_file": "SCIM6024056343 [SCIM6024056343].md",
@@ -264355,9 +264371,16 @@
           "show": "Huberman Lab",
           "title": "How to Use Exercise to Improve Your Brain’s Health, Longevity & Performance",
           "url": "/wiki/sources/how-to-use-exercise-to-improve-your-brains-health-longevity-performance-scim5355702949/"
+        },
+        {
+          "episode_file": "SCIM9138229130 [SCIM9138229130].md",
+          "key": "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130",
+          "show": "Huberman Lab",
+          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+          "url": "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
         }
       ],
-      "updated": "2026-10-11",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/postlearningarousaltagging/"
     },
     "PostPlagueSocialMobility": {
@@ -277971,9 +277994,9 @@
       "url": "/wiki/concepts/reconstructionrollback/"
     },
     "ReconstructiveMemory": {
-      "episode_count": 7,
+      "episode_count": 8,
       "show_count": 3,
-      "source_note_count": 7,
+      "source_note_count": 8,
       "sources": [
         {
           "episode_file": "SCIM5781519002 [SCIM5781519002].md",
@@ -278023,9 +278046,16 @@
           "show": "Revisionist History",
           "title": "A Polite Word for Liar",
           "url": "/wiki/sources/a-polite-word-for-liar-a-polite-word-for-liar/"
+        },
+        {
+          "episode_file": "SCIM9138229130 [SCIM9138229130].md",
+          "key": "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130",
+          "show": "Huberman Lab",
+          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+          "url": "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/reconstructivememory/"
     },
     "RecordAndReplay": {
@@ -298431,6 +298461,22 @@
       "updated": "2026-10-10",
       "url": "/wiki/entities/sewingmachinebandfilm/"
     },
+    "SexAsBiologicalVariable": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "SCIM9138229130 [SCIM9138229130].md",
+          "key": "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130",
+          "show": "Huberman Lab",
+          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+          "url": "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/sexasbiologicalvariable/"
+    },
     "SexCounselingNonjudgmentalBoundary": {
       "episode_count": 1,
       "show_count": 1,
@@ -316196,6 +316242,22 @@
       ],
       "updated": "2026-10-11",
       "url": "/wiki/concepts/stresseatingrewardloop/"
+    },
+    "StressMemoryInvertedU": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "SCIM9138229130 [SCIM9138229130].md",
+          "key": "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130",
+          "show": "Huberman Lab",
+          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+          "url": "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/stressmemoryinvertedu/"
     },
     "StressRehearsalAndPreparedResponse": {
       "episode_count": 1,

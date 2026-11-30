@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "l"
-wiki_total_pages: 14943
+wiki_total_pages: 14944
 wiki_pages:
   - key: "LiuBeiHanzhongKingship219LateHan"
     title: "219年刘备称汉中王后的布局 / Liu Bei's Post-Hanzhong Kingship Settlement (219 CE)"
@@ -164,6 +164,9 @@ wiki_pages:
   - key: "LarryBaker"
     title: "Larry Baker"
     url: "/wiki/entities/larrybaker/"
+  - key: "LarryCahill"
+    title: "Larry Cahill"
+    url: "/wiki/entities/larrycahill/"
   - key: "LarryDavid"
     title: "Larry David"
     url: "/wiki/entities/larrydavid/"

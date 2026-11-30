@@ -5,7 +5,7 @@ description: "Medicine, health, biology, space, climate, environment, psychology
 outputs: ["html"]
 topic_page: true
 topic_key: "science"
-topic_total_pages: 1750
+topic_total_pages: 1754
 topic_concepts:
   - key: "OilCrisis1973"
     title: "1973 Oil Crisis"
@@ -2311,6 +2311,9 @@ topic_concepts:
   - key: "SerotoninSocialWellbeingTools"
     title: "Serotonin Social Wellbeing Tools"
     url: "/wiki/concepts/serotoninsocialwellbeingtools/"
+  - key: "SexAsBiologicalVariable"
+    title: "Sex as a Biological Variable"
+    url: "/wiki/concepts/sexasbiologicalvariable/"
   - key: "SexDifferentiatedHypothalamicCircuits"
     title: "Sex-Differentiated Hypothalamic Circuits"
     url: "/wiki/concepts/sexdifferentiatedhypothalamiccircuits/"
@@ -2500,6 +2503,9 @@ topic_concepts:
   - key: "StressResponseRecovery"
     title: "Stress Response Recovery"
     url: "/wiki/concepts/stressresponserecovery/"
+  - key: "StressMemoryInvertedU"
+    title: "Stress–Memory Inverted-U"
+    url: "/wiki/concepts/stressmemoryinvertedu/"
   - key: "StretchingMobilitySafety"
     title: "Stretching and Mobility Safety / 拉伸与灵活性安全"
     url: "/wiki/concepts/stretchingmobilitysafety/"
@@ -3374,6 +3380,9 @@ topic_entities:
   - key: "KurtStenn"
     title: "Kurt Stenn / 库尔特·斯坦"
     url: "/wiki/entities/kurtstenn/"
+  - key: "LarryCahill"
+    title: "Larry Cahill"
+    url: "/wiki/entities/larrycahill/"
   - key: "LaurieSantos"
     title: "Laurie Santos"
     url: "/wiki/entities/lauriesantos/"
@@ -4842,6 +4851,9 @@ topic_sources:
   - key: "live-event-q-a-dr-andrew-huberman-at-the-moore-theatre-in-seattle-scim4148265964"
     title: "LIVE EVENT Q&A: Dr. Andrew Huberman at the Moore Theatre in Seattle"
     url: "/wiki/sources/live-event-q-a-dr-andrew-huberman-at-the-moore-theatre-in-seattle-scim4148265964/"
+  - key: "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130"
+    title: "Male and Female Differences in Memory | Dr. Larry Cahill"
+    url: "/wiki/sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130/"
   - key: "male-vs-female-brain-differences-how-they-arise-from-genes-hormones-dr-nirao-shah-scim8238911431"
     title: "Male vs. Female Brain Differences & How They Arise From Genes & Hormones | Dr. Nirao Shah"
     url: "/wiki/sources/male-vs-female-brain-differences-how-they-arise-from-genes-hormones-dr-nirao-shah-scim8238911431/"

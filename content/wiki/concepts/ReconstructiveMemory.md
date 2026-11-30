@@ -10,7 +10,8 @@ sources:
   - default-mp3-ywr3ahjkcgo-3a4a67ef76be15fef86950f56c608774-46517670-default-mp3-ywr3ahjkcgo-3a4a67ef76be15fef86950f56c608774-46517670
   - free-brian-williams-free-brian-williams
   - a-polite-word-for-liar-a-polite-word-for-liar
-last_updated: 2026-11-17
+  - male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130
+last_updated: 2026-11-30
 knowledge_schema: synthesis-v1
 ---
 
@@ -36,6 +37,8 @@ The Thomas episode connects this modern account to Ebbinghaus's forgetting curve
 
 *A Polite Word for Liar* adds desire, narrative improvement, and friendship to the reconstruction model. [[LarryAdler]] describes a wished-for glider position becoming remembered fact and openly demonstrates how a borrowed punchline can improve an anecdote. His conflicting Munich memory with [[JohnWeitz]], and Weitz's later account combining elements of both earlier versions, show that revision can serve excitement, loyalty, restraint, correction, or several motives at once. The discrepancy therefore supports [[MemoryErrorCharacterInference]]: false content should be corrected, but the error alone does not reliably reveal stable moral character.
 
+The Cahill episode adds an adaptive-function boundary. [[LarryCahill]] argues that memory is accurate enough to guide survival and prediction while remaining constructive: perception and recall combine incomplete input with prior knowledge to build a coherent world. Emotional arousal can strengthen retention without converting reconstruction into a literal recording, and confidence remains a separate question from objective accuracy.
+
 ## Key Claims
 - Memory is a representation of the past, not an exact copy of the past.
 - Repeated exposure does not ensure accurate recall unless attention actively selects and encodes relevant details.
@@ -43,7 +46,7 @@ The Thomas episode connects this modern account to Ebbinghaus's forgetting curve
 - Source memory can fail, and retrieval can reopen context or narrative to updating while confidence rises even when repeated imagination or an incomplete trace obscures whether content came from action, perception, suggestion, or imagination.
 - Imagining the future draws on the same constructive machinery as remembering the past.
 - Expectations make perception efficient but can also hide changes and combine with emotion or inferred continuity to produce a more complete remembered event than the encoded sequence.
-- Vivid confidence can remain high while details, chronology, and narrative ownership drift, so early records and independent corroboration matter while motive remains a separate question.
+- Vivid confidence can remain high while details, chronology, and narrative ownership drift; emotional arousal may strengthen selected traces without certifying their accuracy, so early records and independent corroboration matter while motive remains a separate question.
 
 ## Evidence
 - Reconstruction frame - [[how-to-improve-your-memory-cognitive-function-at-any-age-dr-alan-castel-scim5781519002]] defines memory as a mental representation and says it is reconstructive rather than always accurate.
@@ -61,15 +64,18 @@ The Thomas episode connects this modern account to Ebbinghaus's forgetting curve
 - Chronology and source confusion - [[free-brian-williams-free-brian-williams]] uses a misplaced flying conversation and repeated interviews about an Iraq helicopter attack to illustrate time-slice and ownership errors.
 - Desire and narrative improvement - [[a-polite-word-for-liar-a-polite-word-for-liar]] uses Adler's glider error and admitted anecdotal borrowing to show how a preferred story can displace a less satisfying original.
 - Friendship and merged versions - [[a-polite-word-for-liar-a-polite-word-for-liar]] contrasts the Munich accounts and preserves Weitz's later version combining arrests with no resistance and distressed older women.
+- Adaptive construction - [[male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130]] presents gap filling and prior-knowledge integration as ordinary features that make memory useful for prediction rather than defects that make all recall arbitrary.
+- Emotion and confidence boundary - [[male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130]] distinguishes stronger emotional memory from infallibility and notes that confidence has been studied less consistently alongside objective accuracy under traumatic arousal.
 
 ## Counterevidence & Qualifications
-The sources do not claim memory is arbitrary or useless. Some memories are stable enough for learning, planning, relationships, and skilled action, but their reliability depends on attention, retrieval context, corroboration, emotion, and later interference. A magician's practitioner account illustrates these constraints but does not isolate their causal contributions. Reconsolidation is an opportunity for updating, not proof that any narrative intervention, psychedelic state, or repeated retelling will improve a memory. Weapon-focus, post-9/11 drift, imagination-inflation, eyewitness, and false-memory examples remain source summaries rather than a technical forensic-memory review; the reported September 11 consistency decline requires the underlying study, and general fallibility cannot determine Williams's intent, the correct Munich account, or the character meaning of a particular error. Adler's courageous conduct complicates a vanity explanation but does not establish accuracy or exclude self-dramatization in other settings.
+The sources do not claim memory is arbitrary or useless. Some memories are stable enough for learning, planning, relationships, and skilled action, but their reliability depends on attention, retrieval context, corroboration, emotion, and later interference. Stronger emotional retention does not prove literal replay, and Cahill's expert-witness caution reinforces that laboratory findings do not automatically resolve one person's legal account. A magician's practitioner account illustrates these constraints but does not isolate their causal contributions. Reconsolidation is an opportunity for updating, not proof that any narrative intervention, psychedelic state, or repeated retelling will improve a memory. Weapon-focus, post-9/11 drift, imagination-inflation, eyewitness, and false-memory examples remain source summaries rather than a technical forensic-memory review; the reported September 11 consistency decline requires the underlying study, and general fallibility cannot determine Williams's intent, the correct Munich account, or the character meaning of a particular error. Adler's courageous conduct complicates a vanity explanation but does not establish accuracy or exclude self-dramatization in other settings.
 
 ## What Changed
 - Added longitudinal evidence separating durable confidence from declining consistency.
 - Added time-slice error as a specific chronology failure within reconstructive recall.
 - Added desire-driven story improvement and later merging of incompatible versions.
 - Clarified that a plausible memory mechanism does not settle intent, character, historical accuracy, or professional verification duties.
+- Added the adaptive-function judgment that constructive gap filling can support prediction while emotional strength and confidence remain distinct from accuracy.
 
 ## Related Concepts
 - [[SelfTestingMemoryPractice]] - retrieval and correction method that improves later reconstruction.

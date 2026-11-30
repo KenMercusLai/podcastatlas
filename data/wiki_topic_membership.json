@@ -58364,6 +58364,13 @@
       "url": "/topics/culture/"
     }
   ],
+  "LarryCahill": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
+    }
+  ],
   "LarryElder": [
     {
       "key": "politics",
@@ -86189,6 +86196,13 @@
       "url": "/topics/culture/"
     }
   ],
+  "SexAsBiologicalVariable": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
+    }
+  ],
   "SexDifferentiatedHypothalamicCircuits": [
     {
       "key": "science",
@@ -91239,6 +91253,13 @@
     }
   ],
   "StressBiologicalAging": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
+    }
+  ],
+  "StressMemoryInvertedU": [
     {
       "key": "science",
       "label": "Science",
@@ -114574,6 +114595,13 @@
       "key": "culture",
       "label": "Culture",
       "url": "/topics/culture/"
+    }
+  ],
+  "male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130": [
+    {
+      "key": "science",
+      "label": "Science",
+      "url": "/topics/science/"
     }
   ],
   "male-vs-female-brain-differences-how-they-arise-from-genes-hormones-dr-nirao-shah-scim8238911431": [

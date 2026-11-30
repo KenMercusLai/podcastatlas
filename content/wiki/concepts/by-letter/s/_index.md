@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "s"
-wiki_total_pages: 11878
+wiki_total_pages: 11880
 wiki_pages:
   - key: "SixtyFortyPortfolio"
     title: "60/40 Portfolio"
@@ -857,6 +857,9 @@ wiki_pages:
   - key: "SettlerProvocationStrategy"
     title: "Settler Provocation Strategy"
     url: "/wiki/concepts/settlerprovocationstrategy/"
+  - key: "SexAsBiologicalVariable"
+    title: "Sex as a Biological Variable"
+    url: "/wiki/concepts/sexasbiologicalvariable/"
   - key: "SexCounselingNonjudgmentalBoundary"
     title: "Sex Counseling Nonjudgmental Boundary / 性咨询中的非评判边界"
     url: "/wiki/concepts/sexcounselingnonjudgmentalboundary/"
@@ -2594,6 +2597,9 @@ wiki_pages:
   - key: "StressUrinaryIncontinence"
     title: "Stress Urinary Incontinence / 压力性尿失禁"
     url: "/wiki/concepts/stressurinaryincontinence/"
+  - key: "StressMemoryInvertedU"
+    title: "Stress–Memory Inverted-U"
+    url: "/wiki/concepts/stressmemoryinvertedu/"
   - key: "StretchingMobilitySafety"
     title: "Stretching and Mobility Safety / 拉伸与灵活性安全"
     url: "/wiki/concepts/stretchingmobilitysafety/"

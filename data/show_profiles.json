@@ -664,14 +664,14 @@
       "earliest_episode_date": "2020-12-21",
       "latest_episode_date": "2026-11-30",
       "latest_episode_file": "SCIM9138229130 [SCIM9138229130].md",
-      "source_note_count": 444,
-      "topic_matched_source_note_count": 214,
+      "source_note_count": 445,
+      "topic_matched_source_note_count": 215,
       "topics": [
         {
           "key": "science",
           "label": "Science",
           "url": "/topics/science/",
-          "source_note_count": 202
+          "source_note_count": 203
         },
         {
           "key": "culture",
@@ -751,10 +751,10 @@
         }
       ],
       "start_here_episode_files": [
+        "SCIM9138229130 [SCIM9138229130].md",
         "SCIM7026611161 [SCIM7026611161].md",
         "SCIM7393383815 [SCIM7393383815].md",
-        "SCIM1222961716 [SCIM1222961716].md",
-        "SCIM9138229130 [SCIM9138229130].md"
+        "SCIM1222961716 [SCIM1222961716].md"
       ]
     },
     "Long Now": {

@@ -44336,3 +44336,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | Male and Female Differences in Memory | Dr. Larry Cahill
+
+Added the [[HubermanLab]] interview with [[LarryCahill]] on constructive memory, emotional arousal, stress-hormone modulation, and biological sex in neuroscience. Created synthesis-first pages for Cahill, [[StressMemoryInvertedU]], and [[SexAsBiologicalVariable]], then resynthesized [[ReconstructiveMemory]] and [[PostLearningArousalTagging]] from each page's complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: memory is adaptive and constructive rather than a literal recording. Autonomic and hormonal activation can strengthen consolidation without making recall infallible, and the effect is nonlinear: moderate activation may help while very high or chronic activation can impair or fragment memory. Sex, gonadal-hormone state, menstrual cycle, and hormonal contraception may change group-average experimental patterns, but they do not determine an individual's ability or justify a universal cycle-based recommendation.
+
+No settled contradiction was adopted. The episode narrows a simple more-arousal-is-better account and reinforces that confidence, emotional vividness, and accuracy are separable. Amygdala laterality, gist-versus-detail, cycle-phase, contraception, beta-blocker, post-assault hormone, lazaroid, adolescent, testosterone, PTSD, and sex-specific approval claims remain episode-scoped because the supplied file is a structured podcast summary rather than the underlying studies, systematic reviews, regulatory record, or clinical guidance. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,322 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

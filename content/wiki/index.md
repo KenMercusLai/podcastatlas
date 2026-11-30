@@ -5454,6 +5454,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37](sources/a2f80cf4-a36c-4650-9801-56e2049fdc08-a2f80cf4-a36c-4650-9801-56e2049fdc08.md) — What's Next year-end review on AI bubble measures, capex ROI, GPU rental prices, model-company revenue, credit spreads, and free cash flow.
 - [697. Whose Game Are You Playing?](sources/default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825-default-mp3-ywr3ahjkcgo-6abee3c124a8134e46fbc03d3d8edac7-63678825.md) — Freakonomics Radio conversation on voluntary game constraints, playfulness, metric value capture, and preserving plural values alongside useful measurement.
 - [PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business](sources/vmp6932455514-vmp6932455514.md) — How I Built This interview on paid demand tests, a narrow freshness-led offer, centralized dough preparation, founder role fit, and controlled franchise expansion.
+- [Male and Female Differences in Memory | Dr. Larry Cahill](sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130.md) — Huberman Lab interview on constructive memory, stress-hormone modulation, nonlinear arousal effects, sex-aware neuroscience, and clinical-evidence limits.
 
 ## Entities
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
@@ -20503,6 +20504,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Jin Xing (So-Young) / 金星（新氧）](entities/JinXingSoYoung.md) — 新氧创始人兼CEO，以供给端控制、长期复购和资本纪律解释公司的二次创业。
 - [Adam Goldberg](entities/AdamGoldberg.md) — PopUp Bagels founder and chief brand officer connecting customer-led ritual, menu discipline, specialist delegation, and founder role fit.
 - [PopUp Bagels](entities/PopUpBagels.md) — Premium bagel chain scaling hot locally finished products through a narrow menu, commissaries, and multi-unit franchise partners.
+- [Larry Cahill](entities/LarryCahill.md) — Neuroscientist connecting emotional-memory modulation, stress-hormone timing, constructive recall, and sex-aware experimental design.
 
 ## Concepts
 - [Mammoth Steppe](concepts/MammothSteppe.md) — Cold, dry Pleistocene forage biome whose contraction stressed and fragmented mammoth populations.
@@ -32504,5 +32506,7 @@ This file is maintained by the LLM. Updated on every ingest.
 
 - [Complex Service Chain Operating System / 复杂服务连锁操作系统](concepts/ComplexServiceChainOperatingSystem.md) — 以总部控制、有限服务、培训、可见流程、激励设计、复购和单店经济复制高信任服务的系统。
 - [Commissary-Based Fresh-Food Scaling](concepts/CommissaryBasedFreshFoodScaling.md) — Centralized high-variance preparation paired with local freshness-critical finishing across restaurant locations.
+- [Stress–Memory Inverted-U](concepts/StressMemoryInvertedU.md) — Nonlinear model in which moderate acute activation may strengthen memory while excessive, prolonged, or mismatched activation can impair it.
+- [Sex as a Biological Variable](concepts/SexAsBiologicalVariable.md) — Research-design principle for inclusion, stratified analysis, mechanism testing, and qualified interpretation of sex-associated effects.
 
 ## Syntheses
