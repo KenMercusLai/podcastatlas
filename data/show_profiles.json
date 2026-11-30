@@ -3523,10 +3523,10 @@
       ]
     },
     "端聞 | 端傳媒新聞播客": {
-      "episode_count": 24,
+      "episode_count": 25,
       "earliest_episode_date": "2026-09-02",
-      "latest_episode_date": "2026-11-25",
-      "latest_episode_file": "fd1dff2221c6059b14dbae1c9b96e032 [fd1dff2221c6059b14dbae1c9b96e032.mp3？aid=6b06b256ea5e837f8fe77554&chid=66b07190af99592.282].md",
+      "latest_episode_date": "2026-11-30",
+      "latest_episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
       "source_note_count": 24,
       "topic_matched_source_note_count": 12,
       "topics": [
