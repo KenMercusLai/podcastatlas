@@ -10,7 +10,8 @@ sources:
   - tech-20261102-1102-mp-tech-pod-128-tech-20261102-1102-mp-tech-pod-128
   - allin-e296-ch-allin-e296-ch
   - in-the-life-of-prime-ais-latest-maths-triumph-0543079e679f77fa9c07ce929a73b21f
-last_updated: 2026-11-23
+  - 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+last_updated: 2026-11-30
 knowledge_schema: synthesis-v1
 ---
 
@@ -22,7 +23,7 @@ AI for Math is the effort to use AI systems to solve, formalize, verify, extend,
 ## Current Synthesis
 The wiki treats AI for Math as a capability stack, a high-throughput discovery loop, and a governance problem. [[HongLetong]]'s [[Axiom]] source frames the stack around provers, conjecturers, knowledge bases, [[AutoFormalization]], [[LeanTheoremProver]], [[Mathlib]], and [[InteractiveTheoremProving]]. The [[TheIntelligence]] episode adds a public legitimacy test around a claimed [[OpenAI]] solution to the [[NavierStokesEquations|Navier-Stokes problem]], while later sources describe a much larger batch of machine-generated work. [[AlexKontorovich]] extends the distinction into education and labor: fast proof generation can make checked answers abundant while explanation, elegance, originality, importance, human absorption, and evidence of personal understanding remain scarce.
 
-The newest Economist episode adds the field's most consequential reported case: [[LevanAlpoge]] allegedly used [[Claude]] and [[LeanTheoremProver|Lean]] to prove the [[RiemannHypothesis]] in roughly 17 million lines of formal code. The wiki does not treat the hypothesis as settled from this account. Instead, the report sharpens the separation among successful compilation, correct formalization, independent review, conceptual explanation, priority, and community acceptance. A machine-checkable artifact can make the correctness test more tractable while making human comprehension dramatically harder.
+The two newest sources add the field's most consequential reported case: [[LevanAlpoge]] allegedly used [[Claude]] and [[LeanTheoremProver|Lean]] to prove the [[RiemannHypothesis]] in roughly 17 million lines of formal code, with a later episode also describing a roughly 76,000-line compact form and a resource-intensive independent build. The wiki does not treat the hypothesis as settled from these accounts. The newer discussion sharpens the distinction among successful compilation, correct formalization, allowed axioms and dependencies, metaprogramming and kernel integrity, reproducible checking, conceptual explanation, priority, and community acceptance. It also makes agent progress more concrete: compiler feedback, self-repair, longer context, formal-language data, and reliable verification can extend task horizons, while theory creation, research taste, and problem choice remain less demonstrated.
 
 ## Key Claims
 - A useful AI math system needs a prover, conjecturer, knowledge base, and [[AutoFormalization]] layer.
@@ -42,13 +43,14 @@ The newest Economist episode adds the field's most consequential reported case: 
 - Understanding and assessment - [[tech-20261102-1102-mp-tech-pod-128-tech-20261102-1102-mp-tech-pod-128]] distinguishes machine verification from human understanding and predicts more emphasis on explanation, oral defense, and discussion.
 - Complexity-theory claim - [[allin-e296-ch-allin-e296-ch]] reports an unverified OpenAI paper claiming subexponential performance for a class of 3SAT problems, while distinguishing a challenge to the exponential time hypothesis from P equals NP.
 - Riemann-hypothesis claim - [[in-the-life-of-prime-ais-latest-maths-triumph-0543079e679f77fa9c07ce929a73b21f]] reports a Claude-assisted, 17-million-line Lean proof and independent recompilation while supplying neither the artifact nor an accessible mathematical account.
+- Long-horizon verification loop - [[9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1]] links mathematical-agent progress to compiler feedback, error repair, longer context, reinforcement learning, collaboration, and stronger correctness signals, while reporting both successful core compilation and unresolved checker, metaprogramming, kernel, and exposition questions.
 
 ## Counterevidence & Qualifications
-The Axiom source is founder-facing and optimistic about systems built around formal proof. The OpenAI and Riemann-hypothesis discussions are fast-moving secondary accounts and do not independently validate the claimed results, counts, novelty, or practical importance. Lean checking can validate formal derivations relative to encoded statements without settling whether the statements were formalized correctly, dependencies are acceptable, the work is original, or it removes a real scientific bottleneck. The newest episode supplies no code, build record, conventional paper, or independent expert review, so the Riemann hypothesis remains a reported claim rather than settled wiki knowledge. The exponential-time account likewise does not supply its paper or theorem statement and may compress the distinction between a restricted class and worst-case 3SAT. Predictions about expanded demand for mathematical interpretation and a new hiring equilibrium remain prospective.
+The Axiom source is founder-facing and optimistic about systems built around formal proof. The OpenAI and Riemann-hypothesis discussions are fast-moving secondary accounts and do not independently validate the claimed results, counts, novelty, or practical importance. Lean checking can validate formal derivations relative to encoded statements without settling whether the statements were formalized correctly, dependencies are acceptable, metaprogramming stayed within trusted boundaries, the kernel was secure, the work is original, or it removes a real scientific bottleneck. The newest episode adds reported build details but still supplies no repository, exact statement, audit record, conventional proof, or completed community review, so the Riemann hypothesis remains a reported claim rather than settled wiki knowledge. The exponential-time account likewise does not supply its paper or theorem statement and may compress the distinction between a restricted class and worst-case 3SAT. Predictions about expanded demand for mathematical interpretation and a new hiring equilibrium remain prospective.
 
 ## What Changed
-- Added the reported Riemann-hypothesis proof as an extreme machine-verification and human-interpretability case.
-- Expanded the verification boundary to include correct formalization, dependencies, reproducible builds, readable explanation, and mathematical acceptance.
+- Added independent-build resource costs, checker limits, metaprogramming, and kernel-security review to the Riemann-hypothesis case.
+- Added compiler-guided self-repair and reliable feedback as mechanisms extending mathematical-agent task horizons.
 
 ## Related Concepts
 - [[AIMathematician]] - long-run human and AI role target.

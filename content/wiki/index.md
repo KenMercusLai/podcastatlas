@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.md) — 硅谷101以黎曼猜想候选Lean证明拆解命题形式化、核心编译、内核信任、独立复验、人类理解与学界认可的不同门槛。
 - [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](sources/3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493.md) — 晚点聊从美国对外投资、境外算力和晶圆代工三条管制线，分析中国科技公司的融资、架构、供应链与资本应对。
 - [黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？](sources/9522787e0b45-9522787e0b45.md) — 科技乱炖连接英伟达治理与融资、持续智能体成本、模型工具选择，以及AI短剧剪辑、平台闭环和出海实践，并保留传闻与亲历的证据边界。
 - [CAN AI PRESERVE HUMAN EXPERTISE BEFORE IT DISAPPEARS | DREW HARRIS & DR. ALAN KADISH | SHEKHAR NATARAJAN](sources/default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036.md) — Tomorrow Today on named digital expert representation, contextual questioning, human escalation, institutional knowledge transfer, and unresolved labor and capability risks.

@@ -6,7 +6,8 @@ sources:
   - out-numbered-ais-contentious-maths-milestone-6aa3ce622e8bb8424c920cfb
   - schrodingers-chat-can-ai-and-scientists-co-exist-cc0f4a5a1edb896ae869b3d9c711bc4f
   - tech-20261102-1102-mp-tech-pod-128-tech-20261102-1102-mp-tech-pod-128
-last_updated: 2026-11-02
+  - 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+last_updated: 2026-11-30
 knowledge_schema: synthesis-v1
 ---
 
@@ -16,10 +17,10 @@ knowledge_schema: synthesis-v1
 AI-generated proof governance is the problem of deciding when a mathematical result produced or accelerated by AI should be accepted, credited, explained, and integrated into the human mathematical record.
 
 ## Current Synthesis
-The sources turn claimed [[OpenAI]] mathematics milestones into a governance problem. The issue is not only whether a proof is correct; it is also whether the route is inspectable, nearby and unpublished human work is handled fairly, priority can be judged, and large volumes of cumbersome but valid output can be absorbed. If proof production becomes abundant, institutions may need to reward verification, explanation, problem choice, teaching, and usefulness without pretending those roles are equivalent to authorship or demonstrated personal understanding.
+The sources turn claimed [[OpenAI]] and [[Claude]] mathematics milestones into a layered governance problem. Acceptance cannot collapse into either “the code compiled” or “a person understands it”: reviewers need to distinguish faithful statement encoding, declared axioms and dependencies, trusted-kernel integrity, reproducible checking, authorship and priority, readable explanation, conceptual value, and community judgment. The reported [[RiemannHypothesis]] artifact makes infrastructure itself part of review because file scale, metaprogramming, warnings, checker limits, and incomplete human exposition can obstruct scrutiny without automatically falsifying the formal result. If proof production becomes abundant, institutions may need to reward verification, explanation, problem choice, teaching, and usefulness without pretending those roles are equivalent to authorship or demonstrated personal understanding.
 
 ## Key Claims
-- Mathematical acceptance depends on explanation and traceability, not only a final answer.
+- Mathematical acceptance depends on faithful formalization, trusted verification, explanation, and traceability, not only a final answer or successful build.
 - AI-agent proof production can blur authorship when many agents, tools, messages, and prior public or private work interact.
 - Priority disputes become harder when a lab can move quickly after hearing that human mathematicians are near a result.
 - AI math milestones may shift human mathematical value toward interpretation, verification, taste, and conceptual synthesis.
@@ -34,13 +35,14 @@ The sources turn claimed [[OpenAI]] mathematics milestones into a governance pro
 - Incentive redesign - [[schrodingers-chat-can-ai-and-scientists-co-exist-cc0f4a5a1edb896ae869b3d9c711bc4f]] asks how departments should organize credit when machines generate results and leading researchers direct, verify, explain, or select among them.
 - Elegance and absorption - [[schrodingers-chat-can-ai-and-scientists-co-exist-cc0f4a5a1edb896ae869b3d9c711bc4f]] says reported outputs can favor cumbersome counterexamples or solutions over the harmonious proofs human mathematicians value.
 - Understanding, provenance, and institutions - [[tech-20261102-1102-mp-tech-pod-128-tech-20261102-1102-mp-tech-pod-128]] separates machine verification from human understanding and raises prompt consent, unpublished-work, hiring, and graduate-training concerns.
+- Layered acceptance and infrastructure - [[9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1]] separates intended statement, formal encoding, axioms, core compilation, metaprogramming and kernel integrity, independent checkers, human exposition, and community acceptance while documenting the practical burden of reviewing a massive artifact.
 
 ## Counterevidence & Qualifications
-None of the three sources validates or invalidates the reported proofs, and all cover a fast-moving controversy rather than a completed review process. The page therefore treats the cases as governance signals, not settled mathematical facts. The newest source presents training on unpublished work as a concern, not a demonstrated provenance failure. Institutional redesign also remains prospective: abundant generated output does not by itself show which credit, assessment, or review system will produce better science.
+None of the four sources independently validates or invalidates the reported proofs, and all cover fast-moving controversies rather than completed review processes. The page therefore treats the cases as governance signals, not settled mathematical facts. Warnings and checker failure can reveal maintainability, transparency, or tooling limits without proving the theorem false; conversely, core compilation does not settle formalization fidelity or kernel security. Training on unpublished work remains a concern rather than a demonstrated provenance failure. Institutional redesign also remains prospective: abundant generated output does not by itself show which credit, assessment, or review system will produce better science.
 
 ## What Changed
-- Added unpublished-work, prompt-consent, and provenance concerns without promoting allegations to findings.
-- Separated proof acceptance from evidence of a human author's personal understanding.
+- Added a layered acceptance model spanning formalization, trusted computation, reproducibility, explanation, and communal judgment.
+- Added large-artifact infrastructure and metaprogramming review without treating warnings or checker failure as disproof.
 
 ## Related Concepts
 - [[AIForMath]] - broader domain where AI systems solve, formalize, or organize mathematics.
@@ -49,3 +51,5 @@ None of the three sources validates or invalidates the reported proofs, and all 
 - [[AIVerification]] - adjacent technical need for checking AI outputs.
 - [[ResearchTaste]] - human judgment layer likely to become more important when generated proof supply expands.
 - [[DemonstrableUnderstandingUnderAI]] - assessment problem created when a correct paper no longer proves its writer's mastery.
+- [[RiemannHypothesis]] - reported large-scale Lean case that exposes the layered acceptance problem.
+- [[AutoFormalization]] - statement-translation layer that precedes trustworthy checking.

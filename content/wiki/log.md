@@ -44272,3 +44272,19 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+
+Added the [[SiliconValley101]] discussion of the reported [[Claude]]-assisted [[RiemannHypothesis]] artifact, separating faithful theorem encoding, declared axioms and dependencies, successful [[LeanTheoremProver|Lean]] compilation, metaprogramming and kernel integrity, independent reproduction, readable explanation, and mathematical-community acceptance.
+
+Resynthesized [[RiemannHypothesis]], [[AIGeneratedProofGovernance]], [[AIForMath]], and [[LeanTheoremProver]] from each page's complete preserved evidence inventory before appending the new source once. Migrated [[AutoFormalization]] to synthesis-v1 from its complete bounded input and added the reverse translation problem created when formal proof precedes a mature human exposition.
+
+Core synthesis: successful core compilation is meaningful evidence for the encoded proposition inside a trusted environment, but it is not the same as a completed formalization audit, kernel-security review, human-understandable proof, or universal mathematical acceptance. Numerous code-quality warnings and a failed secondary checker expose maintainability and reproducibility limits without independently disproving the derivation.
+
+No settled contradiction was adopted. The 17-million-line artifact and roughly 76,000-line compact version are treated as distinct reported stages or representations. Build resources, warning counts, checker behavior, metaprogramming concerns, human-manuscript gaps, benchmark progress, human-versus-AI contribution, and future educational or social effects remain episode-scoped because the supplied file is a structured summary rather than the repository, build logs, formal statement, audit, completed paper, or community review. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,318 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

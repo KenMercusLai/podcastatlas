@@ -3985,9 +3985,9 @@
       "url": "/wiki/concepts/aiforai/"
     },
     "AIForMath": {
-      "episode_count": 7,
-      "show_count": 4,
-      "source_note_count": 7,
+      "episode_count": 8,
+      "show_count": 5,
+      "source_note_count": 8,
       "sources": [
         {
           "episode_file": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的 [lha_FAiWxTGet0QMbcOSts3cb5Vb].md",
@@ -4037,9 +4037,16 @@
           "show": "Economist Podcasts",
           "title": "In the life of prime: AI’s latest maths triumph",
           "url": "/wiki/sources/in-the-life-of-prime-ais-latest-maths-triumph-0543079e679f77fa9c07ce929a73b21f/"
+        },
+        {
+          "episode_file": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1 [9bea3e0f-8ae1-4832-a35a-cf4fd14608e1].md",
+          "key": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+          "show": "硅谷101",
+          "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+          "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/aiformath/"
     },
     "AIGeneratedAdvertising": {
@@ -4133,9 +4140,9 @@
       "url": "/wiki/concepts/aigeneratedportraitidentity/"
     },
     "AIGeneratedProofGovernance": {
-      "episode_count": 3,
-      "show_count": 2,
-      "source_note_count": 3,
+      "episode_count": 4,
+      "show_count": 3,
+      "source_note_count": 4,
       "sources": [
         {
           "episode_file": "Out-numbered： AI’s contentious maths milestone [6aa3ce622e8bb8424c920cfb].md",
@@ -4157,9 +4164,16 @@
           "show": "Marketplace Tech",
           "title": "What it means when AI helps solve complex math problems",
           "url": "/wiki/sources/tech-20261102-1102-mp-tech-pod-128-tech-20261102-1102-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1 [9bea3e0f-8ae1-4832-a35a-cf4fd14608e1].md",
+          "key": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+          "show": "硅谷101",
+          "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+          "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
         }
       ],
-      "updated": "2026-11-02",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/aigeneratedproofgovernance/"
     },
     "AIGeneratedPullRequestBurden": {
@@ -29427,6 +29441,29 @@
       ],
       "updated": "2026-09-07",
       "url": "/wiki/concepts/autismsupportsystems/"
+    },
+    "AutoFormalization": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的 [lha_FAiWxTGet0QMbcOSts3cb5Vb].md",
+          "key": "137-dui-hong-letong-de-4-xiaoshi-fangtan-ai-for-math-ba-shuxue-biancheng-lean-shuxue-tianshu-zhong-de-zhengming-zhijue-bei-chuangzao-yu-bei-faxian-de-lha-faiwxtget0qmbcosts3cb5vb",
+          "show": "张小珺Jùn｜商业访谈录",
+          "title": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的",
+          "url": "/wiki/sources/137-dui-hong-letong-de-4-xiaoshi-fangtan-ai-for-math-ba-shuxue-biancheng-lean-shuxue-tianshu-zhong-de-zhengming-zhijue-bei-chuangzao-yu-bei-faxian-de-lha-faiwxtget0qmbcosts3cb5vb/"
+        },
+        {
+          "episode_file": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1 [9bea3e0f-8ae1-4832-a35a-cf4fd14608e1].md",
+          "key": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+          "show": "硅谷101",
+          "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+          "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/autoformalization/"
     },
     "AutoRLProductionLoop": {
       "episode_count": 1,
@@ -191995,9 +192032,9 @@
       "url": "/wiki/concepts/leanstartupfeedbackloop/"
     },
     "LeanTheoremProver": {
-      "episode_count": 2,
-      "show_count": 2,
-      "source_note_count": 2,
+      "episode_count": 3,
+      "show_count": 3,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的 [lha_FAiWxTGet0QMbcOSts3cb5Vb].md",
@@ -192012,9 +192049,16 @@
           "show": "Economist Podcasts",
           "title": "In the life of prime: AI’s latest maths triumph",
           "url": "/wiki/sources/in-the-life-of-prime-ais-latest-maths-triumph-0543079e679f77fa9c07ce929a73b21f/"
+        },
+        {
+          "episode_file": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1 [9bea3e0f-8ae1-4832-a35a-cf4fd14608e1].md",
+          "key": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+          "show": "硅谷101",
+          "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+          "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/leantheoremprover/"
     },
     "Leapmotor": {
@@ -284788,9 +284832,9 @@
       "url": "/wiki/entities/ridolfiplot/"
     },
     "RiemannHypothesis": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "0543079e679f77fa9c07ce929a73b21f [0543079e679f77fa9c07ce929a73b21f.mp3？aid=6b041882eb893786ae9e232d&chid=d556eb54-6160-4.281].md",
@@ -284798,9 +284842,16 @@
           "show": "Economist Podcasts",
           "title": "In the life of prime: AI’s latest maths triumph",
           "url": "/wiki/sources/in-the-life-of-prime-ais-latest-maths-triumph-0543079e679f77fa9c07ce929a73b21f/"
+        },
+        {
+          "episode_file": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1 [9bea3e0f-8ae1-4832-a35a-cf4fd14608e1].md",
+          "key": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+          "show": "硅谷101",
+          "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+          "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/riemannhypothesis/"
     },
     "RifWar": {
