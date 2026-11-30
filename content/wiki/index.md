@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [解讀台灣九合一大選結果：游離選民去了哪裡？](sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282.md) — 端聞以新竹縣、台北、雲林、台中與台南拆解候選人、地方組織、投票率、跨黨流動與總體選票推論邊界。
 - [E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美](sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.md) — 硅谷101以黎曼猜想候选Lean证明拆解命题形式化、核心编译、内核信任、独立复验、人类理解与学界认可的不同门槛。
 - [191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招](sources/3dfdbeaa-042f-4374-932f-49e16034e493-3dfdbeaa-042f-4374-932f-49e16034e493.md) — 晚点聊从美国对外投资、境外算力和晶圆代工三条管制线，分析中国科技公司的融资、架构、供应链与资本应对。
 - [黄仁勋复职、Anthropic 破发、字节押注短剧：谁在支撑 AI 的万亿泡沫？](sources/9522787e0b45-9522787e0b45.md) — 科技乱炖连接英伟达治理与融资、持续智能体成本、模型工具选择，以及AI短剧剪辑、平台闭环和出海实践，并保留传闻与亲历的证据边界。
@@ -6222,11 +6223,12 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Yemeni Coffeehouses](entities/YemeniCoffeehouses.md) — U.S. cafe category joining Yemeni coffee heritage to late-night, alcohol-free community gathering.
 - [Sarah Gilbert](entities/SarahGilbert.md) — Online-community researcher connecting AI data extraction, access policy, contribution incentives, and pseudonymity.
 - [AskHistorians](entities/AskHistorians.md) — Reddit public-history community used as a case of mission-driven expert contribution.
-- [蒋万安 / Chiang Wan-an](entities/JiangWanan.md) — 台北市长与国民党政治人物，其家族资源、历次胜选结构与跨阵营号召力受到本期选战分析检验。
-- [沈伯洋 / Shen Po-yang](entities/ShenBoyang.md) — 以市政讨论与回应形象扩大好感、但仍需把独立选民软支持转化为投票率的台北市长挑战者。
+- [蒋万安 / Chiang Wan-an](entities/JiangWanan.md) — 在高投票率下清楚連任、並以晚期藍白協調更新跨陣營號召力判斷的台北市長。
+- [沈伯洋 / Shen Po-yang](entities/ShenBoyang.md) — 擴張部分傳統綠營外支持但未形成勝選聯盟的台北市長挑戰者。
 - [蒋孝严 / John Chiang Hsiao-yen](entities/JiangXiaoyan.md) — 曾任外交部长、总统府秘书长、台北立委与国民党副主席，并在本期构成蒋万安政治资源继承的网络桥梁。
 - [黄珊珊 / Vivian Huang](entities/HuangShanshan.md) — 前台北市长候选人，本期以其旧支持者界定左右当前选战的独立选民群体。
-- [中国国民党 / Kuomintang](entities/Kuomintang.md) — 本期从台北基本盘、派系支持、政治家族偏好与攻击议题适配观察的台湾政党。
+- [中国国民党 / Kuomintang](entities/Kuomintang.md) — 在台北展現藍白協調能力、但於新竹縣、雲林與台中呈現不同地方弱點的台灣政黨。
+- [民主進步黨 / Democratic Progressive Party](entities/DemocraticProgressiveParty.md) — 在數個傳統非優勢地區突破、同時於南部票倉面臨更強競爭的台灣政黨。
 - [Rick Smith](entities/RickSmith.md) — Axon founder and CEO connecting non-lethal product development, platform transformation, and human-controlled public-safety technology.
 - [Axon](entities/Axon.md) — Public-safety company evolving from Taser hardware into body cameras, cloud evidence, drones, and integrated response systems.
 - [Hadi Partovi](entities/HadiPartovi.md) — Board-level technical contributor credited with helping Axon's software-team, cloud-infrastructure, and identity transition.
@@ -20586,7 +20588,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Great-Power Summit Optics](concepts/GreatPowerSummitOptics.md) — Framework separating the legitimacy value of leader-level imagery from substantive diplomatic concessions.
 - [Endometriosis Diagnostic Research Pipeline](concepts/EndometriosisDiagnosticResearchPipeline.md) — Path from awareness and diverse data through molecular discovery to validated tests and non-hormonal treatments.
 - [Blockbuster Video-Game Cost Concentration](concepts/BlockbusterVideoGameCostConcentration.md) — Feedback loop joining rising production scale, incumbent attention, franchise risk aversion, hardware cost, and accessible-platform competition.
-- [Place-Based Candidate Evaluation / 地方本位候選人評價](concepts/PlaceBasedCandidateEvaluation.md) — 以地方生活可辨識性、具體需求與發展承諾超越政黨標籤來比較候選人。
+- [Place-Based Candidate Evaluation / 地方本位候選人評價](concepts/PlaceBasedCandidateEvaluation.md) — 以地方生活、政績、聲譽、具體需求與組織整合超越政黨標籤來比較候選人。
 - [Nonpartisan Local-Movement Autonomy / 非黨派地方運動自主](concepts/NonpartisanLocalMovementAutonomy.md) — 跨黨溝通但拒絕補償收編、陣營押注與選舉支持交換的地方運動原則。
 - [Movement-Method Institutionalization / 運動方法制度化](concepts/MovementMethodInstitutionalization.md) — 讓討論、組織、文化動員與監督方法在領袖和單一事件之後繼續運作的社區能力。
 - [Reciprocal-Labor Community Formation / 互助勞動型社群形成](concepts/ReciprocalLaborCommunityFormation.md) — 勞動密集產業、家庭共同生產與家庭間換工疊加形成地方關係的機制。
@@ -21090,9 +21092,11 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Human Knowledge Commons Sustainability](concepts/HumanKnowledgeCommonsSustainability.md) — How open human knowledge remains renewable when AI answers, licensing, access walls, and contribution incentives interact.
 - [Pseudonymous Participation Verification Tradeoff](concepts/PseudonymousParticipationVerificationTradeoff.md) — Tension between bot-resistant identity checks and privacy-preserving participation.
 - [政治家族资源优势 / Political Family Resource Advantage](concepts/PoliticalFamilyResourceAdvantage.md) — 家族身份、媒体注意、选区网络与党内投资在候选人尚未证明独立能力前形成的政治入场优势。
-- [跨阵营选举号召力 / Cross-Camp Electoral Appeal](concepts/CrossCampElectoralAppeal.md) — 区分候选人突破政党基本盘的个人能力，与分票、投票率或有利地域结构下的胜选。
+- [跨阵营选举号召力 / Cross-Camp Electoral Appeal](concepts/CrossCampElectoralAppeal.md) — 區分候選人突破政黨基本盤的能力，與分票、投票率、地域結構或單一勝負結果。
 - [选战定义策略 / Campaign Definition Strategy](concepts/CampaignDefinitionStrategy.md) — 以议题显著性、目标适配和可信正面对照同时定义对手与自己的竞选机制。
-- [软支持者投票率竞争 / Soft-Support Turnout Competition](concepts/SoftSupportTurnoutCompetition.md) — 围绕弱党派依附支持者是否真正投票展开、可通过动员或降温改变结果的竞争。
+- [软支持者投票率竞争 / Soft-Support Turnout Competition](concepts/SoftSupportTurnoutCompetition.md) — 弱黨派依附選民在參與、棄投與晚期轉向之間決定結果的競爭。
+- [Local Electoral Voter Mobility / 地方選舉選民流動性](concepts/LocalElectoralVoterMobility.md) — 政黨基本盤仍存在時，候選人、地方組織、聯盟與時點改變投票選擇的能力。
+- [Aggregate Electoral Transfer Inference Boundary / 總體選票轉移推論邊界](concepts/AggregateElectoralTransferInference.md) — 總體票差可約束敘事，卻不能單獨識別個體轉投、棄投或新增投票。
 - [Education Spending Mobility Trap](concepts/EducationSpendingMobilityTrap.md) — Defensive tutoring, sport, enrichment, and credential spending that raises household cost without equalizing mobility.
 - [Aspiring Outsider Villain](concepts/AspiringOutsiderVillain.md) — Cultural pattern portraying working-class entrants to elite institutions as deceptive, dangerous, or undeserving of advancement.
 - [Institutional Validation Product-Market Fit](concepts/InstitutionalValidationProductMarketFit.md) — Adoption pattern in which credible professional use and direct demonstration unlock trust for an unfamiliar product.

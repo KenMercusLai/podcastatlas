@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11872
+wiki_total_pages: 11874
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -701,6 +701,9 @@ wiki_pages:
   - key: "Ageotypes"
     title: "Ageotypes"
     url: "/wiki/concepts/ageotypes/"
+  - key: "AggregateElectoralTransferInference"
+    title: "Aggregate Electoral Transfer Inference Boundary / 總體選票轉移推論邊界"
+    url: "/wiki/concepts/aggregateelectoraltransferinference/"
   - key: "AggregateIndicatorsLivedExperienceGap"
     title: "Aggregate Indicators Lived Experience Gap"
     url: "/wiki/concepts/aggregateindicatorslivedexperiencegap/"

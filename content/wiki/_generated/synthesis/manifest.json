@@ -1,8 +1,8 @@
 {
   "content_date": "2026-11-23",
   "corpus": {
-    "episode_count": 5318,
-    "source_count": 5318
+    "episode_count": 5319,
+    "source_count": 5319
   },
   "generated": true,
   "global": {
@@ -19,7 +19,7 @@
     "pending_ingests": 0,
     "pending_topics": []
   },
-  "overview_commit": "c2e3d22c2cd9c9937f7a8cb5cf63add1378fd706",
+  "overview_commit": "39506d9c07447670400d4adec5de44e8a6af7ab7",
   "overview_digest": "3cf58b26bac0e8c206c5447daf8ad3cbfa966384984d98f82baa015076b11f3c",
   "paragraph_count": 812,
   "schema_version": 1,

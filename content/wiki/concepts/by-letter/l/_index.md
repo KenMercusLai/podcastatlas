@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "l"
-wiki_total_pages: 11872
+wiki_total_pages: 11874
 wiki_pages:
   - key: "LisbonEarthquake1755"
     title: "1755 Lisbon Earthquake"
@@ -722,6 +722,9 @@ wiki_pages:
   - key: "LocalDeityGovernance"
     title: "Local Deity Governance"
     url: "/wiki/concepts/localdeitygovernance/"
+  - key: "LocalElectoralVoterMobility"
+    title: "Local Electoral Voter Mobility / 地方選舉選民流動性"
+    url: "/wiki/concepts/localelectoralvotermobility/"
   - key: "LocalEliteProxySelection"
     title: "Local Elite Proxy Selection / 地方豪强代理人选择"
     url: "/wiki/concepts/localeliteproxyselection/"

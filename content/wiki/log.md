@@ -44288,3 +44288,19 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | 解讀台灣九合一大選結果：游離選民去了哪裡？
+
+Added the [[DuanwenNewsPodcast|端聞 / 端傳媒新聞播客]] analysis of heterogeneous local-election results in Hsinchu County, Taipei, Yunlin, Taichung, and Tainan.
+
+Created synthesis-first pages for [[DemocraticProgressiveParty|民主進步黨]], [[LocalElectoralVoterMobility|地方選舉選民流動性]], and [[AggregateElectoralTransferInference|總體選票轉移推論邊界]]. Resynthesized [[JiangWanan|蔣萬安]], [[ShenBoyang|沈伯洋]], [[Kuomintang|中國國民黨]], [[CrossCampElectoralAppeal|跨陣營選舉號召力]], [[SoftSupportTurnoutCompetition|軟支持者投票率競爭]], and [[PlaceBasedCandidateEvaluation|地方本位候選人評價]] from each page's complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: traditional party geography remains a baseline rather than a guarantee. Candidate quality, local performance, nomination cohesion, factional mobilization, late coalition cues, and opponent growth produced different mechanisms across counties. Taipei's 72.1% reported turnout did not favor Shen as expected; Chiang's clear win strengthens evidence of coalition breadth, while Shen's losing total may still contain support beyond the traditional Green electorate.
+
+The earlier Taipei forecast was revised rather than erased: weakly attached voters remained pivotal, but high participation had no fixed beneficiary and late preference movement mattered alongside mobilization. No broader settled contradiction was adopted. Exact former-Ko or former-Huang transfers, candidate effects, faction decline, vote shares, turnout, Beijing procurement consequences, and Taiwan's degree of polarization remain episode-scoped because the supplied file is a structured summary rather than official returns, full polling documentation, panel evidence, or a causal study. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,319 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

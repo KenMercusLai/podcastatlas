@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3623
+topic_total_pages: 3626
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -100,6 +100,9 @@ topic_concepts:
   - key: "AgentManagedAuditTrails"
     title: "Agent-Managed Audit Trails"
     url: "/wiki/concepts/agentmanagedaudittrails/"
+  - key: "AggregateElectoralTransferInference"
+    title: "Aggregate Electoral Transfer Inference Boundary / 總體選票轉移推論邊界"
+    url: "/wiki/concepts/aggregateelectoraltransferinference/"
   - key: "AIAccessToJustice"
     title: "AI Access To Justice"
     url: "/wiki/concepts/aiaccesstojustice/"
@@ -2719,6 +2722,9 @@ topic_concepts:
   - key: "LocalCivicInstitutionCapture"
     title: "Local Civic Institution Capture"
     url: "/wiki/concepts/localcivicinstitutioncapture/"
+  - key: "LocalElectoralVoterMobility"
+    title: "Local Electoral Voter Mobility / 地方選舉選民流動性"
+    url: "/wiki/concepts/localelectoralvotermobility/"
   - key: "LocalExposureElectoralSalience"
     title: "Local Exposure Electoral Salience"
     url: "/wiki/concepts/localexposureelectoralsalience/"
@@ -10875,6 +10881,9 @@ topic_sources:
   - key: "b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592"
     title: "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民"
     url: "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+  - key: "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282"
+    title: "解讀台灣九合一大選結果：游離選民去了哪裡？"
+    url: "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
   - key: "chule-shiyou-he-haixia-zhejie-yilang-zhanzheng-kaishi-suanji-nide-fuwuqi-le-keji-luandun"
     title: "除了石油和海峡，这届伊朗战争开始算计你的服务器了"
     url: "/wiki/sources/chule-shiyou-he-haixia-zhejie-yilang-zhanzheng-kaishi-suanji-nide-fuwuqi-le-keji-luandun/"

@@ -14192,6 +14192,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "AggregateElectoralTransferInference": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "AggregateIndicatorsLivedExperienceGap": [
     {
       "key": "economics",
@@ -61021,6 +61028,13 @@
       "key": "culture",
       "label": "Culture",
       "url": "/topics/culture/"
+    }
+  ],
+  "LocalElectoralVoterMobility": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "LocalExperienceAsCreativeArchive": [
@@ -109854,6 +109868,13 @@
       "key": "economics",
       "label": "Economics",
       "url": "/topics/economics/"
+    }
+  ],
+  "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "d6a57e77346c-d6a57e77346c": [

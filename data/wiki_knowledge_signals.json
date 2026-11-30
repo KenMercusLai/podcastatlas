@@ -13457,6 +13457,22 @@
       "updated": "2026-10-10",
       "url": "/wiki/concepts/ageotypes/"
     },
+    "AggregateElectoralTransferInference": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/aggregateelectoraltransferinference/"
+    },
     "AggregateIndicatorsLivedExperienceGap": {
       "episode_count": 6,
       "show_count": 3,
@@ -74967,9 +74983,9 @@
       "url": "/wiki/concepts/crossbordertechstartupstructuring/"
     },
     "CrossCampElectoralAppeal": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "b6c8b008370523ce9ee300c46a29db26 [b6c8b008370523ce9ee300c46a29db26.mp3？aid=6af3219e1f5126ac85b049f0&chid=66b07190af99592.281].md",
@@ -74977,9 +74993,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民",
           "url": "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/crosscampelectoralappeal/"
     },
     "CrossCategoryBrandTrust": {
@@ -84336,6 +84359,22 @@
       ],
       "updated": "2026-11-11",
       "url": "/wiki/entities/democraticparty/"
+    },
+    "DemocraticProgressiveParty": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/democraticprogressiveparty/"
     },
     "DemocraticRepublicOfCongo": {
       "episode_count": 4,
@@ -177795,9 +177834,9 @@
       "url": "/wiki/entities/jiangwan/"
     },
     "JiangWanan": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "b6c8b008370523ce9ee300c46a29db26 [b6c8b008370523ce9ee300c46a29db26.mp3？aid=6af3219e1f5126ac85b049f0&chid=66b07190af99592.281].md",
@@ -177805,9 +177844,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民",
           "url": "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/jiangwanan/"
     },
     "JiangXiangHeInternalUnity": {
@@ -188554,9 +188600,9 @@
       "url": "/wiki/entities/kunyangbattle/"
     },
     "Kuomintang": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "b6c8b008370523ce9ee300c46a29db26 [b6c8b008370523ce9ee300c46a29db26.mp3？aid=6af3219e1f5126ac85b049f0&chid=66b07190af99592.281].md",
@@ -188564,9 +188610,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民",
           "url": "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/kuomintang/"
     },
     "KurikaraBattle": {
@@ -204832,6 +204885,22 @@
       ],
       "updated": "2026-11-18",
       "url": "/wiki/concepts/localculturaleducationandcommunityresilience/"
+    },
+    "LocalElectoralVoterMobility": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/localelectoralvotermobility/"
     },
     "LocalExperienceAsCreativeArchive": {
       "episode_count": 3,
@@ -259415,9 +259484,9 @@
       "url": "/wiki/concepts/pistachiosupplyshock/"
     },
     "PlaceBasedCandidateEvaluation": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "753b29c45a3e89f16676f61be311b23a [753b29c45a3e89f16676f61be311b23a.mp3？aid=6afd6180990afed4ab817580&chid=66b07190af99592.281].md",
@@ -259425,9 +259494,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "台灣選舉漫遊錄：鐵票倉裡的搖擺區，是怎麼形成的？",
           "url": "/wiki/sources/taiwan-xuanju-manyoulu-tiepiaocanglide-yaobaiqu-shi-zenme-xingchengde-753b29c45a3e89f16676f61be311b23a/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/placebasedcandidateevaluation/"
     },
     "PlaceBasedDemocraticRecognition": {
@@ -300667,9 +300743,9 @@
       "url": "/wiki/entities/shenbao/"
     },
     "ShenBoyang": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "b6c8b008370523ce9ee300c46a29db26 [b6c8b008370523ce9ee300c46a29db26.mp3？aid=6af3219e1f5126ac85b049f0&chid=66b07190af99592.281].md",
@@ -300677,9 +300753,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民",
           "url": "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/shenboyang/"
     },
     "ShenDanLateHan": {
@@ -308279,9 +308362,9 @@
       "url": "/wiki/concepts/softbudgetfootballclubs/"
     },
     "SoftSupportTurnoutCompetition": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "b6c8b008370523ce9ee300c46a29db26 [b6c8b008370523ce9ee300c46a29db26.mp3？aid=6af3219e1f5126ac85b049f0&chid=66b07190af99592.281].md",
@@ -308289,9 +308372,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "蒋万安为何陷入苦战：政治世家光环、选战误判与台北关键选民",
           "url": "/wiki/sources/b6c8b008370523ce9ee300c46a29db26-b6c8b008370523ce9ee300c46a29db26mp3aid6af3219e1f5126ac85b049f0chid66b07190af99592/"
+        },
+        {
+          "episode_file": "d5aa42d3dac36f2552d94ed7d064626d [d5aa42d3dac36f2552d94ed7d064626d.mp3？aid=6b0cd928adf59e39f7916351&chid=66b07190af99592.282].md",
+          "key": "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282",
+          "show": "端聞 | 端傳媒新聞播客",
+          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+          "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/softsupportturnoutcompetition/"
     },
     "SoftTissueMobilizationWindow": {

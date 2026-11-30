@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "d"
-wiki_total_pages: 14937
+wiki_total_pages: 14938
 wiki_pages:
   - key: "DictionaryOfTheEnglishLanguage"
     title: "A Dictionary of the English Language"
@@ -1814,6 +1814,9 @@ wiki_pages:
   - key: "DuanXunLateHan"
     title: "段迅 / Duan Xun (Late Han)"
     url: "/wiki/entities/duanxunlatehan/"
+  - key: "DemocraticProgressiveParty"
+    title: "民主進步黨 / Democratic Progressive Party"
+    url: "/wiki/entities/democraticprogressiveparty/"
   - key: "DianWuQiang"
     title: "滇吾 / Dian Wu (Qiang leader)"
     url: "/wiki/entities/dianwuqiang/"

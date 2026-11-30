@@ -8667,6 +8667,10 @@
     "title": "Ageotypes",
     "url": "/wiki/concepts/ageotypes/"
   },
+  "AggregateElectoralTransferInference": {
+    "title": "Aggregate Electoral Transfer Inference Boundary / 總體選票轉移推論邊界",
+    "url": "/wiki/concepts/aggregateelectoraltransferinference/"
+  },
   "AggregateIndicatorsLivedExperienceGap": {
     "title": "Aggregate Indicators Lived Experience Gap",
     "url": "/wiki/concepts/aggregateindicatorslivedexperiencegap/"
@@ -29166,6 +29170,10 @@
   "DemocraticParty": {
     "title": "Democratic Party",
     "url": "/wiki/entities/democraticparty/"
+  },
+  "DemocraticProgressiveParty": {
+    "title": "民主進步黨 / Democratic Progressive Party",
+    "url": "/wiki/entities/democraticprogressiveparty/"
   },
   "DemocraticRepublicOfCongo": {
     "title": "Democratic Republic of the Congo / 刚果民主共和国",
@@ -61386,6 +61394,10 @@
   "LocalDeityGovernance": {
     "title": "Local Deity Governance",
     "url": "/wiki/concepts/localdeitygovernance/"
+  },
+  "LocalElectoralVoterMobility": {
+    "title": "Local Electoral Voter Mobility / 地方選舉選民流動性",
+    "url": "/wiki/concepts/localelectoralvotermobility/"
   },
   "LocalEliteProxySelection": {
     "title": "Local Elite Proxy Selection / 地方豪强代理人选择",
@@ -113666,6 +113678,10 @@
   "currency-chaos-in-argentina-summer-school": {
     "title": "Currency Chaos in Argentina (Summer School)",
     "url": "/wiki/sources/currency-chaos-in-argentina-summer-school/"
+  },
+  "d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282": {
+    "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
+    "url": "/wiki/sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282/"
   },
   "d5efc401": {
     "title": "Founder-Led Sales: He Learned to Sell and Closed 50 Customers",
