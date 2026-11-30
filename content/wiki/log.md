@@ -44366,3 +44366,21 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | Reign in Spain: the right wins victory
+
+Added the [[EconomistPodcasts]] episode on Spain's reported right-wing majority, the achievements and implementation failures of the [[ColombianPeaceAgreement]], and the student campaign against the [[OnionFuturesAct]].
+
+Created synthesis-first pages for [[SpanishPeoplesParty]], [[VoxSpain]], [[FARC]], [[JuanManuelSantos]], [[ColombianPeaceAgreement]], [[OnionFuturesAct]], [[PeaceAgreementImplementationGap]], and [[RegulatoryObsolescence]]. Resynthesized [[AlbertoNunezFeijoo]], [[SantiagoAbascal]], [[PedroSanchez]], [[Colombia]], [[GustavoPetro]], [[AbelardoDeLaEspriella]], and [[SecurityBacklashPolitics]] from each page's complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: the Spain forecast advances to a reported People's Party–Vox majority, with the remaining uncertainty shifting to cabinet and policy bargaining. Colombia's agreement retains a meaningful demobilisation and victim-centred core, but rural reform, land transfer, coca substitution, and security delivery remain incomplete; underimplementation can produce insecurity that is then used to discredit further implementation. The onion campaign frames institutional responsiveness as the ability to revisit a narrow legacy rule without assuming that age alone proves obsolescence.
+
+No settled contradiction was adopted. Election figures, coalition positions, peace-implementation statistics, political motives, market history, and repeal effects remain episode-scoped because the supplied file is a structured summary rather than official returns, the agreement and audits, tribunal or land records, market records, the statute, or a repeal analysis. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,324 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

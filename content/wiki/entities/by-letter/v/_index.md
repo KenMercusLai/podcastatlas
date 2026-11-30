@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "v"
-wiki_total_pages: 14946
+wiki_total_pages: 14952
 wiki_pages:
   - key: "VacheronConstantin"
     title: "Vacheron Constantin"
@@ -365,6 +365,9 @@ wiki_pages:
   - key: "VOO"
     title: "VOO / Vanguard S&P 500 ETF"
     url: "/wiki/entities/voo/"
+  - key: "VoxSpain"
+    title: "Vox (Spain)"
+    url: "/wiki/entities/voxspain/"
   - key: "VoyagerGoldenRecord"
     title: "Voyager Golden Record"
     url: "/wiki/entities/voyagergoldenrecord/"

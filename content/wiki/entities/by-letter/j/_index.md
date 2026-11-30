@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "j"
-wiki_total_pages: 14946
+wiki_total_pages: 14952
 wiki_pages:
   - key: "JinghuHighSpeedRail"
     title: "Beijing-Shanghai High-Speed Railway / 京沪高铁"
@@ -1577,6 +1577,9 @@ wiki_pages:
   - key: "JuanAndresGuerreroSaade"
     title: "Juan Andres Guerrero Saade"
     url: "/wiki/entities/juanandresguerrerosaade/"
+  - key: "JuanManuelSantos"
+    title: "Juan Manuel Santos"
+    url: "/wiki/entities/juanmanuelsantos/"
   - key: "JuanPabloGospinoGomez"
     title: "Juan Pablo Gospino-Gomez"
     url: "/wiki/entities/juanpablogospinogomez/"

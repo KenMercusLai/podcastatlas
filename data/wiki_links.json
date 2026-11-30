@@ -23827,6 +23827,10 @@
     "title": "Colombia",
     "url": "/wiki/entities/colombia/"
   },
+  "ColombianPeaceAgreement": {
+    "title": "Colombian Peace Agreement",
+    "url": "/wiki/entities/colombianpeaceagreement/"
+  },
   "ColonPolypRiskStratification": {
     "title": "Colon Polyp Risk Stratification",
     "url": "/wiki/concepts/colonpolypriskstratification/"
@@ -35826,6 +35830,10 @@
   "FAIR": {
     "title": "FAIR",
     "url": "/wiki/entities/fair/"
+  },
+  "FARC": {
+    "title": "FARC",
+    "url": "/wiki/entities/farc/"
   },
   "FAST": {
     "title": "贵州天眼 / FAST",
@@ -55207,6 +55215,10 @@
     "title": "Juan Andres Guerrero Saade",
     "url": "/wiki/entities/juanandresguerrerosaade/"
   },
+  "JuanManuelSantos": {
+    "title": "Juan Manuel Santos",
+    "url": "/wiki/entities/juanmanuelsantos/"
+  },
   "JuanPabloGospinoGomez": {
     "title": "Juan Pablo Gospino-Gomez",
     "url": "/wiki/entities/juanpablogospinogomez/"
@@ -73007,6 +73019,10 @@
     "title": "Ongaku Kissa",
     "url": "/wiki/concepts/ongakukissa/"
   },
+  "OnionFuturesAct": {
+    "title": "Onion Futures Act",
+    "url": "/wiki/entities/onionfuturesact/"
+  },
   "OnitsukaTiger": {
     "title": "Onitsuka Tiger / 鬼冢虎",
     "url": "/wiki/entities/onitsukatiger/"
@@ -75386,6 +75402,10 @@
   "PazziFamily": {
     "title": "Pazzi family",
     "url": "/wiki/entities/pazzifamily/"
+  },
+  "PeaceAgreementImplementationGap": {
+    "title": "Peace Agreement Implementation Gap",
+    "url": "/wiki/concepts/peaceagreementimplementationgap/"
   },
   "PeaceInfrastructure": {
     "title": "Peace Infrastructure",
@@ -82962,6 +82982,10 @@
   "RegulatedWorkflowWedge": {
     "title": "Regulated Workflow Wedge",
     "url": "/wiki/concepts/regulatedworkflowwedge/"
+  },
+  "RegulatoryObsolescence": {
+    "title": "Regulatory Obsolescence",
+    "url": "/wiki/concepts/regulatoryobsolescence/"
   },
   "RegulatoryProductLaunchDelay": {
     "title": "Regulatory Product Launch Delay",
@@ -91794,6 +91818,10 @@
   "SpanishImperialMonopolyVulnerability": {
     "title": "Spanish Imperial Monopoly Vulnerability",
     "url": "/wiki/concepts/spanishimperialmonopolyvulnerability/"
+  },
+  "SpanishPeoplesParty": {
+    "title": "Spanish People's Party",
+    "url": "/wiki/entities/spanishpeoplesparty/"
   },
   "SparseRecordDeathCauseInference": {
     "title": "史料稀缺下的死因推断 / Death-Cause Inference Under Sparse Records",
@@ -102210,6 +102238,10 @@
   "VolunteerCareReciprocity": {
     "title": "Volunteer Care Reciprocity",
     "url": "/wiki/concepts/volunteercarereciprocity/"
+  },
+  "VoxSpain": {
+    "title": "Vox (Spain)",
+    "url": "/wiki/entities/voxspain/"
   },
   "VoyagerGoldenRecord": {
     "title": "Voyager Golden Record",
@@ -118374,6 +118406,10 @@
   "reeses-heir-vs-chocolate-skimpflation": {
     "title": "Reese's heir vs. chocolate skimpflation",
     "url": "/wiki/sources/reeses-heir-vs-chocolate-skimpflation/"
+  },
+  "reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0": {
+    "title": "Reign in Spain: the right wins victory",
+    "url": "/wiki/sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0/"
   },
   "relax-and-win-from-legacy-of-speed-relax-and-win-from-legacy-of-speed": {
     "title": "Relax and Win: How Bud Winter Built Speed City",

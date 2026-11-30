@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "o"
-wiki_total_pages: 14946
+wiki_total_pages: 14952
 wiki_pages:
   - key: "OneX"
     title: "1X"
@@ -236,6 +236,9 @@ wiki_pages:
   - key: "OneWeb"
     title: "OneWeb"
     url: "/wiki/entities/oneweb/"
+  - key: "OnionFuturesAct"
+    title: "Onion Futures Act"
+    url: "/wiki/entities/onionfuturesact/"
   - key: "OnitsukaTiger"
     title: "Onitsuka Tiger / 鬼冢虎"
     url: "/wiki/entities/onitsukatiger/"

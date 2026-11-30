@@ -5456,6 +5456,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business](sources/vmp6932455514-vmp6932455514.md) — How I Built This interview on paid demand tests, a narrow freshness-led offer, centralized dough preparation, founder role fit, and controlled franchise expansion.
 - [Male and Female Differences in Memory | Dr. Larry Cahill](sources/male-and-female-differences-in-memory-dr-larry-cahill-scim9138229130.md) — Huberman Lab interview on constructive memory, stress-hormone modulation, nonlinear arousal effects, sex-aware neuroscience, and clinical-evidence limits.
 - [States are betting on AI to catch SNAP errors](sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128.md) — Marketplace Tech on AI-supported SNAP case review, automation bias, error-rate incentives, and the MIDAS warning for public-benefit administration.
+- [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
 ## Entities
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
@@ -20508,6 +20509,12 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Larry Cahill](entities/LarryCahill.md) — Neuroscientist connecting emotional-memory modulation, stress-hormone timing, constructive recall, and sex-aware experimental design.
 - [Supplemental Nutrition Assistance Program / SNAP](entities/SNAPBenefitsProgram.md) — U.S. nutrition-benefit program used to examine AI-supported case review, payment-error pressure, wrongful-denial risk, and recipient safeguards.
 - [Michigan MIDAS Unemployment System](entities/MichiganMIDASUnemploymentSystem.md) — Automated unemployment system used as a warning about false fraud accusations and severe consequences in public-benefit administration.
+- [Spanish People's Party](entities/SpanishPeoplesParty.md) — Centre-right party reported to have won 132 seats and to lead coalition bargaining with Vox.
+- [Vox (Spain)](entities/VoxSpain.md) — Populist-right party reported to hold 52 seats and junior-partner leverage over immigration, cabinet roles, and fiscal policy.
+- [FARC](entities/FARC.md) — Colombian guerrilla movement whose mass demobilisation persists amid incomplete rural and security implementation.
+- [Juan Manuel Santos](entities/JuanManuelSantos.md) — Former Colombian president associated with the FARC agreement and its victim-centred implementation case.
+- [Colombian Peace Agreement](entities/ColombianPeaceAgreement.md) — 2016 settlement combining FARC demobilisation, victim recognition, accountability, political participation, and rural reform.
+- [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
 ## Concepts
 - [Mammoth Steppe](concepts/MammothSteppe.md) — Cold, dry Pleistocene forage biome whose contraction stressed and fragmented mammoth populations.
@@ -32513,5 +32520,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Sex as a Biological Variable](concepts/SexAsBiologicalVariable.md) — Research-design principle for inclusion, stratified analysis, mechanism testing, and qualified interpretation of sex-associated effects.
 - [Public-Benefits AI Decision Support](concepts/PublicBenefitsAIDecisionSupport.md) — Automated case-file triage with formally human decisions, evaluated across model behavior, workflow incentives, appeals, and recipient outcomes.
 - [Automation Bias](concepts/AutomationBias.md) — Excessive human reliance on automated recommendations, flags, rankings, or apparent findings in consequential decisions.
+- [Peace Agreement Implementation Gap](concepts/PeaceAgreementImplementationGap.md) — Distance between a negotiated settlement's formal commitments and delivered land, livelihood, justice, security, and state capacity.
+- [Regulatory Obsolescence](concepts/RegulatoryObsolescence.md) — Persistence of a rule after changed conditions may weaken its rationale or enable a narrower replacement.
 
 ## Syntheses

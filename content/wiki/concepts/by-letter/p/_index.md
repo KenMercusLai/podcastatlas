@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "p"
-wiki_total_pages: 11882
+wiki_total_pages: 11884
 wiki_pages:
   - key: "PHacking"
     title: "P-Hacking"
@@ -449,6 +449,9 @@ wiki_pages:
   - key: "PD1VEGFBispecific"
     title: "PD-1/VEGF Bispecific"
     url: "/wiki/concepts/pd1vegfbispecific/"
+  - key: "PeaceAgreementImplementationGap"
+    title: "Peace Agreement Implementation Gap"
+    url: "/wiki/concepts/peaceagreementimplementationgap/"
   - key: "PeaceInfrastructure"
     title: "Peace Infrastructure"
     url: "/wiki/concepts/peaceinfrastructure/"

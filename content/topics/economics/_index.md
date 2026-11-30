@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2438
+topic_total_pages: 2439
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -2830,6 +2830,9 @@ topic_concepts:
   - key: "RegulatedWorkflowWedge"
     title: "Regulated Workflow Wedge"
     url: "/wiki/concepts/regulatedworkflowwedge/"
+  - key: "RegulatoryObsolescence"
+    title: "Regulatory Obsolescence"
+    url: "/wiki/concepts/regulatoryobsolescence/"
   - key: "ReinforcementLearningDecisionHeuristics"
     title: "Reinforcement-Learning Decision Heuristics"
     url: "/wiki/concepts/reinforcementlearningdecisionheuristics/"

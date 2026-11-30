@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3627
+topic_total_pages: 3631
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -4012,6 +4012,9 @@ topic_concepts:
   - key: "RegulatedSPVPrivateMarketAccess"
     title: "Regulated SPV Private-Market Access"
     url: "/wiki/concepts/regulatedspvprivatemarketaccess/"
+  - key: "RegulatoryObsolescence"
+    title: "Regulatory Obsolescence"
+    url: "/wiki/concepts/regulatoryobsolescence/"
   - key: "RegulatoryProductLaunchDelay"
     title: "Regulatory Product Launch Delay"
     url: "/wiki/concepts/regulatoryproductlaunchdelay/"
@@ -7271,6 +7274,9 @@ topic_entities:
   - key: "JPMorganHealthcareConference"
     title: "JP Morgan Healthcare Conference"
     url: "/wiki/entities/jpmorganhealthcareconference/"
+  - key: "JuanManuelSantos"
+    title: "Juan Manuel Santos"
+    url: "/wiki/entities/juanmanuelsantos/"
   - key: "JuanVerde"
     title: "Juan Verde"
     url: "/wiki/entities/juanverde/"
@@ -7886,6 +7892,9 @@ topic_entities:
   - key: "OneMajesty"
     title: "One Majesty"
     url: "/wiki/entities/onemajesty/"
+  - key: "OnionFuturesAct"
+    title: "Onion Futures Act"
+    url: "/wiki/entities/onionfuturesact/"
   - key: "OPEC"
     title: "OPEC"
     url: "/wiki/entities/opec/"
@@ -10104,6 +10113,9 @@ topic_sources:
   - key: "tech-20261015-1015-mp-tech-pod-128-tech-20261015-1015-mp-tech-pod-128"
     title: "Regulating the tech sector in the AI era"
     url: "/wiki/sources/tech-20261015-1015-mp-tech-pod-128-tech-20261015-1015-mp-tech-pod-128/"
+  - key: "reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0"
+    title: "Reign in Spain: the right wins victory"
+    url: "/wiki/sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0/"
   - key: "all-in-with-chamath-jason-sacks-friedberg-rewriting-the-rules-the-sec-cftc-on-crypto-ipos-the-future-of-american-markets-40403225"
     title: "Rewriting the Rules: The SEC & CFTC on Crypto, IPOs & the Future of American Markets"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-rewriting-the-rules-the-sec-cftc-on-crypto-ipos-the-future-of-american-markets-40403225/"

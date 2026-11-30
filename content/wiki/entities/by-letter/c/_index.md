@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "c"
-wiki_total_pages: 14946
+wiki_total_pages: 14952
 wiki_pages:
   - key: "Chicago1968DemocraticConvention"
     title: "1968 Democratic National Convention in Chicago"
@@ -1658,6 +1658,9 @@ wiki_pages:
   - key: "Colombia"
     title: "Colombia"
     url: "/wiki/entities/colombia/"
+  - key: "ColombianPeaceAgreement"
+    title: "Colombian Peace Agreement"
+    url: "/wiki/entities/colombianpeaceagreement/"
   - key: "ColonelMadanEverestPilot"
     title: "Colonel Madan (Everest pilot)"
     url: "/wiki/entities/colonelmadaneverestpilot/"

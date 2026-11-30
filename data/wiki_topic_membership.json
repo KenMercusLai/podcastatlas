@@ -56343,6 +56343,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "JuanManuelSantos": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "JuanVerde": [
     {
       "key": "politics",
@@ -71353,6 +71360,13 @@
       "url": "/topics/culture/"
     }
   ],
+  "OnionFuturesAct": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "OnlineAggressionPsychology": [
     {
       "key": "science",
@@ -81081,6 +81095,18 @@
       "key": "economics",
       "label": "Economics",
       "url": "/topics/economics/"
+    }
+  ],
+  "RegulatoryObsolescence": [
+    {
+      "key": "economics",
+      "label": "Economics",
+      "url": "/topics/economics/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "RegulatoryProductLaunchDelay": [
@@ -115249,6 +115275,13 @@
       "label": "History",
       "url": "/topics/history/"
     },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
+  "reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0": [
     {
       "key": "politics",
       "label": "Politics",
