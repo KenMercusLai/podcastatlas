@@ -821,10 +821,10 @@
       ]
     },
     "Marketplace Tech": {
-      "episode_count": 200,
+      "episode_count": 201,
       "earliest_episode_date": "2025-12-08",
-      "latest_episode_date": "2026-11-27",
-      "latest_episode_file": "tech_20261127_1127_MP_TECH_pod_128 [tech_20261127_1127_MP_TECH_pod_128].md",
+      "latest_episode_date": "2026-11-30",
+      "latest_episode_file": "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md",
       "source_note_count": 200,
       "topic_matched_source_note_count": 153,
       "topics": [
@@ -915,7 +915,7 @@
         "tech_20261127_1127_MP_TECH_pod_128 [tech_20261127_1127_MP_TECH_pod_128].md",
         "tech_20261124_1124_MP_TECH_pod_128 [tech_20261124_1124_MP_TECH_pod_128].md",
         "tech_20261123_1123_MP_TECH_pod_128 [tech_20261123_1123_MP_TECH_pod_128].md",
-        "tech_20261126_1126_MP_TECH_pod_128 [tech_20261126_1126_MP_TECH_pod_128].md"
+        "tech_20261130_1130_MP_TECH_pod_128 [tech_20261130_1130_MP_TECH_pod_128].md"
       ]
     },
     "Planet Money": {
