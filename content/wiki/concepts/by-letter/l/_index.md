@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "l"
-wiki_total_pages: 11874
+wiki_total_pages: 11877
 wiki_pages:
   - key: "LisbonEarthquake1755"
     title: "1755 Lisbon Earthquake"
@@ -143,6 +143,9 @@ wiki_pages:
   - key: "LateMingWesternLearning"
     title: "Late-Ming Western Learning / 晚明西学东渐"
     url: "/wiki/concepts/latemingwesternlearning/"
+  - key: "LatePleistoceneMegafaunalExtinction"
+    title: "Late-Pleistocene Megafaunal Extinction"
+    url: "/wiki/concepts/latepleistocenemegafaunalextinction/"
   - key: "LateStagePrivateCompanyValuationRisk"
     title: "Late-Stage Private-Company Valuation Risk"
     url: "/wiki/concepts/latestageprivatecompanyvaluationrisk/"

@@ -16134,6 +16134,22 @@
       "updated": "2026-10-08",
       "url": "/wiki/entities/alfreddreyfus/"
     },
+    "AlfredRusselWallace": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/alfredrusselwallace/"
+    },
     "AlfredTerry": {
       "episode_count": 1,
       "show_count": 1,
@@ -133149,6 +133165,22 @@
       "updated": "2026-10-05",
       "url": "/wiki/entities/georgescouthon/"
     },
+    "GeorgesCuvier": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/georgescuvier/"
+    },
     "GeorgesDanton": {
       "episode_count": 5,
       "show_count": 2,
@@ -159074,6 +159106,22 @@
       ],
       "updated": "2026-10-19",
       "url": "/wiki/concepts/humanagentcollaboration/"
+    },
+    "HumanApexPredation": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/humanapexpredation/"
     },
     "HumanAsAgentTool": {
       "episode_count": 2,
@@ -190760,6 +190808,22 @@
       "updated": "2026-09-26",
       "url": "/wiki/concepts/latemedievalsalvationsystem/"
     },
+    "LatePleistoceneMegafaunalExtinction": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/latepleistocenemegafaunalextinction/"
+    },
     "LateRomanRepublicCrisis": {
       "episode_count": 9,
       "show_count": 2,
@@ -214521,6 +214585,22 @@
       "updated": "2026-10-02",
       "url": "/wiki/entities/mamlukegypt/"
     },
+    "MammothSteppe": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/mammothsteppe/"
+    },
     "ManChong": {
       "episode_count": 3,
       "show_count": 1,
@@ -218589,9 +218669,9 @@
       "url": "/wiki/concepts/massdelusion/"
     },
     "MassExtinctionPlanetaryWarning": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GLT4328792494 [GLT4328792494].md",
@@ -218599,9 +218679,16 @@
           "show": "The Rest Is History",
           "title": "109. Dinosaurs",
           "url": "/wiki/sources/109-dinosaurs-glt4328792494/"
+        },
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
         }
       ],
-      "updated": "2026-10-02",
+      "updated": "2026-11-30",
       "url": "/wiki/concepts/massextinctionplanetarywarning/"
     },
     "MassInternetAdoption": {
@@ -329316,9 +329403,9 @@
       "url": "/wiki/entities/thomasismay/"
     },
     "ThomasJefferson": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 1,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "GLT6535571769 [GLT6535571769].md",
@@ -329347,9 +329434,16 @@
           "show": "The Rest Is History",
           "title": "200: American Civil War: The Causes (Part 1)",
           "url": "/wiki/sources/200-american-civil-war-the-causes-part-1-glt1124511401/"
+        },
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
         }
       ],
-      "updated": "2026-10-01",
+      "updated": "2026-11-30",
       "url": "/wiki/entities/thomasjefferson/"
     },
     "ThomasJeffersonFoundation": {
@@ -354697,6 +354791,22 @@
       ],
       "updated": "2026-11-17",
       "url": "/wiki/entities/woodrowwilson/"
+    },
+    "WoollyMammoth": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT1518892138 [GLT1518892138].md",
+          "key": "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138",
+          "show": "The Rest Is History",
+          "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+          "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/woollymammoth/"
     },
     "WorkFromHomeEvidence": {
       "episode_count": 3,

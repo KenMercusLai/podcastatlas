@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "h"
-wiki_total_pages: 11874
+wiki_total_pages: 11877
 wiki_pages:
   - key: "HuaxianEarthquake1556"
     title: "1556 Huaxian Earthquake / 1556年华县大地震"
@@ -1046,6 +1046,9 @@ wiki_pages:
   - key: "HumanAgencyUnderAI"
     title: "Human Agency Under AI"
     url: "/wiki/concepts/humanagencyunderai/"
+  - key: "HumanApexPredation"
+    title: "Human Apex Predation"
+    url: "/wiki/concepts/humanapexpredation/"
   - key: "HumanAsAgentTool"
     title: "Human As Agent Tool / 人作为 AI 工具"
     url: "/wiki/concepts/humanasagenttool/"

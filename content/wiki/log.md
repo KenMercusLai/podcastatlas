@@ -44304,3 +44304,19 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | 727. Age of Extinction: The Last Beast of the Ice Age (Part 1)
+
+Added the [[TheRestIsHistory|The Rest Is History]] account of the Berezovka mammoth, the recognition of extinction, individual mammoth life reconstruction, and the late-Pleistocene megafaunal-loss debate.
+
+Created synthesis-first pages for [[WoollyMammoth]], [[GeorgesCuvier]], [[AlfredRusselWallace]], [[MammothSteppe]], [[LatePleistoceneMegafaunalExtinction]], and [[HumanApexPredation]]. Resynthesized [[ThomasJefferson]] and [[MassExtinctionPlanetaryWarning]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: postglacial warming and wetting contracted and fragmented the mammoth steppe, while coordinated humans using projectile weapons, fire, flexible subsistence, and dogs may have imposed mortality that slow-reproducing megafauna could not replace. Earlier warm periods and long human–mammoth coexistence make neither climate nor hunting sufficient as a simple single cause.
+
+No settled contradiction was adopted. Regional disappearance dates, continental loss rates, human-arrival correlations, hunting intensity, fire and dog contributions, disease transmission, and the exact causal balance remain episode-scoped because the supplied file is a structured popular-history summary rather than the underlying archaeological, paleogenomic, isotope, or paleoecological literature. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Rendered artifacts validate 5,320 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

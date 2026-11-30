@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "m"
-wiki_total_pages: 11874
+wiki_total_pages: 11877
 wiki_pages:
   - key: "MaaSInfrastructure"
     title: "MaaS Infrastructure"
@@ -149,6 +149,9 @@ wiki_pages:
   - key: "MalthusianTrap"
     title: "Malthusian Trap / 马尔萨斯陷阱"
     url: "/wiki/concepts/malthusiantrap/"
+  - key: "MammothSteppe"
+    title: "Mammoth Steppe"
+    url: "/wiki/concepts/mammothsteppe/"
   - key: "ManagedRealityAuthoritarianism"
     title: "Managed Reality Authoritarianism"
     url: "/wiki/concepts/managedrealityauthoritarianism/"

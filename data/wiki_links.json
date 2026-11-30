@@ -4855,6 +4855,10 @@
     "title": "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
     "url": "/wiki/sources/726-the-death-of-captain-cook-massacre-on-the-beach-part-2-glt2770007115/"
   },
+  "727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138": {
+    "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+    "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+  },
   "73-england-v-italy-glt3184835237": {
     "title": "73. England v Italy",
     "url": "/wiki/sources/73-england-v-italy-glt3184835237/"
@@ -9470,6 +9474,10 @@
   "AlfredMathewson": {
     "title": "Alfred Mathewson",
     "url": "/wiki/entities/alfredmathewson/"
+  },
+  "AlfredRusselWallace": {
+    "title": "Alfred Russel Wallace",
+    "url": "/wiki/entities/alfredrusselwallace/"
   },
   "AlfredTerry": {
     "title": "Alfred Terry",
@@ -41763,6 +41771,10 @@
     "title": "Georges Couthon",
     "url": "/wiki/entities/georgescouthon/"
   },
+  "GeorgesCuvier": {
+    "title": "Georges Cuvier",
+    "url": "/wiki/entities/georgescuvier/"
+  },
   "GeorgesDanton": {
     "title": "Georges Danton / 丹东",
     "url": "/wiki/entities/georgesdanton/"
@@ -48678,6 +48690,10 @@
   "HumanAnimalContinuityInMyth": {
     "title": "Human-Animal Continuity In Myth",
     "url": "/wiki/concepts/humananimalcontinuityinmyth/"
+  },
+  "HumanApexPredation": {
+    "title": "Human Apex Predation",
+    "url": "/wiki/concepts/humanapexpredation/"
   },
   "HumanAsAgentTool": {
     "title": "Human As Agent Tool / 人作为 AI 工具",
@@ -57823,6 +57839,10 @@
     "title": "Late-Ming Western Learning / 晚明西学东渐",
     "url": "/wiki/concepts/latemingwesternlearning/"
   },
+  "LatePleistoceneMegafaunalExtinction": {
+    "title": "Late-Pleistocene Megafaunal Extinction",
+    "url": "/wiki/concepts/latepleistocenemegafaunalextinction/"
+  },
   "LateRomanRepublicCrisis": {
     "title": "Late Roman Republic Crisis / 罗马共和国晚期危机",
     "url": "/wiki/concepts/lateromanrepubliccrisis/"
@@ -63870,6 +63890,10 @@
   "MamlukEgypt": {
     "title": "Mamluk Egypt",
     "url": "/wiki/entities/mamlukegypt/"
+  },
+  "MammothSteppe": {
+    "title": "Mammoth Steppe",
+    "url": "/wiki/concepts/mammothsteppe/"
   },
   "Mammut": {
     "title": "Mammut / 猛犸象",
@@ -105178,6 +105202,10 @@
   "WoodsHoleOceanographicInstitution": {
     "title": "Woods Hole Oceanographic Institution",
     "url": "/wiki/entities/woodsholeoceanographicinstitution/"
+  },
+  "WoollyMammoth": {
+    "title": "Woolly Mammoth",
+    "url": "/wiki/entities/woollymammoth/"
   },
   "WorkFromHomeEvidence": {
     "title": "Work From Home Evidence",

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "g"
-wiki_total_pages: 14938
+wiki_total_pages: 14941
 wiki_pages:
   - key: "GordonLiddy"
     title: "G. Gordon Liddy"
@@ -461,6 +461,9 @@ wiki_pages:
   - key: "GeorgesCouthon"
     title: "Georges Couthon"
     url: "/wiki/entities/georgescouthon/"
+  - key: "GeorgesCuvier"
+    title: "Georges Cuvier"
+    url: "/wiki/entities/georgescuvier/"
   - key: "GeorgesDanton"
     title: "Georges Danton / 丹东"
     url: "/wiki/entities/georgesdanton/"
