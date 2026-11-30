@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2437
+topic_total_pages: 2438
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -6975,6 +6975,9 @@ topic_sources:
   - key: "piles-of-cash-and-a-town-of-solutions-in-kenya-nigeria-summer-school"
     title: "Piles of cash and a town of solutions in Kenya, Nigeria (Summer School)"
     url: "/wiki/sources/piles-of-cash-and-a-town-of-solutions-in-kenya-nigeria-summer-school/"
+  - key: "vmp6932455514-vmp6932455514"
+    title: "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business"
+    url: "/wiki/sources/vmp6932455514-vmp6932455514/"
   - key: "tsr-s3-replit-v2-tsr-s3-replit-v2"
     title: "Replit Co-Founders, Amjad Masad & Haya Odeh"
     url: "/wiki/sources/tsr-s3-replit-v2-tsr-s3-replit-v2/"

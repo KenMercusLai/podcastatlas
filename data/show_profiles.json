@@ -580,14 +580,14 @@
       "earliest_episode_date": "2026-05-25",
       "latest_episode_date": "2026-11-30",
       "latest_episode_file": "VMP6932455514 [VMP6932455514].md",
-      "source_note_count": 55,
-      "topic_matched_source_note_count": 11,
+      "source_note_count": 56,
+      "topic_matched_source_note_count": 12,
       "topics": [
         {
           "key": "economics",
           "label": "Economics",
           "url": "/topics/economics/",
-          "source_note_count": 6
+          "source_note_count": 7
         },
         {
           "key": "technology",
@@ -653,7 +653,7 @@
         }
       ],
       "start_here_episode_files": [
-        "VMP7917788157 [VMP7917788157].md",
+        "VMP6932455514 [VMP6932455514].md",
         "VMP8419655880 [VMP8419655880].md",
         "Seventh Generation： Alan Newman and Jeffrey Hollender. A Partnership that Flourished—until it Failed. (2021)  [cf1c5327-05ed-44de-b54e-e2d81fb740fa].md",
         "Sweetwater： Chuck Surack. How a Customer Service Strategy Built a Billion Dollar Online Pro Audio and Music Company.  [50c2b5e3-3bc3-4039-a92d-26228b8ac908].md"

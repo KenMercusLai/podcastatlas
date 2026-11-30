@@ -44320,3 +44320,19 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-11-30] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-11-30] ingest | PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business
+
+Added the [[HowIBuiltThis]] interview with [[AdamGoldberg]] on building [[PopUpBagels]] from pandemic home baking into a premium franchise chain. Created synthesis-first profiles for Goldberg, PopUp Bagels, and [[CommissaryBasedFreshFoodScaling]], then resynthesized [[LimitedSKUOperatingModel]] from its complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: the company made freshness both a product property and an operating ritual, validated paid demand before heavy production, refused deli-menu complexity, and split production between centralized dough preparation and local boiling and baking. Experienced operators and fewer than 20 multi-unit franchise partners reduce founder and outlet dependence, but shift risk into commissary capacity, transport, store execution, and network governance.
+
+No settled contradiction was adopted. Rights sold are not open or profitable stores, and reported sales, store counts, recurring revenue, fundraising, buildout costs, and growth targets remain episode-scoped because the supplied file is a structured founder-interview summary rather than audited accounts, franchise disclosures, store cohorts, employee evidence, or comparative product testing. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,321 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-11-30] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

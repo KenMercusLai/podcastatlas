@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "p"
-wiki_total_pages: 14941
+wiki_total_pages: 14943
 wiki_pages:
   - key: "PearlHarborAttack"
     title: "Attack on Pearl Harbor"
@@ -983,6 +983,9 @@ wiki_pages:
   - key: "PoppyCrum"
     title: "Poppy Crum"
     url: "/wiki/entities/poppycrum/"
+  - key: "PopUpBagels"
+    title: "PopUp Bagels"
+    url: "/wiki/entities/popupbagels/"
   - key: "Porsche"
     title: "Porsche"
     url: "/wiki/entities/porsche/"

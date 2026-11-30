@@ -9893,6 +9893,22 @@
       "updated": "2026-11-16",
       "url": "/wiki/entities/adamgalinsky/"
     },
+    "AdamGoldberg": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP6932455514 [VMP6932455514].md",
+          "key": "vmp6932455514-vmp6932455514",
+          "show": "How I Built This with Guy Raz",
+          "title": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
+          "url": "/wiki/sources/vmp6932455514-vmp6932455514/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/adamgoldberg/"
+    },
     "AdamGopnik": {
       "episode_count": 2,
       "show_count": 1,
@@ -66049,6 +66065,22 @@
       ],
       "updated": "2026-10-11",
       "url": "/wiki/concepts/commercializedscandalspectacle/"
+    },
+    "CommissaryBasedFreshFoodScaling": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP6932455514 [VMP6932455514].md",
+          "key": "vmp6932455514-vmp6932455514",
+          "show": "How I Built This with Guy Raz",
+          "title": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
+          "url": "/wiki/sources/vmp6932455514-vmp6932455514/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/commissarybasedfreshfoodscaling/"
     },
     "CommitmentBiasPublicPromise": {
       "episode_count": 1,
@@ -197771,6 +197803,29 @@
       "updated": "2026-10-04",
       "url": "/wiki/concepts/liminalspacehorror/"
     },
+    "LimitedSKUOperatingModel": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "Costco ｜ Acquired (1) [costco-1].md",
+          "key": "costco-1",
+          "show": "Acquired",
+          "title": "Costco",
+          "url": "/wiki/sources/costco-1/"
+        },
+        {
+          "episode_file": "VMP6932455514 [VMP6932455514].md",
+          "key": "vmp6932455514-vmp6932455514",
+          "show": "How I Built This with Guy Raz",
+          "title": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
+          "url": "/wiki/sources/vmp6932455514-vmp6932455514/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/concepts/limitedskuoperatingmodel/"
+    },
     "LimitedWatching": {
       "episode_count": 1,
       "show_count": 1,
@@ -262614,6 +262669,22 @@
       ],
       "updated": "2026-10-10",
       "url": "/wiki/concepts/poptoalbumrocktransition/"
+    },
+    "PopUpBagels": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP6932455514 [VMP6932455514].md",
+          "key": "vmp6932455514-vmp6932455514",
+          "show": "How I Built This with Guy Raz",
+          "title": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
+          "url": "/wiki/sources/vmp6932455514-vmp6932455514/"
+        }
+      ],
+      "updated": "2026-11-30",
+      "url": "/wiki/entities/popupbagels/"
     },
     "PopeAlexanderVI": {
       "episode_count": 1,

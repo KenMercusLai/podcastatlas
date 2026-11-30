@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "a"
-wiki_total_pages: 14941
+wiki_total_pages: 14943
 wiki_pages:
   - key: "Arabica"
     title: "% Arabica"
@@ -311,6 +311,9 @@ wiki_pages:
   - key: "AdamGold"
     title: "Adam Gold"
     url: "/wiki/entities/adamgold/"
+  - key: "AdamGoldberg"
+    title: "Adam Goldberg"
+    url: "/wiki/entities/adamgoldberg/"
   - key: "AdamGoldstein"
     title: "Adam Goldstein"
     url: "/wiki/entities/adamgoldstein/"
