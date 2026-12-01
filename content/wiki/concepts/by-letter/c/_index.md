@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "c"
-wiki_total_pages: 11888
+wiki_total_pages: 11889
 wiki_pages:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -2717,6 +2717,9 @@ wiki_pages:
   - key: "ContestedMonumentReattribution"
     title: "Contested Monument Reattribution"
     url: "/wiki/concepts/contestedmonumentreattribution/"
+  - key: "ContestedNationalFlagSymbolism"
+    title: "Contested National Flag Symbolism"
+    url: "/wiki/concepts/contestednationalflagsymbolism/"
   - key: "ContextDecay"
     title: "Context Decay"
     url: "/wiki/concepts/contextdecay/"

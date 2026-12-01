@@ -6,7 +6,8 @@ tags: [company, gpu, ai, data-centers, trade]
 sources:
   - d6a57e77346c-d6a57e77346c
   - allin-e297-ch-allin-e297-ch
-last_updated: 2026-11-14
+  - 81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282
+last_updated: 2026-12-01
 ---
 
 # Mega Speed
@@ -15,7 +16,7 @@ last_updated: 2026-11-14
 Mega Speed is described by two podcast sources as a Singapore-linked company that moved from a gaming-related background toward [[GPU]], AI, and data-center business. One associates [[HuangLeBusinesswoman|Huang Le]] with its ownership; the other names an executive as Alice Wang and reports allegations involving Chinese intelligence and chip sales. The supplied summaries do not establish whether their named individuals overlap or provide the records needed to verify diversion, espionage, or unlawful conduct.
 
 ## Current Profile
-The bounded profile remains an episode-reported corporate transition rather than a settled commercial history. The earlier source says Huang Le appeared in shareholder records in March 2023, some shares later moved to Swift Data, and assets and refundable deposits or prepayments grew sharply. The All-In episode says prior reporting and a short thesis had already scrutinized the company and asks whether it facilitated restricted sales, but supplies no transaction-level finding. Neither the destination of particular chips nor unlawful conduct is established.
+The bounded profile remains an episode-reported corporate transition rather than a settled commercial history. The earlier source says Huang Le appeared in shareholder records in March 2023, some shares later moved to Swift Data, and assets and refundable deposits or prepayments grew sharply. The All-In episode says prior reporting and a short thesis had already scrutinized the company and asks whether it facilitated restricted sales, but supplies no transaction-level finding. The latest source reports that the Commerce Department placed the company on its Entity List and that Congress plans to ask about computing supplied to China and possible unlawful transfers. These actions intensify scrutiny but do not establish the destination of particular chips, the identity relationship among named executives, or unlawful conduct.
 
 ## Key Characteristics
 - Reported shift from gaming-related activity toward GPU, AI, and data-center commerce.
@@ -24,6 +25,7 @@ The bounded profile remains an episode-reported corporate transition rather than
 - Associated with very large procurement, asset-growth, and prepayment figures that are not independently documented in the supplied source.
 - Treated by the episode as a possible upstream distribution node rather than proven origin of all related Chinese-market inventory.
 - Subject to overlapping but identity-inconsistent reporting about an executive and possible Chinese intelligence or diversion concerns.
+- Reportedly placed on the U.S. Commerce Department's Entity List and included in congressional inquiry into remote compute and chip-transfer controls.
 
 ## Evidence
 ### Corporate transition and ownership
@@ -37,15 +39,17 @@ The bounded profile remains an episode-reported corporate transition rather than
 ### Investigation and identity boundary
 - [[allin-e297-ch-allin-e297-ch]] says prior press coverage and a short thesis had scrutinized Mega Speed before the current controversy, but it provides neither an export-enforcement finding nor the underlying intelligence.
 - [[allin-e297-ch-allin-e297-ch]] names Alice Wang, while the existing bounded source names Huang Le and another wiki source names Alice Huang; the identity relationship remains unresolved rather than merged.
+- [[81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282]] reports Entity List placement and expected congressional questions about computing supplied to China and possible chip diversion, while also reporting that the administration had no information showing Huang acted illegally or posed a national-security threat in his dealings with the named executive.
 
 ## Qualifications
 - All company-specific evidence here comes from structured podcast summaries; the cited filings, contracts, serial numbers, customs records, intelligence, and bank flows are not included.
 - A gaming or data-center business can be a legitimate end user; its existence does not prove false declarations, diversion, or prohibited re-export.
 - Large deposits, prepayments, assets, or purchases do not by themselves identify beneficial buyers, destinations, margins, or illegality.
 - The episodes' theories about the named executives, Jensen Huang, political actors, espionage, coordination, and profit-sharing are expressly unsupported or unresolved.
+- Entity List placement and congressional scrutiny are consequential regulatory actions as reported by the episode, but they do not by themselves prove a specific transaction, intent, beneficial recipient, intelligence relationship, or criminal offense.
 
 ## What Changed
-- Added the later episode's prior-scrutiny, intelligence, and possible-diversion allegations without adopting them as findings.
+- Added reported Entity List placement and congressional scrutiny without adopting diversion or intelligence allegations as findings.
 - Preserved Alice Wang, Alice Huang, and Huang Le as an unresolved naming or identity conflict rather than merging them.
 
 ## Relationships

@@ -726,6 +726,29 @@
       "updated": "2026-11-09",
       "url": "/wiki/concepts/aiacademicevaluationsignalcollapse/"
     },
+    "AIAcademicIntegrity": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "2D9F56B455380537845C7BFE321174F4~8584437_2026-08-10-210237-8787-0-0-10.128 [2D9F56B455380537845C7BFE321174F4~8584437_2026-08-10-210237-8787-0-0-10.128.mp3？cdn_id=99&uuid=3c5eaff1-ea54-0c27-e9dc-018f1cbcdbe4&wuuid=6a8384b0].md",
+          "key": "ep-9-chatgpt-and-education-systems",
+          "show": "Data Science With Sam",
+          "title": "EP 9: ChatGPT and Education Systems",
+          "url": "/wiki/sources/ep-9-chatgpt-and-education-systems/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/aiacademicintegrity/"
+    },
     "AIAccessToJustice": {
       "episode_count": 3,
       "show_count": 3,
@@ -4258,6 +4281,29 @@
       ],
       "updated": "2026-10-01",
       "url": "/wiki/concepts/aiglassesproductfit/"
+    },
+    "AIGraduateCareerUncertainty": {
+      "episode_count": 2,
+      "show_count": 1,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "Brave New whirl： Turkey’s opposition overhaul [6a69c7766043035f89eb097f].md",
+          "key": "brave-new-whirl-turkeys-opposition-overhaul-6a69c7766043035f89eb097f",
+          "show": "Economist Podcasts",
+          "title": "Brave New whirl: Turkey's opposition overhaul",
+          "url": "/wiki/sources/brave-new-whirl-turkeys-opposition-overhaul-6a69c7766043035f89eb097f/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/aigraduatecareeruncertainty/"
     },
     "AIGriefBots": {
       "episode_count": 4,
@@ -70284,6 +70330,22 @@
       "updated": "2026-09-28",
       "url": "/wiki/concepts/contestedmonumentreattribution/"
     },
+    "ContestedNationalFlagSymbolism": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/contestednationalflagsymbolism/"
+    },
     "ContextBoundSuccessNarrative": {
       "episode_count": 1,
       "show_count": 1,
@@ -96289,9 +96351,9 @@
       "url": "/wiki/concepts/economicupswingurbandramamemory/"
     },
     "EconomistEducationalFoundation": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "c358f446142bca53f256144b073b0ce0 [c358f446142bca53f256144b073b0ce0.mp3？aid=6afae373b2404cde2fe7d916&chid=d556eb54-6160-4.281].md",
@@ -96299,9 +96361,16 @@
           "show": "Economist Podcasts",
           "title": "Cede of doubt: a NATO offer to Ukraine",
           "url": "/wiki/sources/cede-of-doubt-a-nato-offer-to-ukraine-6afae373b2404cde2fe7d916/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "url": "/wiki/entities/economisteducationalfoundation/"
     },
     "EconomyClassSyndromeTravelThrombosis": {
@@ -109695,9 +109764,9 @@
       "url": "/wiki/concepts/executionstatusandbodyintegrity/"
     },
     "ExecutiveConductGovernanceRisk": {
-      "episode_count": 5,
+      "episode_count": 6,
       "show_count": 4,
-      "source_note_count": 5,
+      "source_note_count": 6,
       "sources": [
         {
           "episode_file": "GKwRIJIOx3zoAFMB9AT4mvyn [GKwRIJIOx3zoAFMB9AT4mvyn].md",
@@ -109733,9 +109802,16 @@
           "show": "All-In with Chamath, Jason, Sacks & Friedberg",
           "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
           "url": "/wiki/sources/allin-e298-ch-allin-e298-ch/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-01",
       "url": "/wiki/concepts/executiveconductgovernancerisk/"
     },
     "ExecutiveFunction": {
@@ -176455,9 +176531,9 @@
       "url": "/wiki/entities/jennyorangutan/"
     },
     "JensenHuang": {
-      "episode_count": 18,
+      "episode_count": 19,
       "show_count": 12,
-      "source_note_count": 18,
+      "source_note_count": 19,
       "sources": [
         {
           "episode_file": "All-In with Chamath, Jason, Sacks & Friedberg - Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok's Comeback [42442555].md",
@@ -176584,9 +176660,16 @@
           "show": "Economist Podcasts",
           "title": "Alice forgiven? Jensen Huang back at Nvidia",
           "url": "/wiki/sources/4ab9c826f3af56583bd2285185f8fde8-4ab9c826f3af56583bd2285185f8fde8mp3aid6b0570ccced26bb723ddd995chid-d556eb54-6160-4-282/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "url": "/wiki/entities/jensenhuang/"
     },
     "JeremyThorpe": {
@@ -221751,9 +221834,9 @@
       "url": "/wiki/entities/meghirschberg/"
     },
     "MegaSpeed": {
-      "episode_count": 2,
-      "show_count": 2,
-      "source_note_count": 2,
+      "episode_count": 3,
+      "show_count": 3,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "d6a57e77346c [d6a57e77346c].md",
@@ -221768,9 +221851,16 @@
           "show": "All-In with Chamath, Jason, Sacks & Friedberg",
           "title": "Jensen Ousted as Nvidia CEO: \"Spy\" Scandal, Export Restrictions, Market Impact",
           "url": "/wiki/sources/allin-e297-ch-allin-e297-ch/"
+        },
+        {
+          "episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+          "key": "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282",
+          "show": "Economist Podcasts",
+          "title": "Jensen hedges? Time to face Congress",
+          "url": "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
         }
       ],
-      "updated": "2026-11-14",
+      "updated": "2026-12-01",
       "url": "/wiki/entities/megaspeed/"
     },
     "MegaprojectSuccessConditions": {

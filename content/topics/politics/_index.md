@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3631
+topic_total_pages: 3632
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -1027,6 +1027,9 @@ topic_concepts:
   - key: "ContentOverMotiveRemonstrance"
     title: "Content-Over-Motive Remonstrance / 只问对错不问动机的纳谏"
     url: "/wiki/concepts/contentovermotiveremonstrance/"
+  - key: "ContestedNationalFlagSymbolism"
+    title: "Contested National Flag Symbolism"
+    url: "/wiki/concepts/contestednationalflagsymbolism/"
   - key: "ContractualFundGovernanceGap"
     title: "Contractual Fund Governance Gap / 契约型基金治理缺口"
     url: "/wiki/concepts/contractualfundgovernancegap/"

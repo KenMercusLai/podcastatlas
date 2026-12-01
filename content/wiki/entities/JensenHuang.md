@@ -22,7 +22,8 @@ sources:
   - 541118afcfad8094b17b81a7ebe4b18c-541118afcfad8094b17b81a7ebe4b18cmp3aid6afc30ca27224dadceb682eechid-d556eb54-6160-4-281
   - vmp8419655880-vmp8419655880
   - 4ab9c826f3af56583bd2285185f8fde8-4ab9c826f3af56583bd2285185f8fde8mp3aid6b0570ccced26bb723ddd995chid-d556eb54-6160-4-282
-last_updated: 2026-11-24
+  - 81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282
+last_updated: 2026-12-01
 ---
 
 # Jensen Huang
@@ -31,7 +32,7 @@ last_updated: 2026-11-24
 Jensen Huang is the founder associated across the sources with [[Nvidia]]'s transition from GPU supplier to an integrated AI-infrastructure company. He appears as a public strategist on compute, agents, physical AI, open models, export policy, and work, and as an internal operating influence on research priorities, ecosystem building, and repeated self-disruption. The latest episode reports that he returned to lead Nvidia shortly after resigning, following intervention by senior U.S. officials; the return, political role, and continuing investigation status remain episode-attributed pending primary documentation.
 
 ## Current Profile
-Huang's consistent operating strategy was to pursue technically difficult platform problems whose value compounds across hardware, software, developers, and infrastructure. The April 2026 interview adds the historical mechanism: after NV1's architectural failure, he negotiated runway, cut the workforce, funded pre-fabrication emulation, and later used gaming distribution to subsidize CUDA before a broad compute market existed. Recent sources broaden the governance judgment: his role reportedly joined Taiwan supplier trust, China-facing diplomacy, investment, guarantees, credit support, Washington access, and market confidence across the AI ecosystem. His rapid reported return supports the key-person thesis but does not resolve conduct, national-security, board-independence, or public-credibility questions.
+Huang's consistent operating strategy was to pursue technically difficult platform problems whose value compounds across hardware, software, developers, and infrastructure. The April 2026 interview adds the historical mechanism: after NV1's architectural failure, he negotiated runway, cut the workforce, funded pre-fabrication emulation, and later used gaming distribution to subsidize CUDA before a broad compute market existed. Recent sources broaden the governance judgment: his role reportedly joined Taiwan supplier trust, China-facing diplomacy, investment, guarantees, credit support, Washington access, and market confidence across the AI ecosystem. His rapid reported return supports the key-person thesis but does not resolve conduct, national-security, board-independence, or public-credibility questions. The latest episode advances the process from anticipated scrutiny to scheduled House and Senate questioning and reports an administration assurance that it had no information showing illegality or a national-security threat; neither development is an adjudication.
 
 ## Key Characteristics
 - Frames Nvidia's opportunity at the system and ecosystem level rather than as isolated chip performance.
@@ -70,6 +71,7 @@ Huang's consistent operating strategy was to pursue technically difficult platfo
 - [[77706b7f-cf2f-4400-826c-0331ae6c62a8-77706b7f-cf2f-4400-826c-0331ae6c62a8]] adds Taiwan supplier coordination and the “AI central bank” metaphor for Huang's investment, guarantee, and confidence-building role, while treating downstream financing effects as forecasts.
 - [[541118afcfad8094b17b81a7ebe4b18c-541118afcfad8094b17b81a7ebe4b18cmp3aid6afc30ca27224dadceb682eechid-d556eb54-6160-4-281]] reports calls for Huang's reinstatement, an opposing outside-successor view, and a scheduled closed congressional session, while supplying no testimony or official finding.
 - [[4ab9c826f3af56583bd2285185f8fde8-4ab9c826f3af56583bd2285185f8fde8mp3aid6b0570ccced26bb723ddd995chid-d556eb54-6160-4-282]] reports Huang's return after Trump and JD Vance intervened, a share-price rise of more than one-third, unresolved investigations, employee enthusiasm and disillusionment, and continuing congressional scrutiny.
+- [[81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282]] reports scheduled House and Senate questioning, possible parallel inquiries, an administration statement that it had no information showing illegality or a national-security threat, and possible consequences if testimony or later evidence establishes a separate breach.
 
 ### Personal cost and collective support
 - [[vmp8419655880-vmp8419655880]] records Huang saying he would not repeat the company-building journey if he had known its pain, describing humiliation, layoffs, and rapid emotional recovery as part of survival.
@@ -85,11 +87,12 @@ Huang's consistent operating strategy was to pursue technically difficult platfo
 - Claims about direct-report structure, employee counts, supplier dependence, political motives, investigations, successors, and asset prices remain episode-scoped and require primary evidence.
 - The April 2026 interview is Huang's retrospective account and may compress causality, understate survivor bias, and center his interpretation of family sacrifice, AI safety, employment, and geopolitics.
 - Reinstatement and market value are not findings on the underlying allegations; political support and perceived indispensability can coexist with unresolved accountability and national-security questions.
+- The latest hearing schedule, committee scope, security-clearance discussion, administration assurance, compliance appointment, and possible criminal or fiduciary consequences remain episode-reported. Scheduled questioning and a statement that officials hold no adverse information are neither proof of wrongdoing nor exoneration.
 
 ## What Changed
-- Updated the episode-level current status from resigned to reinstated.
-- Reframed the succession shock as a board-independence and political-intervention test without treating the return as exoneration.
-- Added the market reaction and divided employee response as evidence of both key-person value and trust damage.
+- Advanced the scrutiny timeline from anticipated testimony to reported House and Senate questioning.
+- Added the administration's reported no-adverse-information assurance without treating it as exoneration.
+- Added the distinction between underlying allegations and possible new liability arising from testimony or later disclosures.
 
 ## Relationships
 - [[Nvidia]] - company through which Huang executes the integrated AI-platform strategy.

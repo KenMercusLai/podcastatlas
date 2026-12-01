@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3973
+topic_total_pages: 3974
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -10962,6 +10962,9 @@ topic_sources:
   - key: "all-in-with-chamath-jason-sacks-friedberg-jd-vance-on-ai-entitlement-fraud-iran-war-israel-h-1b-abuse-the-midterms-42921207"
     title: "JD Vance on AI, Entitlement Fraud, Iran War, Israel, H-1B Abuse & the Midterms"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-jd-vance-on-ai-entitlement-fraud-iran-war-israel-h-1b-abuse-the-midterms-42921207/"
+  - key: "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282"
+    title: "Jensen hedges? Time to face Congress"
+    url: "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
   - key: "all-in-with-chamath-jason-sacks-friedberg-jensen-huang-the-doomer-hoax-superintelligence-is-here-and-the-future-of-ai-ft-president-trump-42903490"
     title: "Jensen Huang: The Doomer Hoax, Superintelligence Is Here, and The Future of AI (ft. President Trump)"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-jensen-huang-the-doomer-hoax-superintelligence-is-here-and-the-future-of-ai-ft-president-trump-42903490/"

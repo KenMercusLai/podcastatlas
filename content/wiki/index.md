@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Jensen hedges? Time to face Congress](sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282.md) — Economist Podcasts on Jensen Huang's congressional scrutiny, contested British flag symbolism, and teenagers' authorship, career, and learning concerns around AI.
 - [How Our Possessions Come to Possess Us](sources/default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950.md) — Hidden Brain and Stephanie Preston connect evolved resource seeking to threat-sensitive stockpiling, emotional purchasing, compulsive acquisition, status signaling, and conservation-oriented attachment.
 - [727. Age of Extinction: The Last Beast of the Ice Age (Part 1)](sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138.md) — The Rest Is History on preserved mammoths, the discovery of extinction, mammoth-steppe loss, and interacting climate and human pressure in megafaunal disappearance.
 - [解讀台灣九合一大選結果：游離選民去了哪裡？](sources/d5aa42d3dac36f2552d94ed7d064626d-d5aa42d3dac36f2552d94ed7d064626dmp3aid6b0cd928adf59e39f7916351chid66b07190af99592282.md) — 端聞以新竹縣、台北、雲林、台中與台南拆解候選人、地方組織、投票率、跨黨流動與總體選票推論邊界。
@@ -20519,6 +20520,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
 ## Concepts
+- [Contested National Flag Symbolism](concepts/ContestedNationalFlagSymbolism.md) — Context-dependent national symbolism shaped by display, organized use, political history, public effect, and possible inclusive reclamation.
 - [Acquisitiveness](concepts/Acquisitiveness.md) — Resource-seeking, storing, signaling, and defensive motivation that can become mismatched with consumer abundance.
 - [Scarcity-Driven Stockpiling](concepts/ScarcityDrivenStockpiling.md) — Threat-sensitive acquisition, storage, concealment, or defense under perceived future insecurity.
 - [Compulsive Acquisition Loop](concepts/CompulsiveAcquisitionLoop.md) — Mood-regulation cycle linking purchase anticipation, diminishing reward, clutter, debt, stress, and repeated buying.

@@ -5,7 +5,7 @@ description: "Literature, media, art, film, music, books, education, sport, and 
 outputs: ["html"]
 topic_page: true
 topic_key: "culture"
-topic_total_pages: 3844
+topic_total_pages: 3845
 topic_concepts:
   - key: "SeventyMillimeterFilmProjection"
     title: "70mm Film Projection"
@@ -10995,6 +10995,9 @@ topic_sources:
   - key: "all-in-with-chamath-jason-sacks-friedberg-jake-paul-the-chainsmokers-turning-fame-into-funds-jake-enters-polit"
     title: "Jake Paul & The Chainsmokers: Turning Fame into Funds, Jake Enters Politics? & Venture Bubble Signs"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-jake-paul-the-chainsmokers-turning-fame-into-funds-jake-enters-polit/"
+  - key: "81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282"
+    title: "Jensen hedges? Time to face Congress"
+    url: "/wiki/sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282/"
   - key: "tsr-s5-johncoogan-audiofile-1-tsr-s5-johncoogan-audiofile-1"
     title: "John Coogan on Soylent, Lucy, Founders Fund, and TBPN"
     url: "/wiki/sources/tsr-s5-johncoogan-audiofile-1-tsr-s5-johncoogan-audiofile-1/"

@@ -44400,3 +44400,21 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-01] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-01] ingest | Jensen hedges? Time to face Congress
+
+Added the [[EconomistPodcasts]] episode joining [[JensenHuang|Jensen Huang]]'s reported congressional scrutiny, [[ContestedNationalFlagSymbolism]] in Britain, and teenagers' mixed judgments about AI, authorship, careers, and learning.
+
+Created a synthesis-first page for contested national-flag symbolism. Resynthesized Jensen Huang, [[MegaSpeed|Mega Speed]], [[ExecutiveConductGovernanceRisk]], the [[EconomistEducationalFoundation]], [[AIAcademicIntegrity]], and [[AIGraduateCareerUncertainty]] from each page's complete preserved evidence inventory before appending the new source once; the two AI concepts were also migrated to the synthesis-first schema.
+
+Core synthesis: the reported House and Senate hearing schedule, possible parallel inquiries, Mega Speed's Entity List placement, and Nvidia's promised compliance appointment advance the governance timeline without establishing diversion, espionage, disclosure failure, or other wrongdoing. The British flag segment shows that public meaning is produced by context, organized use, and political history rather than individual intent alone, but inclusive ordinary use can reopen a symbol's meaning. The student segment separates whole-assignment substitution from explanation and feedback, adds false AI accusations as an academic-integrity harm, and distinguishes present hiring friction from uncertain long-run creative-work displacement.
+
+No settled contradiction was adopted. The administration's reported statement that it had no information showing illegality or a national-security threat narrows but does not close the unresolved questions. Hearing, investigation, identity, chip-transfer, export-control, flag-count, polling, activism, programme-reach, and labor-market claims remain episode-scoped because the supplied file is a structured summary rather than primary records or evaluation evidence. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Refreshed artifacts validate 5,326 sources across 812 overview paragraphs and nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-01] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

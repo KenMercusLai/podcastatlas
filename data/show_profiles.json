@@ -403,8 +403,8 @@
       "earliest_episode_date": "2026-02-09",
       "latest_episode_date": "2026-12-01",
       "latest_episode_file": "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
-      "source_note_count": 130,
-      "topic_matched_source_note_count": 110,
+      "source_note_count": 131,
+      "topic_matched_source_note_count": 111,
       "topics": [
         {
           "key": "politics",
@@ -416,13 +416,13 @@
           "key": "culture",
           "label": "Culture",
           "url": "/topics/culture/",
-          "source_note_count": 36
+          "source_note_count": 37
         },
         {
           "key": "technology",
           "label": "Technology",
           "url": "/topics/technology/",
-          "source_note_count": 34
+          "source_note_count": 35
         },
         {
           "key": "economics",
@@ -491,9 +491,9 @@
       ],
       "start_here_episode_files": [
         "8df367a2b99ab329a6b8234d5fdcb7c0 [8df367a2b99ab329a6b8234d5fdcb7c0.mp3？aid=6b0d56c285a2d798d718a8ad&chid=d556eb54-6160-4.282].md",
-        "f9a9608c40ea7371c98aaab648d8d8b0 [f9a9608c40ea7371c98aaab648d8d8b0.mp3？aid=6b0810df19eabcafe8be2474&chid=d556eb54-6160-4.282].md",
-        "6593564fdb356af5bba0c4c825a6b361 [6593564fdb356af5bba0c4c825a6b361.mp3？aid=6b0029dc322405712ca22bff&chid=d556eb54-6160-4.281].md",
-        "a9cfdd53e637fbdfdb684cf03b8222f4 [a9cfdd53e637fbdfdb684cf03b8222f4.mp3？aid=6b06bf53b6f9fb45eca7d2de&chid=d556eb54-6160-4.282].md"
+        "81add12381f8b0e35092a4cc3eb9cf2a [81add12381f8b0e35092a4cc3eb9cf2a.mp3？aid=6b0e9c22e95eb67022bd3606&chid=d556eb54-6160-4.282].md",
+        "a9cfdd53e637fbdfdb684cf03b8222f4 [a9cfdd53e637fbdfdb684cf03b8222f4.mp3？aid=6b06bf53b6f9fb45eca7d2de&chid=d556eb54-6160-4.282].md",
+        "7eb4966be1685ee4f19adde69e240aaa [7eb4966be1685ee4f19adde69e240aaa.mp3？aid=6b095726becb6df492c658d1&chid=d556eb54-6160-4.282].md"
       ]
     },
     "Freakonomics Radio": {
