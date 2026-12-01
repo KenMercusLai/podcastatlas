@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11889
+wiki_total_pages: 11893
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -1196,6 +1196,9 @@ wiki_pages:
   - key: "AIFirstDraftGeneration"
     title: "AI First-Draft Generation"
     url: "/wiki/concepts/aifirstdraftgeneration/"
+  - key: "AIFisheriesVideoAnalysis"
+    title: "AI Fisheries Video Analysis"
+    url: "/wiki/concepts/aifisheriesvideoanalysis/"
   - key: "AIFitnessAccountabilityGap"
     title: "AI Fitness Accountability Gap"
     url: "/wiki/concepts/aifitnessaccountabilitygap/"

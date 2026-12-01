@@ -3954,6 +3954,22 @@
       "updated": "2026-11-10",
       "url": "/wiki/concepts/aifirmpowerassetcontrol/"
     },
+    "AIFisheriesVideoAnalysis": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/aifisheriesvideoanalysis/"
+    },
     "AIFoodAdvertising": {
       "episode_count": 1,
       "show_count": 1,
@@ -98707,6 +98723,22 @@
       "updated": "2026-11-19",
       "url": "/wiki/concepts/electroniccigaretterisk/"
     },
+    "ElectronicFisheriesMonitoring": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/electronicfisheriesmonitoring/"
+    },
     "EleonoraDuse": {
       "episode_count": 1,
       "show_count": 1,
@@ -119512,6 +119544,68 @@
       ],
       "updated": "2026-09-25",
       "url": "/wiki/concepts/fishoilnaturalstatinboundary/"
+    },
+    "FisheriesMonitoringCostBurden": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/fisheriesmonitoringcostburden/"
+    },
+    "FisheriesMonitoringPrivacy": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/fisheriesmonitoringprivacy/"
+    },
+    "FisheriesResourceManagement": {
+      "episode_count": 3,
+      "show_count": 3,
+      "source_note_count": 3,
+      "sources": [
+        {
+          "episode_file": "EP267 踏访湄公河：雨季、婚飞蚁与水利帝国 [lkq2VXaATn4wXUE7y5q1FC3_8yfk].md",
+          "key": "ep267-tafang-meigonghe-yuji-hunfeiyi-yu-shuili-diguo-lkq2vxaatn4wxue7y5q1fc3-8yfk",
+          "show": "Talk三联",
+          "title": "EP267 踏访湄公河：雨季、婚飞蚁与水利帝国",
+          "url": "/wiki/sources/ep267-tafang-meigonghe-yuji-hunfeiyi-yu-shuili-diguo-lkq2vxaatn4wxue7y5q1fc3-8yfk/"
+        },
+        {
+          "episode_file": "商业小样45 ｜ 厄尔尼诺越大，鱼越贵 [1000164352].md",
+          "key": "shangye-xiaoyang-45-eerninuo-yueda-yu-yuegui-1000164352",
+          "show": "商业就是这样",
+          "title": "商业小样45 | 厄尔尼诺越大，鱼越贵",
+          "url": "/wiki/sources/shangye-xiaoyang-45-eerninuo-yueda-yu-yuegui-1000164352/"
+        },
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/concepts/fisheriesresourcemanagement/"
     },
     "FishmealSupplyChain": {
       "episode_count": 2,
@@ -219648,6 +219742,22 @@
       "updated": "2026-10-27",
       "url": "/wiki/entities/matthewcoriotti/"
     },
+    "MatthewCutler": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-01",
+      "url": "/wiki/entities/matthewcutler/"
+    },
     "MatthewHill": {
       "episode_count": 1,
       "show_count": 1,
@@ -236572,9 +236682,9 @@
       "url": "/wiki/entities/nationalinstitutesofhealth/"
     },
     "NationalOceanicAndAtmosphericAdministration": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "bf8d29dbc7b83c7daefff88e8666657c [bf8d29dbc7b83c7daefff88e8666657c.mp3？aid=6ae076c0feb8d1e39c686d1a&chid=d556eb54-6160-4.280].md",
@@ -236582,9 +236692,16 @@
           "show": "Economist Podcasts",
           "title": "Act of Claude: Anthropic’s IPO bid",
           "url": "/wiki/sources/bf8d29dbc7b83c7daefff88e8666657c/"
+        },
+        {
+          "episode_file": "tech_20261201_1201_MP_TECH_pod_128 [tech_20261201_1201_MP_TECH_pod_128].md",
+          "key": "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "When fisheries monitoring raises surveillance concerns",
+          "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-10-27",
+      "updated": "2026-12-01",
       "url": "/wiki/entities/nationaloceanicandatmosphericadministration/"
     },
     "NationalOrthopedicSportsRehabilitationClinicalResearchCenter": {

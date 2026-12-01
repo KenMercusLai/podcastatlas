@@ -6003,6 +6003,10 @@
     "title": "AI-First Organization",
     "url": "/wiki/concepts/aifirstorganization/"
   },
+  "AIFisheriesVideoAnalysis": {
+    "title": "AI Fisheries Video Analysis",
+    "url": "/wiki/concepts/aifisheriesvideoanalysis/"
+  },
   "AIFitnessAccountabilityGap": {
     "title": "AI Fitness Accountability Gap",
     "url": "/wiki/concepts/aifitnessaccountabilitygap/"
@@ -33223,6 +33227,10 @@
     "title": "Electronic Design Automation",
     "url": "/wiki/concepts/electronicdesignautomation/"
   },
+  "ElectronicFisheriesMonitoring": {
+    "title": "Electronic Fisheries Monitoring",
+    "url": "/wiki/concepts/electronicfisheriesmonitoring/"
+  },
   "ElectronicFrontierFoundation": {
     "title": "Electronic Frontier Foundation",
     "url": "/wiki/entities/electronicfrontierfoundation/"
@@ -38018,6 +38026,14 @@
   "FisherNash": {
     "title": "Fisher Nash",
     "url": "/wiki/entities/fishernash/"
+  },
+  "FisheriesMonitoringCostBurden": {
+    "title": "Fisheries Monitoring Cost Burden",
+    "url": "/wiki/concepts/fisheriesmonitoringcostburden/"
+  },
+  "FisheriesMonitoringPrivacy": {
+    "title": "Fisheries Monitoring Privacy",
+    "url": "/wiki/concepts/fisheriesmonitoringprivacy/"
   },
   "FisheriesResourceManagement": {
     "title": "Fisheries Resource Management",
@@ -65442,6 +65458,10 @@
   "MatthewCoriotti": {
     "title": "Matthew Coriotti",
     "url": "/wiki/entities/matthewcoriotti/"
+  },
+  "MatthewCutler": {
+    "title": "Matthew Cutler",
+    "url": "/wiki/entities/matthewcutler/"
   },
   "MatthewHill": {
     "title": "Matthew Hill",
@@ -120066,6 +120086,10 @@
   "tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128": {
     "title": "States are betting on AI to catch SNAP errors",
     "url": "/wiki/sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128/"
+  },
+  "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128": {
+    "title": "When fisheries monitoring raises surveillance concerns",
+    "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
   },
   "tefan-cong-fengwo-wangluo-dao-shouji-geming-yangyang-tan-yidong-tongxin-langchao-sanshinian-lhbvza29-24szqust-nwtm0z09-4": {
     "title": "特番｜从蜂窝网络到手机革命：杨旸谈移动通信浪潮三十年",

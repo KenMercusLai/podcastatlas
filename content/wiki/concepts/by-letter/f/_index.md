@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "f"
-wiki_total_pages: 11889
+wiki_total_pages: 11893
 wiki_pages:
   - key: "FourFTraumaResponse"
     title: "4F Trauma Response"
@@ -797,6 +797,12 @@ wiki_pages:
   - key: "FishOilNaturalStatinBoundary"
     title: "Fish Oil Natural Statin Boundary / 鱼油不是天然他汀"
     url: "/wiki/concepts/fishoilnaturalstatinboundary/"
+  - key: "FisheriesMonitoringCostBurden"
+    title: "Fisheries Monitoring Cost Burden"
+    url: "/wiki/concepts/fisheriesmonitoringcostburden/"
+  - key: "FisheriesMonitoringPrivacy"
+    title: "Fisheries Monitoring Privacy"
+    url: "/wiki/concepts/fisheriesmonitoringprivacy/"
   - key: "FisheriesResourceManagement"
     title: "Fisheries Resource Management"
     url: "/wiki/concepts/fisheriesresourcemanagement/"

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "e"
-wiki_total_pages: 11889
+wiki_total_pages: 11893
 wiki_pages:
   - key: "EmployeeHealthBenefitsAI"
     title: "AI in Employee Health Benefits"
@@ -407,6 +407,9 @@ wiki_pages:
   - key: "ElectronicDesignAutomation"
     title: "Electronic Design Automation"
     url: "/wiki/concepts/electronicdesignautomation/"
+  - key: "ElectronicFisheriesMonitoring"
+    title: "Electronic Fisheries Monitoring"
+    url: "/wiki/concepts/electronicfisheriesmonitoring/"
   - key: "ElectronicMagazineTransition"
     title: "Electronic Magazine Transition / 电子杂志过渡"
     url: "/wiki/concepts/electronicmagazinetransition/"

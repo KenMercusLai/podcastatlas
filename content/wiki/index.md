@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [When fisheries monitoring raises surveillance concerns](sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128.md) — Marketplace Tech and Matthew Cutler on camera-and-GPS fisheries monitoring, privacy, operator costs, trust, and the limits of AI video review.
 - [Jensen hedges? Time to face Congress](sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282.md) — Economist Podcasts on Jensen Huang's congressional scrutiny, contested British flag symbolism, and teenagers' authorship, career, and learning concerns around AI.
 - [How Our Possessions Come to Possess Us](sources/default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950.md) — Hidden Brain and Stephanie Preston connect evolved resource seeking to threat-sensitive stockpiling, emotional purchasing, compulsive acquisition, status signaling, and conservation-oriented attachment.
 - [727. Age of Extinction: The Last Beast of the Ice Age (Part 1)](sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138.md) — The Rest Is History on preserved mammoths, the discovery of extinction, mammoth-steppe loss, and interacting climate and human pressure in megafaunal disappearance.
@@ -5461,6 +5462,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
 ## Entities
+- [Matthew Cutler](entities/MatthewCutler.md) — NOAA social scientist connecting fisheries monitoring to evidence quality, privacy, operator costs, trust, and automation limits.
 - [Stephanie Preston](entities/StephaniePreston.md) — Psychologist connecting animal caching, human emotion, consumer abundance, compulsive buying, and psychological ownership.
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
 - [Georges Cuvier](entities/GeorgesCuvier.md) — Comparative anatomist whose mammoth work helped establish extinction as a scientific conclusion.
@@ -20520,6 +20522,10 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
 ## Concepts
+- [Electronic Fisheries Monitoring](concepts/ElectronicFisheriesMonitoring.md) — Use of vessel cameras and GPS as a complement to human observation for catch, discard, and location evidence.
+- [Fisheries Monitoring Privacy](concepts/FisheriesMonitoringPrivacy.md) — Purpose, access, home-workplace privacy, and commercial-confidentiality boundary for vessel monitoring.
+- [Fisheries Monitoring Cost Burden](concepts/FisheriesMonitoringCostBurden.md) — Allocation of equipment, review, observer, and compliance expenses between operators and public funding.
+- [AI Fisheries Video Analysis](concepts/AIFisheriesVideoAnalysis.md) — Computer-vision assistance for species and size review bounded by field validation and physical-sampling limits.
 - [Contested National Flag Symbolism](concepts/ContestedNationalFlagSymbolism.md) — Context-dependent national symbolism shaped by display, organized use, political history, public effect, and possible inclusive reclamation.
 - [Acquisitiveness](concepts/Acquisitiveness.md) — Resource-seeking, storing, signaling, and defensive motivation that can become mismatched with consumer abundance.
 - [Scarcity-Driven Stockpiling](concepts/ScarcityDrivenStockpiling.md) — Threat-sensitive acquisition, storage, concealment, or defense under perceived future insecurity.

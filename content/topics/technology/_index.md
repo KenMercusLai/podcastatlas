@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3974
+topic_total_pages: 3976
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -571,6 +571,9 @@ topic_concepts:
   - key: "AIFirstDraftGeneration"
     title: "AI First-Draft Generation"
     url: "/wiki/concepts/aifirstdraftgeneration/"
+  - key: "AIFisheriesVideoAnalysis"
+    title: "AI Fisheries Video Analysis"
+    url: "/wiki/concepts/aifisheriesvideoanalysis/"
   - key: "AIFitnessAccountabilityGap"
     title: "AI Fitness Accountability Gap"
     url: "/wiki/concepts/aifitnessaccountabilitygap/"
@@ -11496,6 +11499,9 @@ topic_sources:
   - key: "when-chips-are-down-nvidia-ceos-risky-relationship-84731c33d26d5f49946107a5e4379986"
     title: "When chips are down: Nvidia CEO’s risky relationship"
     url: "/wiki/sources/when-chips-are-down-nvidia-ceos-risky-relationship-84731c33d26d5f49946107a5e4379986/"
+  - key: "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128"
+    title: "When fisheries monitoring raises surveillance concerns"
+    url: "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
   - key: "default-mp3-ywr3ahjkcgo-a8cec45811ced5bc9e8f89d02df77990-24477881-default-mp3-ywr3ahjkcgo-a8cec45811ced5bc9e8f89d02df77990-24477881"
     title: "Who Is Responsible When AI Agents Make Decisions | Matt Mills x Shekhar Natarajan"
     url: "/wiki/sources/default-mp3-ywr3ahjkcgo-a8cec45811ced5bc9e8f89d02df77990-24477881-default-mp3-ywr3ahjkcgo-a8cec45811ced5bc9e8f89d02df77990-24477881/"

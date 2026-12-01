@@ -10541,6 +10541,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "AIFisheriesVideoAnalysis": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "AIFitnessAccountabilityGap": [
     {
       "key": "technology",
@@ -36295,6 +36302,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "ElectronicFisheriesMonitoring": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "ElectronicMagazineTransition": [
     {
       "key": "technology",
@@ -40752,6 +40766,20 @@
       "key": "culture",
       "label": "Culture",
       "url": "/topics/culture/"
+    }
+  ],
+  "FisheriesMonitoringCostBurden": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
+  "FisheriesMonitoringPrivacy": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "FisheriesResourceManagement": [
@@ -117670,6 +117698,18 @@
       "key": "technology",
       "label": "Technology",
       "url": "/topics/technology/"
+    }
+  ],
+  "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "tefan-cong-hui-kaiche-dao-hui-zuoshi-ai-ruhe-jinru-zhenshi-shijie-gkwrijeopcilaoo4hwtn2dns": [

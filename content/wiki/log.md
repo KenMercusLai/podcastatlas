@@ -1,5 +1,15 @@
 # Wiki Log
 
+## [2026-12-01] ingest | When fisheries monitoring raises surveillance concerns
+
+Added a [[MarketplaceTech]] episode with [[MatthewCutler]] on [[ElectronicFisheriesMonitoring]], [[FisheriesMonitoringPrivacy]], [[FisheriesMonitoringCostBurden]], and [[AIFisheriesVideoAnalysis]]. Created synthesis-first pages for Cutler and the four monitoring concepts, then resynthesized the [[NationalOceanicAndAtmosphericAdministration|National Oceanic and Atmospheric Administration]] and [[FisheriesResourceManagement]] from each page's complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: cameras and GPS can improve catch, discard, and location evidence without becoming a universal replacement for human observers. Useful coverage depends on lifecycle cost and funding, vessel-home privacy, purpose limits, commercial confidentiality, industry trust, and the continued collection of physical biological samples that video cannot supply. AI may assist species and length review, but the source provides no validated model performance.
+
+No settled contradiction was adopted. The Maine vessel-tracking litigation, confidentiality rule, program expenses, comparative monitoring accuracy, seafood-import effects, and AI capabilities remain episode-scoped because the supplied file is a structured summary rather than court opinions, regulations, budgets, audits, stock assessments, or model evaluations. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. Refreshed artifacts validate 5,327 sources across 812 overview paragraphs and nine topics. Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
 ## [2026-11-27] ingest | Social-insecurity numbers: the money behind the manosphere
 
 Added an [[EconomistPodcasts]] episode spanning [[ManosphereMonetization]], [[DeplatformingDistributionResilience]], [[ChineseProvincialAmateurFootball]], and [[AnnetteGreen]]'s fragrance legacy. Created qualified profiles for Annette Green, [[KickStreaming|Kick]], and [[StakeCasino|Stake]], then resynthesized [[FragranceWardrobe]] from its complete preserved evidence inventory before appending the new source once.
@@ -44414,6 +44424,10 @@ No settled contradiction was adopted. The administration's reported statement th
 Downstream synthesis found no dirty controlled topic and global compaction was not due. Refreshed artifacts validate 5,326 sources across 812 overview paragraphs and nine topics.
 
 Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-01] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
 
 ## [2026-12-01] lint | Wiki health check
 

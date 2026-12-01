@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "0-9"
-wiki_total_pages: 14953
+wiki_total_pages: 14954
 wiki_pages:
   - key: "1789Capital"
     title: "1789 Capital"
