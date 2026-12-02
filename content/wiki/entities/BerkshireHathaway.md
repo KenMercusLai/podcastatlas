@@ -2,41 +2,79 @@
 title: "Berkshire Hathaway"
 type: entity
 tags: [company, investing]
-sources: [ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p, e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls, ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9, ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i, 132-xuegao-jianghu-fengtouquan-1-132-1, vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq]
-last_updated: 2026-07-15
+sources:
+  - ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p
+  - e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls
+  - ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9
+  - ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i
+  - 132-xuegao-jianghu-fengtouquan-1-132-1
+  - vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq
+  - prophet-and-loss-remembering-warren-buffett
+last_updated: 2026-12-02
+knowledge_schema: synthesis-v1
 ---
 
 # Berkshire Hathaway
 
-Berkshire Hathaway appears in [[ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9]] through [[WarrenBuffett]]'s reported reduction of [[Apple]] exposure and unusually large cash balance. The episode treats Berkshire's positioning as a visible risk-sentiment signal, while explicitly leaving open multiple explanations for the cash position, including valuation caution, uncertainty, and possible succession considerations.
+## Overview
 
-[[ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i]] adds Berkshire indirectly through the [[CharlieMunger]] and [[WarrenBuffett]] partnership. The episode uses [[SeesCandies]], [[AmericanExpress]], and [[CocaCola]] to explain the investment company's shift toward durable, high-quality businesses with trust, habit, and pricing power.
+Berkshire Hathaway is [[WarrenBuffett|Warren Buffett]]'s investment and operating-company system, represented across the bounded sources through insurance float, durable consumer franchises, crisis liquidity, cash-secured options, public equities, Japanese trading companies, and businesses such as [[DairyQueen]].
 
-[[ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p]] adds an options-management angle through Buffett's Coca-Cola put sale. The episode treats the case as value-investing discipline expressed through derivatives, not as generalized premium chasing.
+## Current Profile
 
-[[vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq]] adds Berkshire through [[WarrenBuffett]]'s Japanese trading-company exposure. The source connects the position to [[JapaneseSogoShosha|Japanese sogo shosha]], upstream resources, governance, and a speculative [[DeglobalizationTradeIntermediation]] thesis about intermediaries becoming more valuable as trade friction rises.
+Berkshire's recurring advantage is structural rather than reducible to stock selection. Insurance premiums create investable [[InsuranceFloat]] before claims are paid; patient capital and operating cash permit long holding periods; and liquidity allows action when prices or financing conditions become unusually favorable. Buffett's evolution with [[CharlieMunger]] moved the company from statistically cheap assets toward businesses with durable returns on capital, trust, habit, pricing power, and distribution.
 
-[[e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls]] adds Berkshire as an example of value-investing [[AsymmetricPayoff]]. The source emphasizes the structure around float, long-duration liabilities, and durable assets rather than treating Berkshire only as a stock-picking record.
+The same structure does not make every position self-explanatory. High cash, reduced [[Apple]] exposure, Japanese trading-company holdings, put sales, and individual operating businesses can serve different purposes. The sources support a profile of optionality and discipline, not a claim that every Berkshire action predicts the market.
 
-[[132-xuegao-jianghu-fengtouquan-1-132-1]] adds a small operating-company reference through [[DairyQueen]]. The source mentions Dairy Queen as globally tied to Berkshire's system, then uses its China model to contrast mid-price, small-store ice-cream operations with the weaker premium-store positioning of [[HaagenDazs]].
+## Key Characteristics
 
-## Source Position
-- The episode says Berkshire's high cash level intensified market attention during a period of fragile sentiment.
-- Buffett's Apple reduction is discussed as a potential sign of valuation discipline or risk reduction, not as a definitive crash forecast.
-- The speakers compare cash-holding today with earlier periods when Berkshire waited for better opportunities after expensive markets.
-- EP80 presents Berkshire's best-known consumer investments as evidence that invisible assets can matter more than visible book value.
-- EP90 adds that derivatives can support a value-investing plan only when cash, price, and willingness to own the asset are aligned.
-- E43 adds that Berkshire's float and asset base can be read as a structural asymmetry, not only a set of individual stock choices.
-- The ice-cream episode uses Dairy Queen as an operating-model comparison rather than an investing thesis about Berkshire.
-- Vol.108 adds Japanese trading companies as an infrastructure-style investment case, while marking the deglobalization motive as conjecture rather than confirmed Buffett intent.
+- Combines insurance liabilities and [[InsuranceFloat]] with long-horizon investment and operating ownership.
+- Prefers durable franchises and high returns on capital over cheapness alone.
+- Preserves liquidity and can supply capital during market stress on favorable terms.
+- Uses derivatives selectively when collateral, desired purchase price, and willingness to own the asset align.
+- Diversifies across listed securities, wholly owned businesses, and international commercial infrastructure.
+- Treats patient compounding and avoidance of unintelligible businesses as active disciplines.
 
-## Connections
-- [[WarrenBuffett]] — chair and central investor figure in the source discussion.
-- [[Apple]] — major public holding discussed through reduction and market sentiment.
-- [[MarketMeanReversion]] — valuation and cash waiting logic connected to the Buffett discussion.
-- [[InvestmentRiskManagement]] — example of keeping optionality when risks are unclear.
-- [[CharlieMunger]], [[SeesCandies]], [[AmericanExpress]], [[CocaCola]], and [[ConsumerBrandMoat]] — EP80's Berkshire-related investing case cluster.
-- [[OptionSellingDiscipline]] — EP90's derivative expression of cash-backed value discipline.
-- [[AsymmetricPayoff]] and [[ValueInvesting]] — E43's structural interpretation of Berkshire.
-- [[DairyQueen]] — ice-cream chain context added by the FengTouQuan episode.
-- [[JapaneseSogoShosha]], [[MitsubishiCorporation]], [[MitsuiAndCo]], [[Itochu]], [[SumitomoCorporation]], [[Marubeni]], and [[DeglobalizationTradeIntermediation]] — vol.108 Japanese trading-company branch.
+## Evidence
+
+### Float, asymmetry, and compounding
+
+- [[e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls|E43]] interprets float, long liabilities, replacement-cost assets, and durable businesses as an asymmetric structure.
+- [[prophet-and-loss-remembering-warren-buffett|Prophet and loss]] says the insurance move supplied investable premiums before claims and reports nearly 20% annual compounding from 1965 through 2024.
+
+### Franchise quality and disciplined entry
+
+- [[ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i|EP80]] uses See's Candies, American Express, and Coca-Cola to explain the move toward trust, habit, pricing power, and distribution.
+- [[ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p|EP90]] presents Buffett's Coca-Cola put as cash-secured willingness to buy rather than generalized premium chasing.
+
+### Liquidity and crisis action
+
+- [[ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9|EP38]] treats high cash and lower Apple exposure as caution signals without turning them into a crash forecast.
+- [[prophet-and-loss-remembering-warren-buffett|Prophet and loss]] contrasts dot-com abstention with later crisis capital supplied to Goldman Sachs and General Electric.
+
+### Operating and international breadth
+
+- [[132-xuegao-jianghu-fengtouquan-1-132-1|雪糕江湖]] uses Dairy Queen's smaller stores and mid-price format as an operating-company comparison.
+- [[vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq|vol.108]] connects Japanese trading companies to resources, governance, commercial networks, and a qualified deglobalization-intermediation thesis.
+
+## Qualifications
+
+The bounded sources are podcast explanations, not Berkshire filings, audited performance attribution, insurance-liability analysis, or a complete corporate history. The newest source's return figures and transaction values remain episode-attributed. Float is investable capital but also an insurance obligation; it is not costless cash. High liquidity, option transactions, and concentrated holdings do not by themselves reveal timing intent or provide a template other investors can reproduce.
+
+## What Changed
+
+- Migrated the page to the synthesis-first entity contract.
+- Made insurance float and capital structure central to the company profile rather than a side example.
+- Added the source-reported 1965-2024 compounding record with an explicit evidence qualification.
+- Connected dot-com abstention and crisis capital to the same liquidity-and-understanding discipline.
+
+## Relationships
+
+- [[WarrenBuffett]] - central investor and long-serving leader associated with the company's capital allocation.
+- [[CharlieMunger]] - partner associated with the shift toward durable business quality.
+- [[InsuranceFloat]] - insurance-funded timing structure supporting investment before claims fall due.
+- [[ValueInvesting]] - valuation and business-quality discipline behind major allocations.
+- [[AsymmetricPayoff]] - interpretation of float, liabilities, durable assets, and optionality.
+- [[InvestmentRiskManagement]] - liquidity, limited leverage, understandable businesses, and assignment readiness.
+- [[JapaneseSogoShosha]] - international commercial-infrastructure holdings in the bounded evidence.
+- [[DairyQueen]] - operating-company example used in the ice-cream market comparison.

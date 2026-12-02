@@ -50987,6 +50987,10 @@
     "title": "Insurance Complaint Pressure",
     "url": "/wiki/concepts/insurancecomplaintpressure/"
   },
+  "InsuranceFloat": {
+    "title": "Insurance Float",
+    "url": "/wiki/concepts/insurancefloat/"
+  },
   "InsuranceFundedSafetyResearch": {
     "title": "Insurance-Funded Safety Research",
     "url": "/wiki/concepts/insurancefundedsafetyresearch/"
@@ -56066,6 +56070,10 @@
   "KatherineMaher": {
     "title": "Katherine Maher",
     "url": "/wiki/entities/katherinemaher/"
+  },
+  "KathleenBurk": {
+    "title": "Kathleen Burk",
+    "url": "/wiki/entities/kathleenburk/"
   },
   "KathleenClaussen": {
     "title": "Kathleen Claussen",
@@ -72166,6 +72174,10 @@
   "NuclearScientificResponsibility": {
     "title": "Nuclear Scientific Responsibility",
     "url": "/wiki/concepts/nuclearscientificresponsibility/"
+  },
+  "NuclearStatusDiplomacy": {
+    "title": "Nuclear Status Diplomacy",
+    "url": "/wiki/concepts/nuclearstatusdiplomacy/"
   },
   "NuclearWeaponsModeling": {
     "title": "Nuclear Weapons Modeling",
@@ -118478,6 +118490,10 @@
   "project-dillard-project-dillard": {
     "title": "Project Dillard",
     "url": "/wiki/sources/project-dillard-project-dillard/"
+  },
+  "prophet-and-loss-remembering-warren-buffett": {
+    "title": "Prophet and loss: remembering Warren Buffett",
+    "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
   },
   "protocols-for-excellent-parenting-improving-relationships-of-all-kinds-dr-becky-kennedy-scim7905596498": {
     "title": "Protocols for Excellent Parenting & Improving Relationships of All Kinds | Dr. Becky Kennedy",

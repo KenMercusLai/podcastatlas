@@ -44508,3 +44508,19 @@ The automatic `wiki/overview.md` was read for context and not manually rewritten
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-02] ingest | Prophet and loss: remembering Warren Buffett
+
+Added the [[EconomistPodcasts]] episode joining [[WarrenBuffett|Warren Buffett]] and [[BerkshireHathaway]], [[KimJongUn|Kim Jong Un]]'s Beijing diplomacy, and [[KathleenBurk|Kathleen Burk]]'s *Wine: A Global History*. Created synthesis-first pages for Kathleen Burk, [[InsuranceFloat]], and [[NuclearStatusDiplomacy]], then resynthesized Buffett, Berkshire, [[NorthKorea|North Korea]], Kim, [[XiJinping|Xi Jinping]], [[Wine|wine]], and [[WineTradeCivilizationNetwork]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: Buffett's record is presented as a system joining understandable high-return businesses, favorable prices, insurance float, patient holding, and crisis liquidity rather than stock selection alone. China's warmer treatment of North Korea may reflect tacit nuclear accommodation and competition with Russia for influence, but it is not formal recognition. Wine's cultural durability rests partly on ordinary use, trade, taxation, and storage technology, while falling consumption qualifies its mass-market future.
+
+No settled contradiction was adopted. Buffett's performance and transaction figures remain episode-scoped; ceremony and softer language do not prove Chinese nuclear recognition; and the wine history and consumption claims remain review-attributed. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,333 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

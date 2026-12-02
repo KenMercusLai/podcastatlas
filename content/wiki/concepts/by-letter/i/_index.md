@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "i"
-wiki_total_pages: 11903
+wiki_total_pages: 11905
 wiki_pages:
   - key: "IranianCoup1953"
     title: "1953 Iranian Coup"
@@ -857,6 +857,9 @@ wiki_pages:
   - key: "InsuranceComplaintPressure"
     title: "Insurance Complaint Pressure"
     url: "/wiki/concepts/insurancecomplaintpressure/"
+  - key: "InsuranceFloat"
+    title: "Insurance Float"
+    url: "/wiki/concepts/insurancefloat/"
   - key: "InsuranceModelRegulatoryConstraint"
     title: "Insurance Model Regulatory Constraint"
     url: "/wiki/concepts/insurancemodelregulatoryconstraint/"

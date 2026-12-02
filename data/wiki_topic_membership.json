@@ -52899,6 +52899,13 @@
       "url": "/topics/politics/"
     }
   ],
+  "InsuranceFloat": [
+    {
+      "key": "economics",
+      "label": "Economics",
+      "url": "/topics/economics/"
+    }
+  ],
   "InsuranceModelRegulatoryConstraint": [
     {
       "key": "technology",
@@ -70501,6 +70508,13 @@
       "url": "/topics/culture/"
     }
   ],
+  "NorthKorea": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "NortheastLiteraryFilmAuthorship": [
     {
       "key": "culture",
@@ -70635,6 +70649,13 @@
       "key": "science",
       "label": "Science",
       "url": "/topics/science/"
+    }
+  ],
+  "NuclearStatusDiplomacy": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
     }
   ],
   "NuclearWeaponsModeling": [
@@ -115401,6 +115422,18 @@
       "key": "history",
       "label": "History",
       "url": "/topics/history/"
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
+  "prophet-and-loss-remembering-warren-buffett": [
+    {
+      "key": "economics",
+      "label": "Economics",
+      "url": "/topics/economics/"
     },
     {
       "key": "politics",

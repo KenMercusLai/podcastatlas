@@ -11,22 +11,22 @@ outputs: ["html"]
 
 ## Pages
 - Overview: 1
-- Concepts: 11903
-- Entities: 14965
-- Sources: 5332
-- Total wiki content pages: 32201
+- Concepts: 11905
+- Entities: 14966
+- Sources: 5333
+- Total wiki content pages: 32205
 
 ## Links
-- Wiki link references: 715940
-- Unique wiki link targets: 32245
+- Wiki link references: 716003
+- Unique wiki link targets: 32249
 - Missing targets: 58
 - Exact duplicate keys: 0
 - Case-insensitive key collisions: 0
 - Public route collisions: 0
 
 ## Source Episodes
-- Source pages: 5332
-- Matched episodes: 5332
+- Source pages: 5333
+- Matched episodes: 5333
 - Missing source_file: 0
 - Unmatched source_file: 0
 

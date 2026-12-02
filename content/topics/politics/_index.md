@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3636
+topic_total_pages: 3639
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -3094,6 +3094,9 @@ topic_concepts:
   - key: "NuclearSafetyPropaganda"
     title: "Nuclear Safety Propaganda"
     url: "/wiki/concepts/nuclearsafetypropaganda/"
+  - key: "NuclearStatusDiplomacy"
+    title: "Nuclear Status Diplomacy"
+    url: "/wiki/concepts/nuclearstatusdiplomacy/"
   - key: "NuclearWeaponsModeling"
     title: "Nuclear Weapons Modeling"
     url: "/wiki/concepts/nuclearweaponsmodeling/"
@@ -7856,6 +7859,9 @@ topic_entities:
   - key: "NormanScott"
     title: "Norman Scott"
     url: "/wiki/entities/normanscott/"
+  - key: "NorthKorea"
+    title: "North Korea"
+    url: "/wiki/entities/northkorea/"
   - key: "NorthernIreland"
     title: "Northern Ireland"
     url: "/wiki/entities/northernireland/"
@@ -10110,6 +10116,9 @@ topic_sources:
   - key: "president-barack-obama-malcolm-gladwell-how-reconstruction-still-defines-america-president-barack-obama-malcolm-gladwel"
     title: "President Barack Obama & Malcolm Gladwell: How Reconstruction Still Defines America"
     url: "/wiki/sources/president-barack-obama-malcolm-gladwell-how-reconstruction-still-defines-america-president-barack-obama-malcolm-gladwel/"
+  - key: "prophet-and-loss-remembering-warren-buffett"
+    title: "Prophet and loss: remembering Warren Buffett"
+    url: "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
   - key: "pump-and-circumstance-is-china-the-new-opec-6a7c37287cf3c58886773a66"
     title: "Pump and circumstance: is China the new OPEC?"
     url: "/wiki/sources/pump-and-circumstance-is-china-the-new-opec-6a7c37287cf3c58886773a66/"

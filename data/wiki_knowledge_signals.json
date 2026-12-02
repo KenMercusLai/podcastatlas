@@ -36596,6 +36596,64 @@
       "updated": "2026-10-01",
       "url": "/wiki/entities/bereniceiv/"
     },
+    "BerkshireHathaway": {
+      "episode_count": 7,
+      "show_count": 5,
+      "source_note_count": 7,
+      "sources": [
+        {
+          "episode_file": "EP90 从美加墨世界杯看懂期权—华尔街的终极武器 [lmB62L64uOjzsq1uVRr0Tj81Tg1p].md",
+          "key": "ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p",
+          "show": "一劳永逸",
+          "title": "EP90 从美加墨世界杯看懂期权—华尔街的终极武器",
+          "url": "/wiki/sources/ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p/"
+        },
+        {
+          "episode_file": "E43 张潇雨、孟岩对话许哲：没有更好的生活 [lrSfby01kUOuRnlY5mlkKzI-AyLS].md",
+          "key": "e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls",
+          "show": "无人知晓",
+          "title": "E43 张潇雨、孟岩对话许哲：没有更好的生活",
+          "url": "/wiki/sources/e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls/"
+        },
+        {
+          "episode_file": "EP38 风满楼！全球资本市场巨幅动荡，腥风血雨时刻近在咫尺 [lsZSKb0h-qqxsct4yAEBeGd-1pH9].md",
+          "key": "ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9",
+          "show": "一劳永逸",
+          "title": "EP38 风满楼！全球资本市场巨幅动荡，腥风血雨时刻近在咫尺",
+          "url": "/wiki/sources/ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9/"
+        },
+        {
+          "episode_file": "EP80 与查理·芒格的跨时空对话：当眼睛失明时，我们看见什么？ [lh4q7VpcFqOYNSSW23DBwcerkN7i].md",
+          "key": "ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i",
+          "show": "一劳永逸",
+          "title": "EP80 与查理·芒格的跨时空对话：当眼睛失明时，我们看见什么？",
+          "url": "/wiki/sources/ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i/"
+        },
+        {
+          "episode_file": "132. 🍦雪糕江湖 ｜ 疯投圈 (1) [132-1].md",
+          "key": "132-xuegao-jianghu-fengtouquan-1-132-1",
+          "show": "疯投圈",
+          "title": "132. 雪糕江湖",
+          "url": "/wiki/sources/132-xuegao-jianghu-fengtouquan-1-132-1/"
+        },
+        {
+          "episode_file": "vol.108.日本五大综合商社：重返舞台中央 [lhAmP3Hn14iiHcIcpa8po5dVh6gQ].md",
+          "key": "vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq",
+          "show": "起朱楼宴宾客",
+          "title": "vol.108.日本五大综合商社：重返舞台中央",
+          "url": "/wiki/sources/vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/berkshirehathaway/"
+    },
     "BerlinWall": {
       "episode_count": 3,
       "show_count": 1,
@@ -168603,6 +168661,29 @@
       "updated": "2026-09-25",
       "url": "/wiki/concepts/insuranceclaimsassistanceplatforms/"
     },
+    "InsuranceFloat": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "E43 张潇雨、孟岩对话许哲：没有更好的生活 [lrSfby01kUOuRnlY5mlkKzI-AyLS].md",
+          "key": "e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls",
+          "show": "无人知晓",
+          "title": "E43 张潇雨、孟岩对话许哲：没有更好的生活",
+          "url": "/wiki/sources/e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/insurancefloat/"
+    },
     "InsuranceFundedSafetyResearch": {
       "episode_count": 1,
       "show_count": 1,
@@ -186071,6 +186152,22 @@
       "updated": "2026-11-15",
       "url": "/wiki/entities/katherinecramer/"
     },
+    "KathleenBurk": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/kathleenburk/"
+    },
     "KathrineSwitzer": {
       "episode_count": 1,
       "show_count": 1,
@@ -187234,6 +187331,29 @@
       ],
       "updated": "2026-10-04",
       "url": "/wiki/entities/kilianjornet/"
+    },
+    "KimJongUn": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_73f44257561fca7084d9017442f895aa_42230668 [default.mp3_ywr3ahjkcgo_73f44257561fca7084d9017442f895aa_42230668].md",
+          "key": "getting-entrepreneurial-in-korea-summer-school",
+          "show": "Planet Money",
+          "title": "Getting entrepreneurial in Korea (Summer School)",
+          "url": "/wiki/sources/getting-entrepreneurial-in-korea-summer-school/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/kimjongun/"
     },
     "KimKardashian": {
       "episode_count": 1,
@@ -242689,6 +242809,43 @@
       "updated": "2026-09-05",
       "url": "/wiki/entities/northamericanblueenergypartners/"
     },
+    "NorthKorea": {
+      "episode_count": 4,
+      "show_count": 3,
+      "source_note_count": 4,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_73f44257561fca7084d9017442f895aa_42230668 [default.mp3_ywr3ahjkcgo_73f44257561fca7084d9017442f895aa_42230668].md",
+          "key": "getting-entrepreneurial-in-korea-summer-school",
+          "show": "Planet Money",
+          "title": "Getting entrepreneurial in Korea (Summer School)",
+          "url": "/wiki/sources/getting-entrepreneurial-in-korea-summer-school/"
+        },
+        {
+          "episode_file": "tech_20260212_0212_MP_TECH_pod_128 [tech_20260212_0212_MP_TECH_pod_128].md",
+          "key": "tech-20260212-0212-mp-tech-pod-128-tech-20260212-0212-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Crypto's big growth on the books and in the shadows",
+          "url": "/wiki/sources/tech-20260212-0212-mp-tech-pod-128-tech-20260212-0212-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "Dhaka matters： an election for Bangladesh [698c5a3afeb59e13a3b8a94d].md",
+          "key": "dhaka-matters-an-election-for-bangladesh-698c5a3afeb59e13a3b8a94d",
+          "show": "Economist Podcasts",
+          "title": "Dhaka matters: an election for Bangladesh",
+          "url": "/wiki/sources/dhaka-matters-an-election-for-bangladesh-698c5a3afeb59e13a3b8a94d/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/northkorea/"
+    },
     "NorthSentinelIsland": {
       "episode_count": 1,
       "show_count": 1,
@@ -243362,6 +243519,22 @@
       ],
       "updated": "2026-09-28",
       "url": "/wiki/concepts/nuclearscientificresponsibility/"
+    },
+    "NuclearStatusDiplomacy": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/nuclearstatusdiplomacy/"
     },
     "NujiangGorge": {
       "episode_count": 1,
@@ -349989,9 +350162,9 @@
       "url": "/wiki/concepts/warningreceptionframework/"
     },
     "WarrenBuffett": {
-      "episode_count": 13,
-      "show_count": 7,
-      "source_note_count": 13,
+      "episode_count": 14,
+      "show_count": 8,
+      "source_note_count": 14,
       "sources": [
         {
           "episode_file": "vol.125.日本到底还行不行？ ｜ 串台东亚观察局 [lsiLaX772Olwi9XvVVFZ6xCelfqw].md",
@@ -350083,6 +350256,13 @@
           "show": "Planet Money",
           "title": "Remembering Warren Buffett's big bet",
           "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
         }
       ],
       "updated": "2026-12-02",
@@ -355544,9 +355724,9 @@
       "url": "/wiki/concepts/windrushnationalmemory/"
     },
     "Wine": {
-      "episode_count": 5,
-      "show_count": 5,
-      "source_note_count": 5,
+      "episode_count": 6,
+      "show_count": 6,
+      "source_note_count": 6,
       "sources": [
         {
           "episode_file": "三联串台｜神赐给人葡萄，世界微醺了 [585125156].md",
@@ -355582,6 +355762,13 @@
           "show": "蜉蝣天地 Meanders",
           "title": "Episode 23: 快乐饮品还是等级试卷？和孟蕾聊聊「水土不服」的香槟",
           "url": "/wiki/sources/episode-23-kuaile-yinpin-haishi-dengji-shijuan-he-menglei-liaoliao-shuitubufu-de-xiangbin-04dfa7a3-d4b9-429d-9d7b-ed3ecc005fe2/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
         }
       ],
       "updated": "2026-10-17",
@@ -355678,9 +355865,9 @@
       "url": "/wiki/concepts/wineterroir/"
     },
     "WineTradeCivilizationNetwork": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GLT1414718476 [GLT1414718476].md",
@@ -355688,9 +355875,16 @@
           "show": "The Rest Is History",
           "title": "666. Wine and the Birth of Civilisation",
           "url": "/wiki/sources/666-wine-and-the-birth-of-civilisation-glt1414718476/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
         }
       ],
-      "updated": "2026-09-12",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/winetradecivilizationnetwork/"
     },
     "WinsEntertainment": {
@@ -359184,9 +359378,9 @@
       "url": "/wiki/entities/xiguangeasternhan/"
     },
     "XiJinping": {
-      "episode_count": 5,
+      "episode_count": 6,
       "show_count": 3,
-      "source_note_count": 5,
+      "source_note_count": 6,
       "sources": [
         {
           "episode_file": "Socialist mobility： a telling Michigan vote [6a74600ec3e1347e8b5bf216].md",
@@ -359222,6 +359416,13 @@
           "show": "The Rest Is History",
           "title": "20. China",
           "url": "/wiki/sources/20-china-glt4329327216/"
+        },
+        {
+          "episode_file": "edbc49560d16be51a3b3bb3944ad6ff9 [edbc49560d16be51a3b3bb3944ad6ff9.mp3？aid=6b0ff9e585a2d798d7273ce6&chid=d556eb54-6160-4.282].md",
+          "key": "prophet-and-loss-remembering-warren-buffett",
+          "show": "Economist Podcasts",
+          "title": "Prophet and loss: remembering Warren Buffett",
+          "url": "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
         }
       ],
       "updated": "2026-10-04",

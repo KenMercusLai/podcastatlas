@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "n"
-wiki_total_pages: 11903
+wiki_total_pages: 11905
 wiki_pages:
   - key: "NetworkedViolenceJournalistRisk"
     title: "Journalist Risk in Networked Violence / 网络化暴力中的记者风险"
@@ -671,6 +671,9 @@ wiki_pages:
   - key: "NuclearScientificResponsibility"
     title: "Nuclear Scientific Responsibility"
     url: "/wiki/concepts/nuclearscientificresponsibility/"
+  - key: "NuclearStatusDiplomacy"
+    title: "Nuclear Status Diplomacy"
+    url: "/wiki/concepts/nuclearstatusdiplomacy/"
   - key: "NuclearWeaponsModeling"
     title: "Nuclear Weapons Modeling"
     url: "/wiki/concepts/nuclearweaponsmodeling/"

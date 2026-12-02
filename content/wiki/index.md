@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Prophet and loss: remembering Warren Buffett](sources/prophet-and-loss-remembering-warren-buffett.md) — Economist Podcasts on Buffett and Berkshire's compounding system, China-North Korea nuclear diplomacy, and wine's global material and commercial history.
 - [WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730.md) — Tomorrow Today interview on behavior-specific AI, consumer research, reported advertising lift, prediction limits, consent, and manipulation risk.
 - [Remembering Warren Buffett's big bet](sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969.md) — Planet Money revisits Buffett's index-versus-hedge-fund wager, Bogle's retail index-fund case, fee compounding, and the difficulty of selecting exceptional managers in advance.
 - [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57.md) — 硅谷101对话OceanBase CTO杨传辉，讨论Agent驱动的数据库负载融合、数据分支、湖库弹性、确定性交易边界及开源全球化。
@@ -5468,6 +5469,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 ## Entities
+- [Kathleen Burk](entities/KathleenBurk.md) — Historian whose reviewed Wine: A Global History connects everyday drinking, trade, taxation, storage technology, and declining consumption.
 - [Will Song](entities/WillSong.md) — Mirror Particle co-founder explaining behavior-specific AI, commercial validation, personalization, and governance limits.
 - [Mirror Particle](entities/MirrorParticle.md) — Beta-stage company applying perception-and-context models to consumer research, packaging, and advertising.
 - [Carol Loomis](entities/CarolLoomis.md) — Fortune reporter and documentary witness presented as the biographer of Buffett's index-fund wager.
@@ -12263,7 +12265,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Daewoo](entities/Daewoo.md) — South Korean company that trained Bangladeshis for export-oriented garment production under quota-driven incentives.
 - [Desh Garments](entities/DeshGarments.md) — Bangladesh garment factory created after Korean training and used as the source's first-rung industrialization case.
 - [Rana Plaza](entities/RanaPlaza.md) — Bangladesh garment-disaster reference qualifying the costs of rapid apparel industrialization.
-- [Kim Jong Un](entities/KimJongUn.md) — North Korean ruler whose limited market opening and weapons funding link donju activity to regime priorities.
+- [Kim Jong Un](entities/KimJongUn.md) — North Korean ruler linking regime-bounded markets and weapons priorities to a stronger China-Russia-backed nuclear-status strategy.
 - [Nicholas Eberstadt](entities/NicholasEberstadt.md) — North Korea expert cited on the South-North economy gap and market growth funding nuclear activity.
 - [Andre Abrahamian](entities/AndreAbrahamian.md) — Business and policy educator teaching entrepreneurship topics inside North Korea's limited opening.
 - [Jessie (North Korea entrepreneur)](entities/JessieNorthKorea.md) — Source-scoped North Korean trader whose confiscated business illustrates weak property rights.
@@ -15273,7 +15275,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [大观园 / Grand View Garden](entities/GrandViewGarden.md) — Protected youth space in 《红楼梦》 where poetry, games, friendship, and truthfulness briefly gather.
 - [余英时 / Yu Yingshi](entities/YuYingshi.md) — Scholar recommended in the episode as a route into Redology without replacing literary reading.
 - [《红楼梦的两个世界》 / Two Worlds of Dream of the Red Chamber](entities/TwoWorldsOfRedChamberDream.md) — Yu Yingshi book recommended as a Red Chamber scholarship entry point.
-- [Wine / 葡萄酒](entities/Wine.md) — Agricultural drink, sensory system, commercial category, trade good, ritual object, bottle-technology case, and prestige market connecting terroir, classification, and personal palate discovery.
+- [Wine / 葡萄酒](entities/Wine.md) — Agricultural drink, everyday commodity, sensory system, ritual object, storage-technology case, and prestige market now also qualified by declining consumption.
 - [黑麦 / Heimai](entities/Heimai.md) — 三联生活周刊 writer whose wine, food, media, kitchen, Sichuan cuisine, and restaurant-trend reporting anchor food and taste discussions.
 - [三联生活周刊 / Sanlian Life Weekly](entities/SanlianLifeWeekly.md) — Chinese magazine/media context spanning Talk三联 food, work, sports, short-drama, education, and reporting-backstage branches.
 - [《神之水滴》 / The Drops of God](entities/DropsOfGod.md) — Wine manga used by the episode to show how tasting notes, region knowledge, and collector desire become popular story.
@@ -17046,7 +17048,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [亚冠 / AFC Champions League](entities/AFCChampionsLeague.md) — Continental benchmark for Guangzhou FC's two Asian titles and hard-to-repeat Evergrande-era achievement.
 - [Marcello Lippi / 里皮](entities/MarcelloLippi.md) — Coach figure used by the source to show Evergrande's club model crossing into China national-team governance.
 - [Ren Zeping / 任泽平](entities/RenZeping.md) — Economist used by EP93 as a boom-era housing-price confidence signal during Evergrande's 2017 peak.
-- [Xi Jinping](entities/XiJinping.md) — Chinese leader whose anti-speculation housing line marks the policy pivot in the episode.
+- [Xi Jinping](entities/XiJinping.md) — Chinese leader represented through domestic enforcement, strategic bargaining, historical legitimacy, and qualified accommodation of North Korea.
 - [Nancy Qian](entities/NancyQian.md) — Economist explaining China's youth unemployment, job scarcity, and productivity risk.
 - [Aze](entities/Aze.md) — Young Beijing woman whose hidden unemployment grounds the youth case study.
 - [Guizhou](entities/Guizhou.md) — Province used first for infrastructure capacity and later for EP245's acid-spicy cuisine, fermentation, 木姜子, and bistro flavor transfer.
@@ -17989,7 +17991,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [TRM Labs](entities/TRMLabs.md) — Crypto-compliance and blockchain-intelligence company whose report grounds the Marketplace Tech episode on illicit crypto activity.
 - [A7A5](entities/A7A5.md) — Russia-related stablecoin identified in the Marketplace Tech episode as a major driver of sanctions-related illicit crypto activity in 2025.
 - [Prince Group](entities/PrinceGroup.md) — Cambodia-based scam network cited as a sanctions and targeted-enforcement case in the Marketplace Tech crypto-crime episode.
-- [North Korea](entities/NorthKorea.md) — State actor now tied in the wiki to crypto-exchange attacks and remote-work identity-fraud risk.
+- [North Korea](entities/NorthKorea.md) — Nuclear-armed state linking regime-captured markets and digital revenue to stronger China-Russia-backed bargaining leverage.
 - [Islamic Revolutionary Guard Corps](entities/IslamicRevolutionaryGuardCorps.md) — Iranian organization connected by Marketplace Tech to alleged crypto-exchange laundering, sanctions evasion, and Iran-linked cyber operations.
 - [Sadia Pekkanen](entities/SadiaPekkanen.md) — Space-policy expert interviewed by Marketplace Tech about lunar resources, the Artemis Accords, and the distinction between territorial ownership and resource use.
 - [Artemis 2](entities/Artemis2.md) — NASA mission framed by Marketplace Tech as a milestone inside the wider push toward sustained lunar presence.
@@ -19402,7 +19404,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Bairong Intelligence](entities/BairongIntelligence.md) — Enterprise AI company using and selling digital employees through AI staffing, AI BPO, professional-service platforms, and silicon-carbon governance.
 - [Bank of Japan](entities/BankOfJapan.md) — Central bank whose tightening and yen effects are discussed as triggers for yen carry trade stress and Japanese equity volatility.
 - [半拿铁](entities/Banlatte.md) — Business-history podcast/show context covering China internet, infrastructure, regional commerce, private enterprise, product history, and its own podcast-production method.
-- [Berkshire Hathaway](entities/BerkshireHathaway.md) — Warren Buffett's investment company discussed through Apple reduction, high cash, valuation caution, market sentiment, and Munger/Buffett consumer-brand cases.
+- [Berkshire Hathaway](entities/BerkshireHathaway.md) — Investment and operating-company system built around insurance float, durable franchises, liquidity, patient compounding, and selective crisis action.
 - [Bitcoin](entities/Bitcoin.md) — Cryptocurrency asset discussed through trading, scarcity, safe-haven behavior, consumer confidence, regulated access, Lugano's everyday-payment experiment, and conviction-based holdability.
 - [Bird Mobile](entities/BirdMobile.md) — First-generation Chinese domestic handset brand remembered for licenses, local channels, celebrity marketing, and the "手机中的战斗机" slogan.
 - [Bobo's Oat Bars](entities/BobosOatBars.md) — Food company that shared early Boulder kitchen capacity and employees with Justin's Nut Butter.
@@ -19632,7 +19634,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Vibe Song](entities/VibeSong.md) — Online vibe-coding competition platform prototype that turns hackathon building into a public participatory format.
 - [VMG](entities/VMG.md) — Investment group that backed Justin's Nut Butter with growth capital around 2012.
 - [Wang Dafu](entities/WangDafu.md) — Keji Luandun participant contributing operations, data-work, scripting, and business-logic optimization examples.
-- [Warren Buffett](entities/WarrenBuffett.md) — Long-term value investor discussed through public-market discipline, Munger cases, and Conway's account of Google's IPO-letter influence.
+- [Warren Buffett](entities/WarrenBuffett.md) — Long-term investor represented through business quality, insurance float, patient compounding, liquidity, and advocacy for low-cost indexing.
 - [吴涛](entities/WuTao.md) — Neihe Konghuang host connecting Japanese learning, cloud consulting, AI coding, low-level programming craft, campus radio, and monitor physics.
 - [WeChat](entities/WeChat.md) — Platform discussed as a possible high-context environment for agent products in China.
 - [微信读书](entities/WeChatReading.md) — Reading and notes product used as a non-coding Skill target for personal knowledge workflows.
@@ -20540,6 +20542,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Villanova University](entities/VillanovaUniversity.md) — Academic affiliation for Dina Weisberg's reported AI-fiction research.
 
 ## Concepts
+- [Insurance Float](concepts/InsuranceFloat.md) — Premium capital held before claims are paid, creating investable timing value alongside continuing insurance obligations.
+- [Nuclear Status Diplomacy](concepts/NuclearStatusDiplomacy.md) — Framework distinguishing denuclearization, tacit accommodation, formal recognition, and arms-control bargaining.
 - [Human Behavior Modeling](concepts/HumanBehaviorModeling.md) — Prediction framework separating plausible persona language from validated action under perception and context.
 - [Behavioral Prediction–Intervention Boundary](concepts/BehavioralPredictionInterventionBoundary.md) — Boundary between estimating behavior and changing the decision environment to produce a response.
 - [Behavioral Model Governance](concepts/BehavioralModelGovernance.md) — Provenance, consent, access, validation, oversight, and recourse controls for behavioral inference and influence.
@@ -28462,7 +28466,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [红楼梦结构 / Red Chamber Dream Structure](concepts/RedChamberDreamStructure.md) — Multi-scale dream reading of Baoyu's fifth-chapter dream, Grand View Garden, and the Jia household's rise and fall.
 - [Wine As Agricultural Culture](concepts/WineAsAgriculturalCulture.md) — Frame for treating wine first as a farmed, fermented, place-bound material supported by presses, storage, transport, ritual, and technology rather than only as a luxury credential.
 - [Wine Terroir / 葡萄酒风土](concepts/WineTerroir.md) — Wine place-character as soil, climate, geography, human practice, tradition, national rootedness, and market language together.
-- [Wine Trade Civilization Network](concepts/WineTradeCivilizationNetwork.md) — Deep-history frame for wine's spread through archaeology, amphorae, trade, Greek and Roman culture, Christian ritual, and Islamic legal-poetic ambivalence.
+- [Wine Trade Civilization Network](concepts/WineTradeCivilizationNetwork.md) — Deep-history frame linking wine to archaeology, trade, ritual, law, taxation, storage technology, and changing demand.
 - [Wine Prestige Classification System](concepts/WinePrestigeClassificationSystem.md) — System where estate branding, rankings, prices, bottle technology, terroir, and blind tasting turn wine quality into social and commercial authority.
 - [Judgment of Paris Wine](concepts/JudgmentOfParisWine.md) — 1976 blind-tasting shock where Californian wines challenged inherited French prestige without eliminating French wine vocabulary.
 - [Taste Training](concepts/TasteTraining.md) — Sensory-learning practice built from comparison, repeated tasting, vocabulary, and bodily attention across wine, tea, coffee, perfume, and food.

@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2447
+topic_total_pages: 2449
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -1882,6 +1882,9 @@ topic_concepts:
   - key: "InstitutionalSingleFamilyRental"
     title: "Institutional Single-Family Rental"
     url: "/wiki/concepts/institutionalsinglefamilyrental/"
+  - key: "InsuranceFloat"
+    title: "Insurance Float"
+    url: "/wiki/concepts/insurancefloat/"
   - key: "InsuranceRiskTransfer"
     title: "Insurance Risk Transfer"
     url: "/wiki/concepts/insurancerisktransfer/"
@@ -6999,6 +7002,9 @@ topic_sources:
   - key: "vmp6932455514-vmp6932455514"
     title: "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business"
     url: "/wiki/sources/vmp6932455514-vmp6932455514/"
+  - key: "prophet-and-loss-remembering-warren-buffett"
+    title: "Prophet and loss: remembering Warren Buffett"
+    url: "/wiki/sources/prophet-and-loss-remembering-warren-buffett/"
   - key: "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969"
     title: "Remembering Warren Buffett's big bet"
     url: "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
