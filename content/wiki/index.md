@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？](sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g.md) — 商业就是这样以佳明说明共享技术、专业用户、自有制造、渠道和收购如何把航空、航海、户外、运动与汽车等小众市场组合成规模化硬件业务。
 - [Prophet and loss: remembering Warren Buffett](sources/prophet-and-loss-remembering-warren-buffett.md) — Economist Podcasts on Buffett and Berkshire's compounding system, China-North Korea nuclear diplomacy, and wine's global material and commercial history.
 - [WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730.md) — Tomorrow Today interview on behavior-specific AI, consumer research, reported advertising lift, prediction limits, consent, and manipulation risk.
 - [Remembering Warren Buffett's big bet](sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969.md) — Planet Money revisits Buffett's index-versus-hedge-fund wager, Bogle's retail index-fund case, fee compounding, and the difficulty of selecting exceptional managers in advance.
@@ -20542,6 +20543,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Villanova University](entities/VillanovaUniversity.md) — Academic affiliation for Dina Weisberg's reported AI-fiction research.
 
 ## Concepts
+- [Niche Market Portfolio](concepts/NicheMarketPortfolio.md) — Strategy that combines many limited specialist markets through shared technology, users, operations, channels, and acquisitions.
 - [Insurance Float](concepts/InsuranceFloat.md) — Premium capital held before claims are paid, creating investable timing value alongside continuing insurance obligations.
 - [Nuclear Status Diplomacy](concepts/NuclearStatusDiplomacy.md) — Framework distinguishing denuclearization, tacit accommodation, formal recognition, and arms-control bargaining.
 - [Human Behavior Modeling](concepts/HumanBehaviorModeling.md) — Prediction framework separating plausible persona language from validated action under perception and context.

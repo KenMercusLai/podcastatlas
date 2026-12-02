@@ -44524,3 +44524,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？
+
+Added a [[ShangyeJiushiZheyang|商业就是这样]] episode using [[Garmin]] to explain how a shared base of positioning, sensing, mapping, low-power design, manufacturing, channels, and acquisition can turn many individually limited professional markets into a large hardware company. Created [[NicheMarketPortfolio]], then resynthesized Garmin, [[GaryBurrell|Gary Burrell]], [[MinKao|Min Kao / 高明环]], [[GlobalPositioningSystem|GPS]], [[NavigationDeviceCommoditization]], [[ProfessionalWearableMoat]], and [[SpecializedHardwareVerticalIntegration]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: Garmin survived smartphone commoditization by leaving general-purpose navigation jobs for aviation, marine, fitness, outdoor, specialist-vehicle, and automotive applications where reliability, safety, battery, maps, sensors, and workflow depth still support dedicated hardware. Those markets gain portfolio coherence from reusable technology, overlapping serious-enthusiast and affluent users, owned production that can mix mass and small batches, increasingly controlled distribution, and selective specialist acquisitions.
+
+No settled contradiction was adopted. The newer episode broadens rather than overturns the earlier Garmin account. Financial, margin, cash, debt, staffing, market-share, product-adoption, R&D, factory-role, and historical download or sales figures remain source-scoped because the supplied file is a structured summary rather than the cited annual report, certification records, market datasets, or acquisition documents. The proposed transition from professional instrument to luxury status object remains speculative. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,334 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

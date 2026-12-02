@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2449
+topic_total_pages: 2450
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -7188,6 +7188,9 @@ topic_sources:
   - key: "gkwriaiorn5rawbazwtstr0k-gkwriaiorn5rawbazwtstr0k"
     title: "Vol.278 为什么银行门口会有石狮子？"
     url: "/wiki/sources/gkwriaiorn5rawbazwtstr0k-gkwriaiorn5rawbazwtstr0k/"
+  - key: "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g"
+    title: "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？"
+    url: "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
   - key: "vol-58-youwenbida-cong-1-dao-0-ruhe-fangqi-que-bu-fouding-ziji-ljf7qgb2ckoql1xo5bkcqq6pgcin"
     title: "vol.58 有问必答｜从1到0：如何放弃，却不否定自己？"
     url: "/wiki/sources/vol-58-youwenbida-cong-1-dao-0-ruhe-fangqi-que-bu-fouding-ziji-ljf7qgb2ckoql1xo5bkcqq6pgcin/"

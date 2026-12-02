@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3989
+topic_total_pages: 3990
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -3829,6 +3829,9 @@ topic_concepts:
   - key: "NewsroomAIAdoption"
     title: "Newsroom AI Adoption"
     url: "/wiki/concepts/newsroomaiadoption/"
+  - key: "NicheMarketPortfolio"
+    title: "Niche Market Portfolio"
+    url: "/wiki/concepts/nichemarketportfolio/"
   - key: "NoCodeAIDisruption"
     title: "No-Code AI Disruption"
     url: "/wiki/concepts/nocodeaidisruption/"

@@ -130345,6 +130345,36 @@
       "updated": "2026-10-01",
       "url": "/wiki/entities/garethsouthgate/"
     },
+    "Garmin": {
+      "episode_count": 3,
+      "show_count": 3,
+      "source_note_count": 3,
+      "sources": [
+        {
+          "episode_file": "TSR-S4-EricM-v2 [TSR-S4-EricM-v2].md",
+          "key": "tsr-s4-ericm-v2-tsr-s4-ericm-v2",
+          "show": "The Social Radars",
+          "title": "Eric Migicovsky on Pebble, Kickstarter, and Building for Yourself",
+          "url": "/wiki/sources/tsr-s4-ericm-v2-tsr-s4-ericm-v2/"
+        },
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/garmin/"
+    },
     "GarnetWolseley": {
       "episode_count": 1,
       "show_count": 1,
@@ -130376,6 +130406,29 @@
       ],
       "updated": "2026-09-10",
       "url": "/wiki/entities/garrettboone/"
+    },
+    "GaryBurrell": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/garyburrell/"
     },
     "GaryGoldman": {
       "episode_count": 3,
@@ -135274,6 +135327,29 @@
       ],
       "updated": "2026-10-25",
       "url": "/wiki/entities/globalinstituteforthefuture/"
+    },
+    "GlobalPositioningSystem": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/globalpositioningsystem/"
     },
     "GlobalProductLocalization": {
       "episode_count": 15,
@@ -228205,6 +228281,29 @@
       "updated": "2026-09-01",
       "url": "/wiki/entities/minkaneasternhan/"
     },
+    "MinKao": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/minkao/"
+    },
     "MinRou": {
       "episode_count": 1,
       "show_count": 1,
@@ -237787,6 +237886,29 @@
       "updated": "2026-09-11",
       "url": "/wiki/concepts/navierstokesequations/"
     },
+    "NavigationDeviceCommoditization": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/navigationdevicecommoditization/"
+    },
     "NayibBukele": {
       "episode_count": 1,
       "show_count": 1,
@@ -240248,6 +240370,22 @@
       ],
       "updated": "2026-10-15",
       "url": "/wiki/concepts/nicheinnovationinmaturemarkets/"
+    },
+    "NicheMarketPortfolio": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/nichemarketportfolio/"
     },
     "NicheOriginStoryExpansion": {
       "episode_count": 1,
@@ -270299,6 +270437,29 @@
       ],
       "updated": "2026-11-10",
       "url": "/wiki/concepts/professionaluserfeedbackflywheel/"
+    },
+    "ProfessionalWearableMoat": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/professionalwearablemoat/"
     },
     "ProfitBasedOccupationalTax": {
       "episode_count": 1,
@@ -312269,6 +312430,29 @@
       ],
       "updated": "2026-10-21",
       "url": "/wiki/concepts/specializedetfattentioncycle/"
+    },
+    "SpecializedHardwareVerticalIntegration": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？ [1006272684].md",
+          "key": "kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684",
+          "show": "声动早咖啡",
+          "title": "咖啡豆｜两次遭遇苹果冲击，运动手表佳明为何还能增长？",
+          "url": "/wiki/sources/kafeidou-liangci-zaoyu-pingguo-chongji-yundong-shoubiao-jiaming-weihe-hai-neng-zengzhang-1006272684/"
+        },
+        {
+          "episode_file": "GKwRIW4O5fLsARZ_rAUF9f1G [GKwRIW4O5fLsARZ_rAUF9f1G].md",
+          "key": "vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g",
+          "show": "商业就是这样",
+          "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？",
+          "url": "/wiki/sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/specializedhardwareverticalintegration/"
     },
     "SpecialtyRetailLogistics": {
       "episode_count": 1,

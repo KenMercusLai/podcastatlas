@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "n"
-wiki_total_pages: 11905
+wiki_total_pages: 11906
 wiki_pages:
   - key: "NetworkedViolenceJournalistRisk"
     title: "Journalist Risk in Networked Violence / 网络化暴力中的记者风险"
@@ -401,6 +401,9 @@ wiki_pages:
   - key: "NicheInnovationInMatureMarkets"
     title: "Niche Innovation in Mature Markets / 成熟市场的缝隙创新"
     url: "/wiki/concepts/nicheinnovationinmaturemarkets/"
+  - key: "NicheMarketPortfolio"
+    title: "Niche Market Portfolio"
+    url: "/wiki/concepts/nichemarketportfolio/"
   - key: "NicheOriginStoryExpansion"
     title: "Niche Origin Story Expansion"
     url: "/wiki/concepts/nicheoriginstoryexpansion/"
