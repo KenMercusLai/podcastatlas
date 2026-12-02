@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "y"
-wiki_total_pages: 14957
+wiki_total_pages: 14961
 wiki_pages:
   - key: "YCombinator"
     title: "Y Combinator"
@@ -53,6 +53,9 @@ wiki_pages:
   - key: "YanFu"
     title: "Yan Fu / 严复"
     url: "/wiki/entities/yanfu/"
+  - key: "YangFanBlink"
+    title: "Yang Fan / 杨凡 (Blink)"
+    url: "/wiki/entities/yangfanblink/"
   - key: "YangLiStandup"
     title: "Yang Li / 杨笠"
     url: "/wiki/entities/yanglistandup/"

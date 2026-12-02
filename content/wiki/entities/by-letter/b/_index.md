@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "b"
-wiki_total_pages: 14957
+wiki_total_pages: 14961
 wiki_pages:
   - key: "BecauseSong"
     title: "\"Because\" / Beatles Song"
@@ -926,6 +926,9 @@ wiki_pages:
   - key: "BlinkFilm"
     title: "Blink (unproduced film)"
     url: "/wiki/entities/blinkfilm/"
+  - key: "BlinkYangFanCompany"
+    title: "Blink (Yang Fan company)"
+    url: "/wiki/entities/blinkyangfancompany/"
   - key: "BlockInc"
     title: "Block Inc."
     url: "/wiki/entities/blockinc/"

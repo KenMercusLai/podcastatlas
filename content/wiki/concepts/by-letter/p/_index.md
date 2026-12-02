@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "p"
-wiki_total_pages: 11897
+wiki_total_pages: 11899
 wiki_pages:
   - key: "PHacking"
     title: "P-Hacking"
@@ -737,6 +737,9 @@ wiki_pages:
   - key: "PersonalAgentNetworkEffects"
     title: "Personal Agent Network Effects / 个人智能体网络效应"
     url: "/wiki/concepts/personalagentnetworkeffects/"
+  - key: "PersonalAgentServiceAggregation"
+    title: "Personal Agent Service Aggregation"
+    url: "/wiki/concepts/personalagentserviceaggregation/"
   - key: "PersonalAgentUnderstandingLayer"
     title: "Personal Agent Understanding Layer / 个人Agent理解层"
     url: "/wiki/concepts/personalagentunderstandinglayer/"

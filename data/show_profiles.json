@@ -1491,20 +1491,20 @@
       "earliest_episode_date": "2026-04-29",
       "latest_episode_date": "2026-12-02",
       "latest_episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
-      "source_note_count": 31,
-      "topic_matched_source_note_count": 26,
+      "source_note_count": 32,
+      "topic_matched_source_note_count": 27,
       "topics": [
         {
           "key": "technology",
           "label": "Technology",
           "url": "/topics/technology/",
-          "source_note_count": 24
+          "source_note_count": 25
         },
         {
           "key": "economics",
           "label": "Economics",
           "url": "/topics/economics/",
-          "source_note_count": 7
+          "source_note_count": 8
         },
         {
           "key": "science",
@@ -1572,9 +1572,9 @@
         }
       ],
       "start_here_episode_files": [
-        "a2f80cf4-a36c-4650-9801-56e2049fdc08 [a2f80cf4-a36c-4650-9801-56e2049fdc08].md",
-        "df4fa6fe-db30-4fb5-809f-67fe0b42ca3b [df4fa6fe-db30-4fb5-809f-67fe0b42ca3b].md",
         "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+        "df4fa6fe-db30-4fb5-809f-67fe0b42ca3b [df4fa6fe-db30-4fb5-809f-67fe0b42ca3b].md",
+        "a2f80cf4-a36c-4650-9801-56e2049fdc08 [a2f80cf4-a36c-4650-9801-56e2049fdc08].md",
         "c11cceb2-07c2-4c2f-9124-95bd1187c7ec [c11cceb2-07c2-4c2f-9124-95bd1187c7ec].md"
       ]
     },

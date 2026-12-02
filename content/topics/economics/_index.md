@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2443
+topic_total_pages: 2447
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -130,6 +130,9 @@ topic_concepts:
   - key: "AIBubbleHedging"
     title: "AI Bubble Hedging"
     url: "/wiki/concepts/aibubblehedging/"
+  - key: "AICapabilityDemocratizationParadox"
+    title: "AI Capability Democratization Paradox"
+    url: "/wiki/concepts/aicapabilitydemocratizationparadox/"
   - key: "AICapexReturnWindow"
     title: "AI Capex Return Window"
     url: "/wiki/concepts/aicapexreturnwindow/"
@@ -4775,6 +4778,9 @@ topic_entities:
   - key: "JustinTV"
     title: "Justin.tv"
     url: "/wiki/entities/justintv/"
+  - key: "JuziNextToken"
+    title: "Juzi / 菊子 (Next Token)"
+    url: "/wiki/entities/juzinexttoken/"
   - key: "KaiAirwallex"
     title: "Kai (Airwallex)"
     url: "/wiki/entities/kaiairwallex/"
@@ -5834,6 +5840,9 @@ topic_entities:
   - key: "XuZhe"
     title: "Xu Zhe / 许哲"
     url: "/wiki/entities/xuzhe/"
+  - key: "YangFanBlink"
+    title: "Yang Fan / 杨凡 (Blink)"
+    url: "/wiki/entities/yangfanblink/"
   - key: "YaserGonzalezCabrera"
     title: "Yaser Gonzalez Cabrera"
     url: "/wiki/entities/yasergonzalezcabrera/"
@@ -7290,6 +7299,9 @@ topic_sources:
   - key: "shaoyou-de-shendu-canyu-guo-zijie-meituan-zuzhi-jianshe-de-ren-duitan-ai-chuangyezhe-wei-xiaokang-lof0mb7u5buzec1qtxqrt9kraiud"
     title: "少有的深度参与过字节、美团组织建设的人｜对谈 AI 创业者魏小康"
     url: "/wiki/sources/shaoyou-de-shendu-canyu-guo-zijie-meituan-zuzhi-jianshe-de-ren-duitan-ai-chuangyezhe-wei-xiaokang-lof0mb7u5buzec1qtxqrt9kraiud/"
+  - key: "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+    title: "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38"
+    url: "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
   - key: "nk78yhgkzrza-pj5ex42hwz7n352-nk78yhgkzrza-pj5ex42hwz7n352"
     title: "影石Insta360 创始人刘靖康×罗永浩！比生存更重要的是那些微小的念头"
     url: "/wiki/sources/nk78yhgkzrza-pj5ex42hwz7n352-nk78yhgkzrza-pj5ex42hwz7n352/"

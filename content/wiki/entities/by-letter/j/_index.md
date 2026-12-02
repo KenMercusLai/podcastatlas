@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "j"
-wiki_total_pages: 14957
+wiki_total_pages: 14961
 wiki_pages:
   - key: "JinghuHighSpeedRail"
     title: "Beijing-Shanghai High-Speed Railway / 京沪高铁"
@@ -1721,6 +1721,9 @@ wiki_pages:
   - key: "JustinianI"
     title: "Justinian I"
     url: "/wiki/entities/justiniani/"
+  - key: "JuziNextToken"
+    title: "Juzi / 菊子 (Next Token)"
+    url: "/wiki/entities/juzinexttoken/"
   - key: "JanosKadar"
     title: "János Kádár"
     url: "/wiki/entities/janoskadar/"

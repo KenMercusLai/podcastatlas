@@ -44458,3 +44458,21 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-02] ingest | 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+
+Added the [[WhatsNextKejiZaozhidao|What's Next｜科技早知道]] and [[NextTokenPodcast|Next Token]] year-end crossover with [[YangFanBlink|杨凡]] and [[JuziNextToken|菊子]] on personal agents, model portfolios, Chinese engineering economics, software commoditization, and trust-led business.
+
+Created synthesis-first pages for the two guests, Next Token, the disambiguated [[BlinkYangFanCompany|Blink]] company, [[AICapabilityDemocratizationParadox]], and [[PersonalAgentServiceAggregation]]. Resynthesized [[AgentTrustCalibration]], [[SoftwareMoatBeyondFeatures]], [[OpenClawMoment]], [[DeepSeekHarness]], and [[PersistentCloudAgents]] from each page's complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: AI can increase every builder's output without creating relative advantage when supply grows faster than attention and demand. Personal agents may become cross-service consumer entry points by accumulating preferences and acting continuously, but local ecosystem access, platform incentives, privacy, reliability, visibility, and recourse determine whether delegation earns trust. Model use is increasingly portfolio-like, while reproducible software pushes durable value toward service, relationships, distribution, context, and taste.
+
+No settled contradiction was adopted. The claim that recursive self-improvement has crossed a decisive threshold remains an explicitly belief-based forecast, and product, model, adoption, pricing, market, compute, and 2027 timing claims remain episode-scoped. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,330 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

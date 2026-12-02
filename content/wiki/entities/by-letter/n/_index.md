@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "n"
-wiki_total_pages: 14957
+wiki_total_pages: 14961
 wiki_pages:
   - key: "Number10DowningStreet"
     title: "10 Downing Street"
@@ -557,6 +557,9 @@ wiki_pages:
   - key: "NextRobot"
     title: "Next Robot"
     url: "/wiki/entities/nextrobot/"
+  - key: "NextTokenPodcast"
+    title: "Next Token"
+    url: "/wiki/entities/nexttokenpodcast/"
   - key: "NexusHarariBook"
     title: "Nexus (Yuval Noah Harari book)"
     url: "/wiki/entities/nexushararibook/"

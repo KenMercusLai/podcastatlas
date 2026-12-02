@@ -1723,6 +1723,10 @@
     "title": "1A",
     "url": "/wiki/entities/1a/"
   },
+  "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0": {
+    "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+    "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+  },
   "2-civil-war-glt5809911007": {
     "title": "2. Civil War",
     "url": "/wiki/sources/2-civil-war-glt5809911007/"
@@ -5538,6 +5542,10 @@
   "AIBureaucracyArmsRace": {
     "title": "AI Bureaucracy Arms Race",
     "url": "/wiki/concepts/aibureaucracyarmsrace/"
+  },
+  "AICapabilityDemocratizationParadox": {
+    "title": "AI Capability Democratization Paradox",
+    "url": "/wiki/concepts/aicapabilitydemocratizationparadox/"
   },
   "AICapexReturnWindow": {
     "title": "AI Capex Return Window",
@@ -16026,6 +16034,10 @@
   "BlinkFilm": {
     "title": "Blink (unproduced film)",
     "url": "/wiki/entities/blinkfilm/"
+  },
+  "BlinkYangFanCompany": {
+    "title": "Blink (Yang Fan company)",
+    "url": "/wiki/entities/blinkyangfancompany/"
   },
   "Blitzkrieg": {
     "title": "Blitzkrieg",
@@ -55595,6 +55607,10 @@
     "title": "居庸关 / Juyong Pass",
     "url": "/wiki/entities/juyongpass/"
   },
+  "JuziNextToken": {
+    "title": "Juzi / 菊子 (Next Token)",
+    "url": "/wiki/entities/juzinexttoken/"
+  },
   "JyotishaHistoricalForecasting": {
     "title": "Jyotisha Historical Forecasting",
     "url": "/wiki/concepts/jyotishahistoricalforecasting/"
@@ -71171,6 +71187,10 @@
     "title": "Next Robot",
     "url": "/wiki/entities/nextrobot/"
   },
+  "NextTokenPodcast": {
+    "title": "Next Token",
+    "url": "/wiki/entities/nexttokenpodcast/"
+  },
   "NexusHarariBook": {
     "title": "Nexus (Yuval Noah Harari book)",
     "url": "/wiki/entities/nexushararibook/"
@@ -76094,6 +76114,10 @@
   "PersonalAgentNetworkEffects": {
     "title": "Personal Agent Network Effects / 个人智能体网络效应",
     "url": "/wiki/concepts/personalagentnetworkeffects/"
+  },
+  "PersonalAgentServiceAggregation": {
+    "title": "Personal Agent Service Aggregation",
+    "url": "/wiki/concepts/personalagentserviceaggregation/"
   },
   "PersonalAgentUnderstandingLayer": {
     "title": "Personal Agent Understanding Layer / 个人Agent理解层",
@@ -107978,6 +108002,10 @@
   "YangDuanhe": {
     "title": "杨端和 / Yang Duanhe",
     "url": "/wiki/entities/yangduanhe/"
+  },
+  "YangFanBlink": {
+    "title": "Yang Fan / 杨凡 (Blink)",
+    "url": "/wiki/entities/yangfanblink/"
   },
   "YangFengLateHan": {
     "title": "杨奉 / Yang Feng (late Han)",

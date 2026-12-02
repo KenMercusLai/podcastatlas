@@ -1687,6 +1687,22 @@
       "updated": "2026-09-10",
       "url": "/wiki/concepts/aibenchmarkgaming/"
     },
+    "AICapabilityDemocratizationParadox": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/aicapabilitydemocratizationparadox/"
+    },
     "AICapexReturnWindow": {
       "episode_count": 7,
       "show_count": 3,
@@ -13308,9 +13324,9 @@
       "url": "/wiki/concepts/agenttokenbudgeting/"
     },
     "AgentTrustCalibration": {
-      "episode_count": 2,
+      "episode_count": 3,
       "show_count": 2,
-      "source_note_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "外滩大会线下圆桌｜敢把钱包交给AI吗？聊聊Agent交易爆发前夜的信任基建 [78ec2d74-0ad7-4c6f-9764-728eec0e6e87].md",
@@ -13325,9 +13341,16 @@
           "show": "What's Next｜科技早知道",
           "title": "从免费披萨到订错机票：硅谷创业者正在解决 Agent 的哪些麻烦？ | 硅谷线下活动 S10E33",
           "url": "/wiki/sources/cong-mianfei-pisa-dao-dingcuo-jipiao-guigu-chuangyezhe-zhengzai-jiejue-agent-de-naxie-mafan-s10e33-039d9703-e999-454e-b6f4-f3d42ff195be/"
+        },
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
         }
       ],
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/agenttrustcalibration/"
     },
     "AgentWorkforceRedesign": {
@@ -38834,6 +38857,22 @@
       ],
       "updated": "2026-11-16",
       "url": "/wiki/entities/blinkfilm/"
+    },
+    "BlinkYangFanCompany": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/blinkyangfancompany/"
     },
     "Blitzkrieg": {
       "episode_count": 2,
@@ -83572,6 +83611,29 @@
       ],
       "updated": "2026-11-23",
       "url": "/wiki/entities/deepseek/"
+    },
+    "DeepSeekHarness": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "Vans、匡威风光不再，经典帆布鞋为什么卖不动了？ [1006742982].md",
+          "key": "vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982",
+          "show": "声动早咖啡",
+          "title": "Vans、匡威风光不再，经典帆布鞋为什么卖不动了？",
+          "url": "/wiki/sources/vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982/"
+        },
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/deepseekharness/"
     },
     "DeepTimeMentalProsthesis": {
       "episode_count": 1,
@@ -184640,6 +184702,22 @@
       "updated": "2026-11-25",
       "url": "/wiki/entities/juwubaaistudio/"
     },
+    "JuziNextToken": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/juzinexttoken/"
+    },
     "JyotishaHistoricalForecasting": {
       "episode_count": 1,
       "show_count": 1,
@@ -239623,6 +239701,22 @@
       "updated": "2026-09-09",
       "url": "/wiki/concepts/nextchanceyouthoptionality/"
     },
+    "NextTokenPodcast": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/nexttokenpodcast/"
+    },
     "NexusHarariBook": {
       "episode_count": 1,
       "show_count": 1,
@@ -246910,6 +247004,29 @@
       ],
       "updated": "2026-10-07",
       "url": "/wiki/entities/openclaw/"
+    },
+    "OpenClawMoment": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "139. 【Agent的综述】和苏煜聊Agent技术史、OpenClaw Moment、边界的消弭和社会的辐射 [luffrgudEiiGHQxam49tfQci63NO].md",
+          "key": "139-agent-de-zongshu-he-su-yu-liao-agent-jishushi-openclaw-moment-bianjie-de-xiaomi-he-shehui-de-fushe-luffrgudeiighqxam49tfqci63no",
+          "show": "张小珺Jùn｜商业访谈录",
+          "title": "139. 【Agent的综述】和苏煜聊Agent技术史、OpenClaw Moment、边界的消弭和社会的辐射",
+          "url": "/wiki/sources/139-agent-de-zongshu-he-su-yu-liao-agent-jishushi-openclaw-moment-bianjie-de-xiaomi-he-shehui-de-fushe-luffrgudeiighqxam49tfqci63no/"
+        },
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/openclawmoment/"
     },
     "OpenClosedAIMarketStructure": {
       "episode_count": 1,
@@ -256900,9 +257017,9 @@
       "url": "/wiki/concepts/persianateadministrativetransmission/"
     },
     "PersistentCloudAgents": {
-      "episode_count": 4,
-      "show_count": 4,
-      "source_note_count": 4,
+      "episode_count": 5,
+      "show_count": 5,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "All-In with Chamath, Jason, Sacks & Friedberg - Nvidia's Historic Quarter, SaaS Comeback, Bessent vs Druck, America's Debt Crisis, Cancer Vaccine [42597345].md",
@@ -256931,9 +257048,16 @@
           "show": "枫言枫语",
           "title": "Vol. 178 Anthropic 忙着上市，Codex 忙着重置，特斯拉忙着上天",
           "url": "/wiki/sources/podcast178-v1-podcast178-v1/"
+        },
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
         }
       ],
-      "updated": "2026-11-05",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/persistentcloudagents/"
     },
     "PersistentOralLesionEscalation": {
@@ -257080,6 +257204,22 @@
       ],
       "updated": "2026-10-13",
       "url": "/wiki/concepts/personalagentnetworkeffects/"
+    },
+    "PersonalAgentServiceAggregation": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/personalagentserviceaggregation/"
     },
     "PersonalAgentUnderstandingLayer": {
       "episode_count": 2,
@@ -309501,9 +309641,9 @@
       "url": "/wiki/concepts/softwarefounderautomotivetransition/"
     },
     "SoftwareMoatBeyondFeatures": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "c1f006c2d282 [c1f006c2d282].md",
@@ -309511,9 +309651,16 @@
           "show": "科技乱炖",
           "title": "从 Omarchy 聊起，AI 正在如何重塑操作系统、开源生态与软件商业模式？",
           "url": "/wiki/sources/c1f006c2d282-c1f006c2d282/"
+        },
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
         }
       ],
-      "updated": "2026-10-15",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/softwaremoatbeyondfeatures/"
     },
     "SoftwareSecurityIncentiveFailure": {
@@ -364841,6 +364988,22 @@
       ],
       "updated": "2026-10-05",
       "url": "/wiki/entities/yangdeyiwesternhan/"
+    },
+    "YangFanBlink": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0 [1e03a6d6-d1cb-479b-b671-5e97dc9289e0].md",
+          "key": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+          "show": "What's Next｜科技早知道",
+          "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+          "url": "/wiki/sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/yangfanblink/"
     },
     "YangFengLateHan": {
       "episode_count": 13,

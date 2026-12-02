@@ -5463,6 +5463,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [States are betting on AI to catch SNAP errors](sources/tech-20261130-1130-mp-tech-pod-128-tech-20261130-1130-mp-tech-pod-128.md) — Marketplace Tech on AI-supported SNAP case review, automation bias, error-rate incentives, and the MIDAS warning for public-benefit administration.
 - [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
+- [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38](sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0.md) — What's Next 与 Next Token 年终串台，讨论 Personal Agent、模型组合、中外生态、AI 供给同质化及信任与服务型创业。
+
 ## Entities
 - [Carol Loomis](entities/CarolLoomis.md) — Fortune reporter and documentary witness presented as the biographer of Buffett's index-fund wager.
 - [Ted Seides](entities/TedSeides.md) — Hedge-fund counterparty whose belief in rare manager skill coexists with an ordinary-investor indexing recommendation.
@@ -20526,6 +20528,11 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Colombian Peace Agreement](entities/ColombianPeaceAgreement.md) — 2016 settlement combining FARC demobilisation, victim recognition, accountability, political participation, and rural reform.
 - [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
+- [Yang Fan / 杨凡 (Blink)](entities/YangFanBlink.md) — Blink founder and Next Token co-host whose year-end discussion links agent use to trust, service, and product-supply competition.
+- [Juzi / 菊子 (Next Token)](entities/JuziNextToken.md) — Next Token co-host and hands-on agent user across product development, email follow-up, and insurance administration.
+- [Next Token](entities/NextTokenPodcast.md) — AI-focused program represented by Yang Fan and Juzi in the 2026 What's Next crossover.
+- [Blink (Yang Fan company)](entities/BlinkYangFanCompany.md) — Disambiguated company identified in the source through founder Yang Fan.
+
 ## Concepts
 - [Prospective Manager Selection](concepts/ProspectiveManagerSelection.md) — Difficulty of identifying before the outcome which active managers have repeatable, suitable, after-fee skill.
 - [Agent Database Workload Convergence / Agent数据库工作负载融合](concepts/AgentDatabaseWorkloadConvergence.md) — Pressure to integrate transaction, analytics, search, vector, multimodal, and context workloads for end-to-end Agent tasks.
@@ -32545,5 +32552,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Automation Bias](concepts/AutomationBias.md) — Excessive human reliance on automated recommendations, flags, rankings, or apparent findings in consequential decisions.
 - [Peace Agreement Implementation Gap](concepts/PeaceAgreementImplementationGap.md) — Distance between a negotiated settlement's formal commitments and delivered land, livelihood, justice, security, and state capacity.
 - [Regulatory Obsolescence](concepts/RegulatoryObsolescence.md) — Persistence of a rule after changed conditions may weaken its rationale or enable a narrower replacement.
+
+- [AI Capability Democratization Paradox](concepts/AICapabilityDemocratizationParadox.md) — Why symmetric AI productivity can expand supply and compress differentiation faster than user demand grows.
+- [Personal Agent Service Aggregation](concepts/PersonalAgentServiceAggregation.md) — Personal agents as cross-service interfaces that learn preferences while calling travel, food, shopping, and mobility platforms.
 
 ## Syntheses

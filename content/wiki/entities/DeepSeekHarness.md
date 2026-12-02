@@ -2,23 +2,45 @@
 title: "DeepSeek Harness"
 type: entity
 tags: [project, ai, agents, infrastructure]
-sources: [vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982]
-last_updated: 2026-08-17
+sources:
+  - vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982
+  - 1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0
+last_updated: 2026-12-02
+knowledge_schema: synthesis-v1
 ---
 
 # DeepSeek Harness
 
-DeepSeek Harness appears in [[vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982]] as a developer-preview system released on 2026-08-13. The episode describes it as a scheduling layer that connects large models with agent task execution, making it a concrete [[AgentHarness]] case rather than only a model release.
+## Overview
+DeepSeek Harness is described as a plugin-oriented scheduling and execution layer connecting models, tools, interfaces, and agent tasks.
 
-The source emphasizes an "everything is a plugin" design: models, tools, UI, and core components can be replaced or combined. It contrasts this with [[ClaudeCode|Claude Code]], which the episode frames as closer to an out-of-the-box product, while DeepSeek Harness gives developers more room to customize.
+## Current Profile
+The first source presents the August 2026 developer preview as an “everything is a plugin” infrastructure project that favors replaceability and customization over an out-of-the-box product experience. The year-end source adds distribution evidence at two levels: enterprises reportedly adapt the harness internally while Bilibili users circulate it more informally. Together, the sources position it as an ecosystem and customization bet whose significance depends on sustained developer use rather than the model alone.
 
-## Key Claims
-- The project is positioned as infrastructure around agents, not only as another chatbot interface.
-- Its success depends on whether developers keep building and maintaining plugin ecosystems.
-- The source treats openness and customizability as strengths, but also as a dependency on developer adoption.
+## Key Characteristics
+- Positioned as agent infrastructure rather than only a chatbot or base-model release.
+- Uses replaceable plugin components across models, tools, interfaces, and core execution.
+- Supports enterprise adaptation and community experimentation in the source accounts.
+- Trades turnkey simplicity for openness and customization.
+- Depends on developer adoption, maintenance, documentation, and ecosystem continuity.
 
-## Connections
+## Evidence
+### Architecture and positioning
+- [[vans-kuangwei-fengguang-buzai-jingdian-fanbuxie-weishenme-maibudongle-1006742982]] describes the launch, scheduling-layer position, plugin design, and contrast with [[ClaudeCode|Claude Code]].
+
+### Adoption channels
+- [[1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0]] reports enterprise secondary development and Bilibili user circulation.
+
+## Qualifications
+The sources do not provide repository metrics, enterprise deployments, retention, reliability tests, contributor counts, or a matched comparison with competing harnesses. Adoption and diffusion claims remain episode-reported.
+
+## What Changed
+- Added enterprise adaptation and community diffusion as two reported adoption paths.
+- Preserved ecosystem maintenance as the main qualification on openness.
+
+## Relationships
 - [[DeepSeek]] - model-company context.
-- [[AgentHarness]] - category concept.
+- [[AgentHarness]] - infrastructure category.
 - [[ClaudeCode|Claude Code]] - out-of-box product comparison.
-- [[OpenSourceAIModels]] and [[LargeCompanyOpenSourceStrategy]] - ecosystem strategy context.
+- [[OpenSourceAIModels]] - ecosystem and customization context.
+- [[LargeCompanyOpenSourceStrategy]] - strategic distribution context.
