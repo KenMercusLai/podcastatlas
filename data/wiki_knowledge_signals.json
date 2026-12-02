@@ -3215,9 +3215,9 @@
       "url": "/wiki/concepts/aidatareadiness/"
     },
     "AIDatabaseContextLayer": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "273.逛完外滩大会，发现蚂蚁找到了新位置 [loTxOgfoqqWcJigxIHTIxvNCbfc3].md",
@@ -3225,9 +3225,16 @@
           "show": "乱翻书",
           "title": "273.逛完外滩大会，发现蚂蚁找到了新位置",
           "url": "/wiki/sources/273-guangwan-waitan-dahui-faxian-mayi-zhaodaole-xin-weizhi-lotxogfoqqwcjigxihtixvncbfc3/"
+        },
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
         }
       ],
-      "updated": "2026-09-14",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/aidatabasecontextlayer/"
     },
     "AIDecisionAnxiety": {
@@ -12646,6 +12653,38 @@
       ],
       "updated": "2026-11-23",
       "url": "/wiki/concepts/agentdata/"
+    },
+    "AgentDatabaseBranching": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/agentdatabasebranching/"
+    },
+    "AgentDatabaseWorkloadConvergence": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/agentdatabaseworkloadconvergence/"
     },
     "AgentDelegationFriction": {
       "episode_count": 2,
@@ -86184,6 +86223,22 @@
       ],
       "updated": "2026-10-01",
       "url": "/wiki/concepts/detectivefictionmoralorder/"
+    },
+    "DeterministicAgentTransactionBoundary": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/deterministicagenttransactionboundary/"
     },
     "DeterministicDataAgentValidation": {
       "episode_count": 1,
@@ -244078,9 +244133,9 @@
       "url": "/wiki/concepts/occupationterritorialfragmentation/"
     },
     "OceanBase": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "273.逛完外滩大会，发现蚂蚁找到了新位置 [loTxOgfoqqWcJigxIHTIxvNCbfc3].md",
@@ -244088,9 +244143,16 @@
           "show": "乱翻书",
           "title": "273.逛完外滩大会，发现蚂蚁找到了新位置",
           "url": "/wiki/sources/273-guangwan-waitan-dahui-faxian-mayi-zhaodaole-xin-weizhi-lotxogfoqqwcjigxihtixvncbfc3/"
+        },
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
         }
       ],
-      "updated": "2026-09-14",
+      "updated": "2026-12-02",
       "url": "/wiki/entities/oceanbase/"
     },
     "OctavianAugustus": {
@@ -364351,6 +364413,22 @@
       ],
       "updated": "2026-10-12",
       "url": "/wiki/entities/yangbuhuijinyong/"
+    },
+    "YangChuanhui": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "d7fb0d26-b036-4b72-89db-cbe5babc3e57 [d7fb0d26-b036-4b72-89db-cbe5babc3e57].md",
+          "key": "d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+          "show": "硅谷101",
+          "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+          "url": "/wiki/sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/yangchuanhui/"
     },
     "YangCiLateHan": {
       "episode_count": 10,

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11893
+wiki_total_pages: 11896
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -554,6 +554,12 @@ wiki_pages:
   - key: "AgentData"
     title: "Agent Data"
     url: "/wiki/concepts/agentdata/"
+  - key: "AgentDatabaseBranching"
+    title: "Agent Database Branching / Agent数据库分支"
+    url: "/wiki/concepts/agentdatabasebranching/"
+  - key: "AgentDatabaseWorkloadConvergence"
+    title: "Agent Database Workload Convergence / Agent数据库工作负载融合"
+    url: "/wiki/concepts/agentdatabaseworkloadconvergence/"
   - key: "AgentDelegationFriction"
     title: "Agent Delegation Friction / 智能体委托摩擦"
     url: "/wiki/concepts/agentdelegationfriction/"

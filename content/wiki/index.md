@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57.md) — 硅谷101对话OceanBase CTO杨传辉，讨论Agent驱动的数据库负载融合、数据分支、湖库弹性、确定性交易边界及开源全球化。
 - [When fisheries monitoring raises surveillance concerns](sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128.md) — Marketplace Tech and Matthew Cutler on camera-and-GPS fisheries monitoring, privacy, operator costs, trust, and the limits of AI video review.
 - [Jensen hedges? Time to face Congress](sources/81add12381f8b0e35092a4cc3eb9cf2a-81add12381f8b0e35092a4cc3eb9cf2amp3aid6b0e9c22e95eb67022bd3606chid-d556eb54-6160-4-282.md) — Economist Podcasts on Jensen Huang's congressional scrutiny, contested British flag symbolism, and teenagers' authorship, career, and learning concerns around AI.
 - [How Our Possessions Come to Possess Us](sources/default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950-default-mp3-ywr3ahjkcgo-ab99b5af3400e986f6bc6e44b9d0874f-50693950.md) — Hidden Brain and Stephanie Preston connect evolved resource seeking to threat-sensitive stockpiling, emotional purchasing, compulsive acquisition, status signaling, and conservation-oriented attachment.
@@ -5462,6 +5463,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
 ## Entities
+- [杨传辉 / Yang Chuanhui](entities/YangChuanhui.md) — OceanBase CTO connecting Agent-era database convergence, branching, transaction reliability, open source, and globalization.
 - [Matthew Cutler](entities/MatthewCutler.md) — NOAA social scientist connecting fisheries monitoring to evidence quality, privacy, operator costs, trust, and automation limits.
 - [Stephanie Preston](entities/StephaniePreston.md) — Psychologist connecting animal caching, human emotion, consumer abundance, compulsive buying, and psychological ownership.
 - [Woolly Mammoth](entities/WoollyMammoth.md) — Cold-adapted elephant relative linking preserved anatomy, migratory life, habitat dependence, refugial survival, and multicausal extinction.
@@ -20522,6 +20524,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Onion Futures Act](entities/OnionFuturesAct.md) — U.S. prohibition enacted after a 1950s onion-market corner and challenged as an obsolete barrier to hedging.
 
 ## Concepts
+- [Agent Database Workload Convergence / Agent数据库工作负载融合](concepts/AgentDatabaseWorkloadConvergence.md) — Pressure to integrate transaction, analytics, search, vector, multimodal, and context workloads for end-to-end Agent tasks.
+- [Agent Database Branching / Agent数据库分支](concepts/AgentDatabaseBranching.md) — Isolated logical data versions for testing, promoting, or discarding stateful Agent strategies.
+- [Deterministic Agent Transaction Boundary / 确定性智能体交易边界](concepts/DeterministicAgentTransactionBoundary.md) — Separation between probabilistic workflow orchestration and tested consistency-sensitive execution.
 - [Electronic Fisheries Monitoring](concepts/ElectronicFisheriesMonitoring.md) — Use of vessel cameras and GPS as a complement to human observation for catch, discard, and location evidence.
 - [Fisheries Monitoring Privacy](concepts/FisheriesMonitoringPrivacy.md) — Purpose, access, home-workplace privacy, and commercial-confidentiality boundary for vessel monitoring.
 - [Fisheries Monitoring Cost Burden](concepts/FisheriesMonitoringCostBurden.md) — Allocation of equipment, review, observer, and compliance expenses between operators and public funding.

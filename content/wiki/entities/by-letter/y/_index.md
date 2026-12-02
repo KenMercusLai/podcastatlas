@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "y"
-wiki_total_pages: 14954
+wiki_total_pages: 14955
 wiki_pages:
   - key: "YCombinator"
     title: "Y Combinator"
@@ -842,6 +842,9 @@ wiki_pages:
   - key: "YangPuWesternHan"
     title: "杨仆 / Yang Pu (Western Han)"
     url: "/wiki/entities/yangpuwesternhan/"
+  - key: "YangChuanhui"
+    title: "杨传辉 / Yang Chuanhui"
+    url: "/wiki/entities/yangchuanhui/"
   - key: "YangXinWesternHan"
     title: "杨信 / Yang Xin (Western Han envoy)"
     url: "/wiki/entities/yangxinwesternhan/"

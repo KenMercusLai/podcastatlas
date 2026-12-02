@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "d"
-wiki_total_pages: 11893
+wiki_total_pages: 11896
 wiki_pages:
   - key: "DABRadioCapacityExpansion"
     title: "DAB Radio Capacity Expansion"
@@ -665,6 +665,9 @@ wiki_pages:
   - key: "DetentionAsLocalEconomicDevelopment"
     title: "Detention As Local Economic Development"
     url: "/wiki/concepts/detentionaslocaleconomicdevelopment/"
+  - key: "DeterministicAgentTransactionBoundary"
+    title: "Deterministic Agent Transaction Boundary / 确定性智能体交易边界"
+    url: "/wiki/concepts/deterministicagenttransactionboundary/"
   - key: "DeterministicAIVerification"
     title: "Deterministic AI Verification"
     url: "/wiki/concepts/deterministicaiverification/"

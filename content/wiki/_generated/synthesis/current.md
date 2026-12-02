@@ -4,10 +4,10 @@ schema_version: 1
 generated: true
 synthesis_source: compact
 last_updated: 2026-11-23
-as_of_overview_commit: c7eb7d8bc8b5db3462cd90916498d53c5ba9e0c9
+as_of_overview_commit: 2a5156c5a9c991fd1f2d0a947ea1c95ddb502a9b
 summary: "Durable knowledge and value are systems problems: capability matters when evidence, infrastructure, economics, institutions, judgment, and implementation stay aligned."
-episode_count: 5325
-source_count: 5325
+episode_count: 5328
+source_count: 5328
 paragraph_count: 812
 topic_count: 9
 ---
@@ -29,7 +29,7 @@ topic_count: 9
 
 ### AI and Technology
 
-AI value emerges from the coupled stack of compute, power, memory, data, models, routing, workflow integration, verification, permissions, governance, and human judgment; open weights or stronger benchmarks do not remove physical, organizational, or accountability constraints.
+AI value emerges from a coupled stack of compute, power, memory, data, models, routing, workflow integration, verification, permissions, governance, and human judgment; stronger models or open weights do not remove physical, organizational, or accountability constraints.
 
 - [[2b2e96d8aea7-2b2e96d8aea7|The Keji Luandun episode]] adds an enforcement-feasibility boundary: [[ExportControlAllianceDurability]] shows multilateral controls depending on compensation and credible burden sharing, [[AIPlatformBehavioralEnforcement]] distinguishes suspicious access signals from proof of successful distillation, and [[AIControlNuclearAnalogyLimits]] explains why copyable model weights and falling local-inference barriers make physical nonproliferation analogies incomplete. Evidence: [[2b2e96d8aea7-2b2e96d8aea7]], [[ExportControlAllianceDurability]], [[AIPlatformBehavioralEnforcement]], [[AIControlNuclearAnalogyLimits]].
 - [[all-in-with-chamath-jason-sacks-friedberg-elon-musk-gwynne-shotwell-on-ai-risks-and-peer-review-starship-terafab-spacex-tesla-merger-42906702|The Musk/Shotwell All-In source]] adds a Musk-ecosystem stack claim: [[SpaceX]] is framed as execution culture plus infrastructure stack, with [[FrontierModelPeerReview]], [[Starship]], [[SpaceBasedAIInfrastructure]], [[Starlink]], and [[Terafab]] connecting AI safety review, orbital compute, direct-to-cell satellites, reusable launch, and chip-supply security into one source-scoped operating thesis. Evidence: [[all-in-with-chamath-jason-sacks-friedberg-elon-musk-gwynne-shotwell-on-ai-risks-and-peer-review-starship-terafab-spacex-tesla-merger-42906702]], [[SpaceX]], [[FrontierModelPeerReview]], [[Starship]], [[SpaceBasedAIInfrastructure]], [[Starlink]], [[Terafab]], [[GwenShotwell]], [[ElonMusk]].

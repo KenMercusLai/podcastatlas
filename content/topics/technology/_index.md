@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3976
+topic_total_pages: 3977
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -73,6 +73,9 @@ topic_concepts:
   - key: "AgentData"
     title: "Agent Data"
     url: "/wiki/concepts/agentdata/"
+  - key: "AgentDatabaseWorkloadConvergence"
+    title: "Agent Database Workload Convergence / Agent数据库工作负载融合"
+    url: "/wiki/concepts/agentdatabaseworkloadconvergence/"
   - key: "AgentDelegationFriction"
     title: "Agent Delegation Friction / 智能体委托摩擦"
     url: "/wiki/concepts/agentdelegationfriction/"
