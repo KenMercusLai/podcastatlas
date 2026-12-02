@@ -19167,6 +19167,10 @@
     "title": "Carol Dweck",
     "url": "/wiki/entities/caroldweck/"
   },
+  "CarolLoomis": {
+    "title": "Carol Loomis",
+    "url": "/wiki/entities/carolloomis/"
+  },
   "CarolNaughton": {
     "title": "Carol Naughton",
     "url": "/wiki/entities/carolnaughton/"
@@ -79899,6 +79903,10 @@
     "title": "The Prose Edda / 散文埃达",
     "url": "/wiki/entities/proseedda/"
   },
+  "ProspectiveManagerSelection": {
+    "title": "Prospective Manager Selection",
+    "url": "/wiki/concepts/prospectivemanagerselection/"
+  },
   "ProspectiveMemory": {
     "title": "Prospective Memory",
     "url": "/wiki/concepts/prospectivememory/"
@@ -96350,6 +96358,10 @@
   "TedSarandos": {
     "title": "Ted Sarandos",
     "url": "/wiki/entities/tedsarandos/"
+  },
+  "TedSeides": {
+    "title": "Ted Seides",
+    "url": "/wiki/entities/tedseides/"
   },
   "TedVallance": {
     "title": "Ted Vallance",
@@ -114054,6 +114066,10 @@
   "default-mp3-ywr3ahjkcgo-3517acb90f957775a48ca5fa8c48a7f3-50996056-default-mp3-ywr3ahjkcgo-3517acb90f957775a48ca5fa8c48a7f3-50996056": {
     "title": "Group Think",
     "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-3517acb90f957775a48ca5fa8c48a7f3-50996056-default-mp3-ywr3ahjkcgo-3517acb90f957775a48ca5fa8c48a7f3-50996056/"
+  },
+  "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969": {
+    "title": "Remembering Warren Buffett's big bet",
+    "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
   },
   "default-mp3-ywr3ahjkcgo-37d6df278eb4f8aa8a6d7d4b11a5d11a-33480693-default-mp3-ywr3ahjkcgo-37d6df278eb4f8aa8a6d7d4b11a5d11a-33480693": {
     "title": "Politicians are afraid to fix taxes. So 100 citizens tried.",

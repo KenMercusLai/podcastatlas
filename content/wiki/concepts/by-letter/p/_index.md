@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "p"
-wiki_total_pages: 11896
+wiki_total_pages: 11897
 wiki_pages:
   - key: "PHacking"
     title: "P-Hacking"
@@ -2636,6 +2636,9 @@ wiki_pages:
   - key: "ProprietaryAIInterconnectFragmentation"
     title: "Proprietary AI Interconnect Fragmentation"
     url: "/wiki/concepts/proprietaryaiinterconnectfragmentation/"
+  - key: "ProspectiveManagerSelection"
+    title: "Prospective Manager Selection"
+    url: "/wiki/concepts/prospectivemanagerselection/"
   - key: "ProspectiveMemory"
     title: "Prospective Memory"
     url: "/wiki/concepts/prospectivememory/"

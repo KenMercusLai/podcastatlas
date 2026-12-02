@@ -49834,6 +49834,22 @@
       "updated": "2026-09-28",
       "url": "/wiki/entities/caroldweck/"
     },
+    "CarolLoomis": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/carolloomis/"
+    },
     "CarolineHoxby": {
       "episode_count": 1,
       "show_count": 1,
@@ -72450,6 +72466,29 @@
       ],
       "updated": "2026-09-21",
       "url": "/wiki/entities/cossackhetmanate/"
+    },
+    "CostMattersHypothesis": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "Vanguard ｜ Acquired (1) [vanguard-1].md",
+          "key": "vanguard-1",
+          "show": "Acquired",
+          "title": "Vanguard",
+          "url": "/wiki/sources/vanguard-1/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/costmattershypothesis/"
     },
     "CostaRica": {
       "episode_count": 1,
@@ -180797,6 +180836,43 @@
       "updated": "2026-11-16",
       "url": "/wiki/entities/johnbirchsociety/"
     },
+    "JohnBogle": {
+      "episode_count": 4,
+      "show_count": 4,
+      "source_note_count": 4,
+      "sources": [
+        {
+          "episode_file": "Vol.266 一次性搞懂ETF [1002344828].md",
+          "key": "vol-266-yi-ci-xing-gao-dong-etf-1002344828",
+          "show": "商业就是这样",
+          "title": "Vol.266 一次性搞懂ETF",
+          "url": "/wiki/sources/vol-266-yi-ci-xing-gao-dong-etf-1002344828/"
+        },
+        {
+          "episode_file": "E44 李晓波对话孟岩：这次，就这样吧？ [lpcrvFgnsEAED-eaMbK9OFnvuQ2-].md",
+          "key": "e44-li-xiaobo-duihua-mengyan-zheci-jiu-zheyang-ba-lpcrvfgnseaed-eambk9ofnvuq2",
+          "show": "无人知晓",
+          "title": "E44 李晓波对话孟岩：这次，就这样吧？",
+          "url": "/wiki/sources/e44-li-xiaobo-duihua-mengyan-zheci-jiu-zheyang-ba-lpcrvfgnseaed-eambk9ofnvuq2/"
+        },
+        {
+          "episode_file": "Vanguard ｜ Acquired (1) [vanguard-1].md",
+          "key": "vanguard-1",
+          "show": "Acquired",
+          "title": "Vanguard",
+          "url": "/wiki/sources/vanguard-1/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/johnbogle/"
+    },
     "JohnBradshaw": {
       "episode_count": 1,
       "show_count": 1,
@@ -270348,6 +270424,22 @@
       "updated": "2026-10-10",
       "url": "/wiki/concepts/propheticambiguityandinterpretation/"
     },
+    "ProspectiveManagerSelection": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/prospectivemanagerselection/"
+    },
     "ProspectiveMemory": {
       "episode_count": 1,
       "show_count": 1,
@@ -291554,6 +291646,64 @@
       ],
       "updated": "2026-11-30",
       "url": "/wiki/entities/snapbenefitsprogram/"
+    },
+    "SP500": {
+      "episode_count": 7,
+      "show_count": 6,
+      "source_note_count": 7,
+      "sources": [
+        {
+          "episode_file": "All-In with Chamath, Jason, Sacks & Friedberg - More Trillion Dollar IPOs, Anthropic $3T, Zuck's Price War, China Ends Open Source？, Trump Accounts [42041390].md",
+          "key": "all-in-with-chamath-jason-sacks-friedberg-more-trillion-dollar-ipos-anthropic-3t-zucks-price-war-china-ends-open-source-trump-accounts-42041390",
+          "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+          "title": "More Trillion Dollar IPOs, Anthropic $3T, Zuck's Price War, China Ends Open Source?, Trump Accounts",
+          "url": "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-more-trillion-dollar-ipos-anthropic-3t-zucks-price-war-china-ends-open-source-trump-accounts-42041390/"
+        },
+        {
+          "episode_file": "Vol.266 一次性搞懂ETF [1002344828].md",
+          "key": "vol-266-yi-ci-xing-gao-dong-etf-1002344828",
+          "show": "商业就是这样",
+          "title": "Vol.266 一次性搞懂ETF",
+          "url": "/wiki/sources/vol-266-yi-ci-xing-gao-dong-etf-1002344828/"
+        },
+        {
+          "episode_file": "EP57 美股动荡，东升西降？这回是走是留 [lmEiHCoQeZY-5JxQDDEOtTydSwZ5].md",
+          "key": "ep57-mei-gu-dong-dang-dong-sheng-xi-jiang-zhe-hui-shi-zou-shi-liu-lmeihcoqezy-5jxqddeottydswz5",
+          "show": "一劳永逸",
+          "title": "EP57 美股动荡，东升西降？这回是走是留",
+          "url": "/wiki/sources/ep57-mei-gu-dong-dang-dong-sheng-xi-jiang-zhe-hui-shi-zou-shi-liu-lmeihcoqezy-5jxqddeottydswz5/"
+        },
+        {
+          "episode_file": "E158.资产配置与有效前沿：去找更好的，更不一样的，更贴近时代的 [luzrI_gwmqHB02k9xMf6McDsAqkC].md",
+          "key": "e158-zichan-peizhi-yu-youxiao-qianyan-qu-zhao-genghaode-geng-buyiyangde-geng-tiejin-shidaide-luzri-gwmqhb02k9xmf6mcdsaqkc",
+          "show": "面基",
+          "title": "E158.资产配置与有效前沿：去找更好的，更不一样的，更贴近时代的",
+          "url": "/wiki/sources/e158-zichan-peizhi-yu-youxiao-qianyan-qu-zhao-genghaode-geng-buyiyangde-geng-tiejin-shidaide-luzri-gwmqhb02k9xmf6mcdsaqkc/"
+        },
+        {
+          "episode_file": "Vanguard ｜ Acquired (1) [vanguard-1].md",
+          "key": "vanguard-1",
+          "show": "Acquired",
+          "title": "Vanguard",
+          "url": "/wiki/sources/vanguard-1/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_a6e5cf8af43937983c58792d16f27ab7_26161104 [default.mp3_ywr3ahjkcgo_a6e5cf8af43937983c58792d16f27ab7_26161104].md",
+          "key": "so-are-we-in-an-ai-bubble-here-are-clues-to-look-for",
+          "show": "Planet Money",
+          "title": "So are we in an AI bubble? Here are clues to look for.",
+          "url": "/wiki/sources/so-are-we-in-an-ai-bubble-here-are-clues-to-look-for/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/sp500/"
     },
     "SRSDistribution": {
       "episode_count": 1,
@@ -325669,6 +325819,22 @@
       "updated": "2026-09-01",
       "url": "/wiki/entities/tedsarandos/"
     },
+    "TedSeides": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/tedseides/"
+    },
     "TedVallance": {
       "episode_count": 3,
       "show_count": 1,
@@ -341998,6 +342164,57 @@
       "updated": "2026-09-07",
       "url": "/wiki/entities/vandalkingdom/"
     },
+    "Vanguard": {
+      "episode_count": 6,
+      "show_count": 6,
+      "source_note_count": 6,
+      "sources": [
+        {
+          "episode_file": "Vol.266 一次性搞懂ETF [1002344828].md",
+          "key": "vol-266-yi-ci-xing-gao-dong-etf-1002344828",
+          "show": "商业就是这样",
+          "title": "Vol.266 一次性搞懂ETF",
+          "url": "/wiki/sources/vol-266-yi-ci-xing-gao-dong-etf-1002344828/"
+        },
+        {
+          "episode_file": "145.基金投顾值得信任吗？ [lrcKug0zJQoLcCzni8AjIkB0K5mi].md",
+          "key": "145-jijin-tougu-zhide-xinren-ma-lrckug0zjqolcczni8ajikb0k5mi",
+          "show": "起朱楼宴宾客",
+          "title": "145.基金投顾值得信任吗？",
+          "url": "/wiki/sources/145-jijin-tougu-zhide-xinren-ma-lrckug0zjqolcczni8ajikb0k5mi/"
+        },
+        {
+          "episode_file": "02026-ries-podcast-v2 [02026-ries-podcast-v2].md",
+          "key": "eric-ries-incorruptible-by-design-wrgromn5peq",
+          "show": "Long Now",
+          "title": "Eric Ries: Incorruptible by Design",
+          "url": "/wiki/sources/eric-ries-incorruptible-by-design-wrgromn5peq/"
+        },
+        {
+          "episode_file": "E44 李晓波对话孟岩：这次，就这样吧？ [lpcrvFgnsEAED-eaMbK9OFnvuQ2-].md",
+          "key": "e44-li-xiaobo-duihua-mengyan-zheci-jiu-zheyang-ba-lpcrvfgnseaed-eambk9ofnvuq2",
+          "show": "无人知晓",
+          "title": "E44 李晓波对话孟岩：这次，就这样吧？",
+          "url": "/wiki/sources/e44-li-xiaobo-duihua-mengyan-zheci-jiu-zheyang-ba-lpcrvfgnseaed-eambk9ofnvuq2/"
+        },
+        {
+          "episode_file": "Vanguard ｜ Acquired (1) [vanguard-1].md",
+          "key": "vanguard-1",
+          "show": "Acquired",
+          "title": "Vanguard",
+          "url": "/wiki/sources/vanguard-1/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/vanguard/"
+    },
     "VannevarBush": {
       "episode_count": 1,
       "show_count": 1,
@@ -349416,6 +349633,106 @@
       ],
       "updated": "2026-11-16",
       "url": "/wiki/concepts/warningreceptionframework/"
+    },
+    "WarrenBuffett": {
+      "episode_count": 13,
+      "show_count": 7,
+      "source_note_count": 13,
+      "sources": [
+        {
+          "episode_file": "vol.125.日本到底还行不行？ ｜ 串台东亚观察局 [lsiLaX772Olwi9XvVVFZ6xCelfqw].md",
+          "key": "vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw",
+          "show": "起朱楼宴宾客",
+          "title": "vol.125.日本到底还行不行？ | 串台东亚观察局",
+          "url": "/wiki/sources/vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw/"
+        },
+        {
+          "episode_file": "TSR-S4-RonConway-Part3-v2 [TSR-S4-RonConway-Part3-v2].md",
+          "key": "tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2",
+          "show": "The Social Radars",
+          "title": "Ron Conway on Google's Early History and SV Angel's Role",
+          "url": "/wiki/sources/tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2/"
+        },
+        {
+          "episode_file": "EP90 从美加墨世界杯看懂期权—华尔街的终极武器 [lmB62L64uOjzsq1uVRr0Tj81Tg1p].md",
+          "key": "ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p",
+          "show": "一劳永逸",
+          "title": "EP90 从美加墨世界杯看懂期权—华尔街的终极武器",
+          "url": "/wiki/sources/ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p/"
+        },
+        {
+          "episode_file": "E43 张潇雨、孟岩对话许哲：没有更好的生活 [lrSfby01kUOuRnlY5mlkKzI-AyLS].md",
+          "key": "e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls",
+          "show": "无人知晓",
+          "title": "E43 张潇雨、孟岩对话许哲：没有更好的生活",
+          "url": "/wiki/sources/e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls/"
+        },
+        {
+          "episode_file": "EP88 穿越量化之父西蒙斯：AI会让普通人更容易赚钱，还是更难？ [lhvIGzza2uGmAYezkBrxUfKmP4L1].md",
+          "key": "ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1",
+          "show": "一劳永逸",
+          "title": "EP88 穿越量化之父西蒙斯：AI会让普通人更容易赚钱，还是更难？",
+          "url": "/wiki/sources/ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1/"
+        },
+        {
+          "episode_file": "EP38 风满楼！全球资本市场巨幅动荡，腥风血雨时刻近在咫尺 [lsZSKb0h-qqxsct4yAEBeGd-1pH9].md",
+          "key": "ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9",
+          "show": "一劳永逸",
+          "title": "EP38 风满楼！全球资本市场巨幅动荡，腥风血雨时刻近在咫尺",
+          "url": "/wiki/sources/ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9/"
+        },
+        {
+          "episode_file": "EP86 面子、底子、日子：财报只讲这三件事 [lukmNLKkuXvRvv12frOSd9tEG7bJ].md",
+          "key": "ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj",
+          "show": "一劳永逸",
+          "title": "EP86 面子、底子、日子：财报只讲这三件事",
+          "url": "/wiki/sources/ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj/"
+        },
+        {
+          "episode_file": "EP80 与查理·芒格的跨时空对话：当眼睛失明时，我们看见什么？ [lh4q7VpcFqOYNSSW23DBwcerkN7i].md",
+          "key": "ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i",
+          "show": "一劳永逸",
+          "title": "EP80 与查理·芒格的跨时空对话：当眼睛失明时，我们看见什么？",
+          "url": "/wiki/sources/ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i/"
+        },
+        {
+          "episode_file": "泡沫的四个必要不充分条件 ｜ 对谈经济学者朱宁教授 [lo4XhK5fNW1DCoRwaCtTcSfJjr78].md",
+          "key": "paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78",
+          "show": "42章经",
+          "title": "泡沫的四个必要不充分条件 | 对谈经济学者朱宁教授",
+          "url": "/wiki/sources/paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78/"
+        },
+        {
+          "episode_file": "vol.108.日本五大综合商社：重返舞台中央 [lhAmP3Hn14iiHcIcpa8po5dVh6gQ].md",
+          "key": "vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq",
+          "show": "起朱楼宴宾客",
+          "title": "vol.108.日本五大综合商社：重返舞台中央",
+          "url": "/wiki/sources/vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq/"
+        },
+        {
+          "episode_file": "vol.110.投资就是对世界观的投票｜《迈出资产配置第一步》完结篇 [lk5jkGNZVZerYmCixYlsdQdtn7F8].md",
+          "key": "vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8",
+          "show": "起朱楼宴宾客",
+          "title": "vol.110.投资就是对世界观的投票｜《迈出资产配置第一步》完结篇",
+          "url": "/wiki/sources/vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8/"
+        },
+        {
+          "episode_file": "Vanguard ｜ Acquired (1) [vanguard-1].md",
+          "key": "vanguard-1",
+          "show": "Acquired",
+          "title": "Vanguard",
+          "url": "/wiki/sources/vanguard-1/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969 [default.mp3_ywr3ahjkcgo_35b8edb02351859cf250bf23706a0465_21496969].md",
+          "key": "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969",
+          "show": "Planet Money",
+          "title": "Remembering Warren Buffett's big bet",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/warrenbuffett/"
     },
     "WarrenCommission": {
       "episode_count": 3,

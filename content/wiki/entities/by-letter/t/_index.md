@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "t"
-wiki_total_pages: 14955
+wiki_total_pages: 14957
 wiki_pages:
   - key: "TwelveGigs"
     title: "12gigs"
@@ -290,6 +290,9 @@ wiki_pages:
   - key: "TedSarandos"
     title: "Ted Sarandos"
     url: "/wiki/entities/tedsarandos/"
+  - key: "TedSeides"
+    title: "Ted Seides"
+    url: "/wiki/entities/tedseides/"
   - key: "TedVallance"
     title: "Ted Vallance"
     url: "/wiki/entities/tedvallance/"

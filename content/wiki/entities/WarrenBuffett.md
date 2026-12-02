@@ -2,51 +2,89 @@
 title: "Warren Buffett"
 type: entity
 tags: [person, investing]
-sources: [vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw, tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2, ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p, e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls, ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1, ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9, ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj, ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i, paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78, vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq, vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8, vanguard-1]
-last_updated: 2026-08-06
+sources:
+  - vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw
+  - tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2
+  - ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p
+  - e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls
+  - ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1
+  - ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9
+  - ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj
+  - ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i
+  - paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78
+  - vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq
+  - vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8
+  - vanguard-1
+  - default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969
+last_updated: 2026-12-02
+knowledge_schema: synthesis-v1
 ---
 
 # Warren Buffett
 
-Warren Buffett appears in [[ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1]] as a comparison point for [[JimSimons]]. The episode contrasts Buffett's long-term, business-quality, patience-oriented investing with Simons's data-driven [[QuantitativeInvesting]], while noting that both traditions still converge on discipline, humility, and patience.
+## Overview
 
-[[ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9]] adds Buffett as a live market-sentiment reference: the speakers discuss [[BerkshireHathaway]]'s large cash position, reduced [[Apple]] exposure, and earlier Japan-related financing as signals of caution and optionality rather than as proof of a specific crash call.
+Warren Buffett is an investor associated across the wiki with [[BerkshireHathaway]], patient business ownership, value and option discipline, market-risk restraint, and public advocacy for low-cost indexing. The newest [[PlanetMoney]] source frames his S&P 500 wager as part of his investing legacy and reports his death at age 96; that biographical status remains attributed to the supplied episode summary.
 
-[[vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq]] adds Buffett through the Japanese trading-company discussion. The episode treats his interest in [[MitsubishiCorporation]], [[MitsuiAndCo]], [[Itochu]], [[SumitomoCorporation]], and [[Marubeni]] as partly explainable by resources and governance, but its more distinctive claim is a source-level [[DeglobalizationTradeIntermediation]] conjecture: trusted intermediaries may regain value as trade and supply chains become harder to coordinate directly.
+## Current Profile
 
-[[vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw]] repeats that interpretation inside a broader Japan-economy discussion. The episode says the Buffett trade should be read through cheap yen financing, resources, and deglobalization supply-chain value, not as a simple claim that Japanese domestic demand or startup dynamism has returned.
+The evidence does not reduce Buffett to one method. He appears as a patient buyer of durable businesses, a user of insurance float and cash-secured obligations, a holder of liquidity when valuations look stretched, and an investor in Japanese trading companies under several possible strategic interpretations. For ordinary investors, however, his most reproducible recommendation is simpler: avoid assuming that his own exceptional selection ability can be identified or copied, keep fees low, and use broad index exposure when prospective manager selection is unreliable.
 
-[[ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj]] adds Buffett to a financial-statement reading frame. The episode uses his view of stocks as a kind of variable-coupon bond to introduce [[ReturnOnEquityAnalysis]], while warning that a high ROE still needs leverage, cash-flow, and business-quality checks.
+## Key Characteristics
 
-[[ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i]] adds Buffett through the [[CharlieMunger]] partnership and three value-investing cases: [[SeesCandies]] as the shift from cigar-butt bargains to great businesses, [[AmericanExpress]] as crisis observation of a surviving trust network, and [[CocaCola]] as a long-duration consumer-habit investment.
+- Treats stocks as claims on businesses whose durability, cash generation, returns on equity, trust, and replacement value matter more than price movement alone.
+- Uses patience, liquidity, limited leverage, and willingness to accept assignment as risk controls rather than treating activity as skill.
+- Can express asymmetry through insurance float, long-duration liabilities, business quality, and cash-secured option selling.
+- Serves as a public validator of low-cost indexing for households despite being an exceptional active investor himself.
+- Invests through a temperament and worldview that other investors should understand rather than copy mechanically.
+- Appears as a strategic reference across U.S. technology, Japanese trading companies, market stress, and founder communication.
 
-[[ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p]] adds Buffett as the episode's disciplined put-selling example. The source presents his Coca-Cola put sale as [[OptionSellingDiscipline]]: collect premium only when the investor has the cash, wants the company, and is willing to buy at the assigned price.
+## Evidence
 
-[[e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls]] adds Buffett as an [[AsymmetricPayoff]] and [[ValueInvesting]] reference. [[XuZhe]] uses Buffett's long-duration liabilities, insurance float, and hard-to-replace assets as a way to show that value investing can resemble option thinking when downside is limited and upside remains open.
+### Business quality and accounting judgment
 
-[[paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78]] adds Buffett as [[ZhuNing]]'s patience and era-redemption reference. The source uses Buffett and [[CharlieMunger]] to illustrate willingness to become rich slowly, the importance of surviving without excessive leverage, and the role of broader beta such as country, education, and long economic growth in investment outcomes.
+- [[ep80-yu-chali-mangge-de-kuashikong-duihua-dang-yanjing-shiming-shi-women-kanjian-shenme-lh4q7vpcfqoynssw23dbwcerkn7i|EP80]] uses See's Candies, American Express, and Coca-Cola to show the shift from cigar-butt bargains toward durable trust, habit, pricing power, and distribution.
+- [[ep86-mianzi-dizi-rizi-caibao-zhi-jiang-zhe-san-jian-shi-lukmnlkkuxvrvv12frosd9teg7bj|EP86]] uses Buffett's variable-coupon-bond framing while requiring leverage, cash-flow, and business-quality checks around return on equity.
 
-[[tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2]] adds Buffett to [[Google]]'s early public-company culture. [[RonConway]] says [[SVAngel]] hosted a May 2000 event where Buffett warned many internet companies would fail, and that [[LarryPage]] and [[SergeyBrin]] later drew on Buffett-style annual letters when writing Google's IPO letter.
+### Asymmetry, options, and financial structure
 
-[[vanguard-1]] adds Buffett as a public validator of [[Vanguard]]-style low-cost [[PassiveInvesting]]. The episode cites his Berkshire shareholder-letter endorsement of low-cost index funds and his 2007 bet that the Vanguard 500 Index Fund would outperform a hedge-fund portfolio over ten years, connecting Buffett's patience and fee discipline to [[CostMattersHypothesis]].
+- [[ep90-cong-meijiamo-shijiebei-kan-dong-qiquan-huaerjie-de-zhongji-wuqi-lmb62l64uojzsq1uvrr0tj81tg1p|EP90]] presents his Coca-Cola put as disciplined, cash-secured willingness to buy rather than naked premium chasing.
+- [[e43-zhang-xiaoyu-mengyan-duihua-xuzhe-meiyou-genghaode-shenghuo-lrsfby01kuournly5mlkkzi-ayls|E43]] interprets insurance float, durable assets, and long liabilities as an asymmetric value-investing structure.
 
-[[vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8]] uses Buffett as an [[InvestmentWorldviewFit]] example. The host contrasts Buffett's patient, mature-company entry style with investors who believe more strongly in technological progress or cannot wait for an asset to become extremely cheap, making Buffett a model to understand rather than a method to copy mechanically.
+### Patience, liquidity, and worldview fit
 
-## Connections
-- [[JimSimons]] — contrasting investment master in the episode.
-- [[PeterLynch]] — another comparison point for fundamental investing.
-- [[PassiveInvesting]] — ordinary-investor recommendation that shares Buffett-like patience more than institutional quant trading.
-- [[InvestmentRiskManagement]] — practical principle common to multiple investing styles.
-- [[BerkshireHathaway]] and [[Apple]] — EP38's public-market example of cash preference and position reduction.
-- [[JapaneseSogoShosha]], [[DeglobalizationTradeIntermediation]], and [[LongDistanceTradeFriction]] — vol.108's Japan trading-company interpretation of Buffett's exposure.
-- [[JapaneseEquityRepricing]] and [[JapanComfortableStagnation]] — vol.125's distinction between investable Japan themes and national growth limits.
-- [[MarketMeanReversion]] — valuation discipline and waiting for better risk/reward are discussed through Buffett's cash.
-- [[ReturnOnEquityAnalysis]], [[FinancialStatementAnalysis]], and [[ProfitAndCashFlowQuality]] — EP86's accounting and metric-reading context.
-- [[CharlieMunger]] — paired inversion reference for looking first at how a company can fail.
-- [[SeesCandies]], [[AmericanExpress]], [[CocaCola]], and [[ConsumerBrandMoat]] — EP80's business-quality and intangible-asset case cluster.
-- [[OptionSellingDiscipline]] and [[OptionContractMechanics]] — EP90's options example built around willingness to own Coca-Cola at a lower effective price.
-- [[AsymmetricPayoff]] and [[ValueInvesting]] — E43's reading of Buffett-style investing through asymmetry and float.
-- [[ZhuNing]], [[BubbleNecessaryConditions]], and [[PositionSizing]] — 42章经 interview context around slow compounding, survival, and era beta.
-- [[Google]], [[LarryPage]], [[SergeyBrin]], [[RonConway]], and [[SVAngel]] — Silicon Valley event and IPO-letter context added by the Conway Part 3 episode.
-- [[Vanguard]], [[JohnBogle]], [[CostMattersHypothesis]], and [[PassiveInvesting]] — low-cost index validation added by the Acquired Vanguard episode.
-- [[InvestmentWorldviewFit]], [[ValueInvesting]], and [[PortfolioSuitability]] — vol.110's style-fit reading of Buffett.
+- [[paomo-de-si-ge-biyao-bu-chongfen-tiaojian-duitan-jingjixuezhe-zhu-ning-jiaoshou-lo4xhk5fnw1dcorwacttcsfjjr78|泡沫的四个必要不充分条件]] uses Buffett and Charlie Munger as slow-compounding and leverage-caution references.
+- [[ep38-feng-man-lou-quanqiu-ziben-shichang-jufu-dongdang-xingfeng-xueyu-shike-jin-zai-zhichi-lszskb0h-qqxsct4yaebegd-1ph9|EP38]] treats Berkshire's cash and reduced Apple exposure as caution signals without claiming they prove a crash forecast.
+- [[vol-110-touzi-jiushi-dui-shijieguan-de-toupiao-maichu-zichan-peizhi-di-yi-bu-wanjiepian-lk5jkgnzvzerymcixylsdqdtn7f8|vol.110]] presents Buffett's method as a temperament-specific worldview, not a universal template.
+
+### Indexing and prospective selection
+
+- [[vanguard-1|Vanguard]] records Buffett's public endorsement of low-cost index funds and his wager as validation of Vanguard's model.
+- [[default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969|Remembering Warren Buffett's big bet]] reports the S&P 500 fund's 7.1% annual return against 2.2% for the hedge-fund group after fees, his wife's estate instruction, and the charity outcome.
+
+### Comparative investing and broader strategic use
+
+- [[ep88-chuanyue-lianghua-zhifu-ximengsi-ai-hui-rang-putongren-geng-rongyi-zhuanqian-haishi-geng-nan-lhvigzza2ugmayezkbrxufkmp4l1|EP88]] contrasts Buffett's business-quality method with Jim Simons's quantitative system while retaining discipline and humility as shared traits.
+- [[vol-108-riben-wuda-zonghe-shangshe-zhongfan-wutai-zhongyang-lhamp3hn14iihcicpa8po5dvh6gq|vol.108]] and [[vol-125-riben-daodi-hai-xing-bu-xing-chuantai-dongya-guancha-ju-lsilax772olwi9xvvvfz6xcelfqw|vol.125]] connect his Japanese trading-company investment to resources, governance, cheap yen financing, and a source-scoped deglobalization-intermediation thesis.
+- [[tsr-s4-ronconway-part3-v2-tsr-s4-ronconway-part3-v2|Ron Conway on Google's Early History]] places his shareholder-communication example in Google's early public-company culture.
+
+## Qualifications
+
+These podcast sources use Buffett for different explanatory purposes and do not constitute a complete biography, audited performance study, or statement of his motives. Berkshire cash, Apple sales, Japanese investments, option transactions, and estate instructions should not be converted into individualized investment advice. The trading-company deglobalization rationale and several market-timing interpretations are source conjectures. The newest source's death report, wager returns, fund composition, fee comparison, and charitable details are not independently verified by the supplied structured summary. His success also does not prove that other investors can reproduce his access, capital structure, temperament, horizon, or manager-selection ability.
+
+## What Changed
+
+- Elevated low-cost indexing from a general Buffett endorsement to a documented household recommendation and public wager result.
+- Distinguished Buffett's own active skill from an ordinary investor's ability to identify exceptional managers prospectively.
+- Added the hedge funds' smaller initial crisis loss as a qualification to terminal-return comparison.
+- Added the newest episode's memorial framing and charitable outcome while retaining source attribution.
+
+## Relationships
+
+- [[BerkshireHathaway]] - investment vehicle and source of cash, float, operating-business, and shareholder-letter examples.
+- [[CharlieMunger]] - partner associated with inversion, business quality, and patience.
+- [[JohnBogle]] - index-fund founder whose low-cost model Buffett publicly validated.
+- [[TedSeides]] - active-management counterparty in the ten-year wager.
+- [[ProspectiveManagerSelection]] - explains why belief in rare skill can coexist with household indexing.
+- [[ValueInvesting]] - business-value tradition central to his active-investing profile.
+- [[PassiveInvesting]] - ordinary-investor default he endorses despite his own active record.

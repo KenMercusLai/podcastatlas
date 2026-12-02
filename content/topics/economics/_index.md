@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2439
+topic_total_pages: 2443
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -2719,6 +2719,9 @@ topic_concepts:
   - key: "PropertyEquityWealthShift"
     title: "Property–Equity Wealth Shift"
     url: "/wiki/concepts/propertyequitywealthshift/"
+  - key: "ProspectiveManagerSelection"
+    title: "Prospective Manager Selection"
+    url: "/wiki/concepts/prospectivemanagerselection/"
   - key: "ProsperityInvestingTrap"
     title: "Prosperity Investing Trap / 景气度投资陷阱"
     url: "/wiki/concepts/prosperityinvestingtrap/"
@@ -4016,6 +4019,9 @@ topic_entities:
   - key: "CarlosStartupEmbassy"
     title: "Carlos (Startup Embassy)"
     url: "/wiki/entities/carlosstartupembassy/"
+  - key: "CarolLoomis"
+    title: "Carol Loomis"
+    url: "/wiki/entities/carolloomis/"
   - key: "CarolynLevy"
     title: "Carolyn Levy"
     url: "/wiki/entities/carolynlevy/"
@@ -5591,6 +5597,9 @@ topic_entities:
   - key: "Technovation"
     title: "Technovation"
     url: "/wiki/entities/technovation/"
+  - key: "TedSeides"
+    title: "Ted Seides"
+    url: "/wiki/entities/tedseides/"
   - key: "Tesla"
     title: "Tesla"
     url: "/wiki/entities/tesla/"
@@ -6981,6 +6990,9 @@ topic_sources:
   - key: "vmp6932455514-vmp6932455514"
     title: "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business"
     url: "/wiki/sources/vmp6932455514-vmp6932455514/"
+  - key: "default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969"
+    title: "Remembering Warren Buffett's big bet"
+    url: "/wiki/sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969/"
   - key: "tsr-s3-replit-v2-tsr-s3-replit-v2"
     title: "Replit Co-Founders, Amjad Masad & Haya Odeh"
     url: "/wiki/sources/tsr-s3-replit-v2-tsr-s3-replit-v2/"

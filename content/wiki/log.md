@@ -44442,3 +44442,19 @@ Downstream synthesis found no dirty controlled topic; the max-age gate triggered
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-02] ingest | Remembering Warren Buffett's big bet
+
+Added the [[PlanetMoney]] episode on [[WarrenBuffett|Warren Buffett]]'s ten-year wager, [[JohnBogle|John Bogle]]'s retail index-fund case, [[Vanguard]], the [[SP500|S&P 500]], and hedge-fund counterparty [[TedSeides|Ted Seides]]. Created synthesis-first pages for [[CarolLoomis]], Ted Seides, and [[ProspectiveManagerSelection|prospective manager selection]], then resynthesized Buffett, Bogle, Vanguard, the S&P 500, and the [[CostMattersHypothesis|cost matters hypothesis]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: the practical case for low-cost indexing does not require denying that exceptional active managers exist. It rests on the difficulty of identifying durable skill prospectively and retaining enough gross outperformance after fees. The reported wager strengthens that default while its path matters: hedge funds lost less in the initial crash, but the index later pulled ahead and finished with a reported 7.1% average annual return against 2.2% after fees.
+
+No settled contradiction was adopted. One decade does not settle every asset class, manager, risk objective, or regime, and final return does not capture drawdown, liquidity, leverage, tax, or liability-matching differences. Buffett's reported death, wager terms and results, fee and fundraising examples, estate instruction, and charitable outcome remain episode-scoped because the supplied file is a structured summary rather than the transcript, wager records, audited fund data, estate documents, or charity records. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,329 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
