@@ -5991,6 +5991,10 @@
     "title": "AI Fatalistic Acceleration",
     "url": "/wiki/concepts/aifatalisticacceleration/"
   },
+  "AIFictionPreference": {
+    "title": "AI Fiction Preference",
+    "url": "/wiki/concepts/aifictionpreference/"
+  },
   "AIFileManagement": {
     "title": "AI File Management",
     "url": "/wiki/concepts/aifilemanagement/"
@@ -30090,6 +30094,10 @@
   "DinaPowellMcCormick": {
     "title": "Dina Powell McCormick",
     "url": "/wiki/entities/dinapowellmccormick/"
+  },
+  "DinaWeisberg": {
+    "title": "Dina Weisberg",
+    "url": "/wiki/entities/dinaweisberg/"
   },
   "DingBusi": {
     "title": "丁不四 / Ding Busi",
@@ -101979,6 +101987,10 @@
     "title": "Village Self-Governance / 村庄自主治理",
     "url": "/wiki/concepts/villageselfgovernance/"
   },
+  "VillanovaUniversity": {
+    "title": "Villanova University",
+    "url": "/wiki/entities/villanovauniversity/"
+  },
   "VincaCulture": {
     "title": "Vinča Culture",
     "url": "/wiki/entities/vincaculture/"
@@ -120154,6 +120166,10 @@
   "tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128": {
     "title": "When fisheries monitoring raises surveillance concerns",
     "url": "/wiki/sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128/"
+  },
+  "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128": {
+    "title": "Can you tell the difference between human- and AI-written fiction?",
+    "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
   },
   "tefan-cong-fengwo-wangluo-dao-shouji-geming-yangyang-tan-yidong-tongxin-langchao-sanshinian-lhbvza29-24szqust-nwtm0z09-4": {
     "title": "特番｜从蜂窝网络到手机革命：杨旸谈移动通信浪潮三十年",

@@ -3931,6 +3931,22 @@
       "updated": "2026-08-26",
       "url": "/wiki/concepts/aiexpressionbaseline/"
     },
+    "AIFictionPreference": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/aifictionpreference/"
+    },
     "AIFinancingReflexivity": {
       "episode_count": 3,
       "show_count": 3,
@@ -7682,6 +7698,57 @@
       ],
       "updated": "2026-10-09",
       "url": "/wiki/concepts/aiworkflowupstreampositioning/"
+    },
+    "AIWritingDetection": {
+      "episode_count": 6,
+      "show_count": 3,
+      "source_note_count": 6,
+      "sources": [
+        {
+          "episode_file": "2D9F56B455380537845C7BFE321174F4~8584437_2026-08-10-210237-8787-0-0-10.128 [2D9F56B455380537845C7BFE321174F4~8584437_2026-08-10-210237-8787-0-0-10.128.mp3？cdn_id=99&uuid=3c5eaff1-ea54-0c27-e9dc-018f1cbcdbe4&wuuid=6a8384b0].md",
+          "key": "ep-9-chatgpt-and-education-systems",
+          "show": "Data Science With Sam",
+          "title": "EP 9: ChatGPT and Education Systems",
+          "url": "/wiki/sources/ep-9-chatgpt-and-education-systems/"
+        },
+        {
+          "episode_file": "tech_20260824_MP_TECH_pod_128 [tech_20260824_MP_TECH_pod_128].md",
+          "key": "tech-20260824-mp-tech-pod-128-tech-20260824-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "AI loves negative parallelism",
+          "url": "/wiki/sources/tech-20260824-mp-tech-pod-128-tech-20260824-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "tech_20260814_TECH_pod_128 [tech_20260814_TECH_pod_128].md",
+          "key": "tech-20260814-tech-pod-128-tech-20260814-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "States rush to police AI deepfakes ahead of midterm elections",
+          "url": "/wiki/sources/tech-20260814-tech-pod-128-tech-20260814-tech-pod-128/"
+        },
+        {
+          "episode_file": "tech_20260810_0810_MP_TECH_pod_128 [tech_20260810_0810_MP_TECH_pod_128].md",
+          "key": "tech-20260810-0810-mp-tech-pod-128-tech-20260810-0810-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Substack CEO on the platform's new AI detector",
+          "url": "/wiki/sources/tech-20260810-0810-mp-tech-pod-128-tech-20260810-0810-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "Taken littorally： Spain’s sudden crisis in Ceuta [6a70712c034f16a52ebfaed7].md",
+          "key": "taken-littorally-spains-sudden-crisis-in-ceuta-6a70712c034f16a52ebfaed7",
+          "show": "Economist Podcasts",
+          "title": "Taken littorally: Spain’s sudden crisis in Ceuta",
+          "url": "/wiki/sources/taken-littorally-spains-sudden-crisis-in-ceuta-6a70712c034f16a52ebfaed7/"
+        },
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/aiwritingdetection/"
     },
     "AJChapman": {
       "episode_count": 1,
@@ -88001,6 +88068,22 @@
       "updated": "2026-09-20",
       "url": "/wiki/entities/dinapowellmccormick/"
     },
+    "DinaWeisberg": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/dinaweisberg/"
+    },
     "DingBusi": {
       "episode_count": 1,
       "show_count": 1,
@@ -159744,9 +159827,9 @@
       "url": "/wiki/concepts/humanauthorizedroboticforce/"
     },
     "HumanAuthorshipPremium": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 4,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "tech_20260413_0413_MP_TECH_pod_128 [tech_20260413_0413_MP_TECH_pod_128].md",
@@ -159775,9 +159858,16 @@
           "show": "张小珺Jùn｜商业访谈录",
           "title": "156. 《侠》｜对影之刃零制作人梁其伟6小时访谈",
           "url": "/wiki/sources/156-xia-dui-ying-zhi-ren-ling-zhizuoren-liangqiwei-6-xiaoshi-fangtan-lvnhry4glcc3ut-6nmjn7qrmd-dan/"
+        },
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-11-13",
+      "updated": "2026-12-02",
       "url": "/wiki/concepts/humanauthorshippremium/"
     },
     "HumanCareAutomationBoundary": {
@@ -213839,6 +213929,29 @@
       ],
       "updated": "2026-10-13",
       "url": "/wiki/concepts/machiavellianrealism/"
+    },
+    "MachineCreativityThreat": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "45.机器人大师：多希望莱姆能评价一下ChatGPT啊！ [621855112].md",
+          "key": "45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112",
+          "show": "蜜獾吃书",
+          "title": "45.机器人大师：多希望莱姆能评价一下ChatGPT啊！",
+          "url": "/wiki/sources/45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112/"
+        },
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/machinecreativitythreat/"
     },
     "MachineGamblingAddiction": {
       "episode_count": 2,
@@ -344312,6 +344425,22 @@
       ],
       "updated": "2026-10-07",
       "url": "/wiki/entities/vilacumu/"
+    },
+    "VillanovaUniversity": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261202_1202_MP_TECH_pod_128 [tech_20261202_1202_MP_TECH_pod_128].md",
+          "key": "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can you tell the difference between human- and AI-written fiction?",
+          "url": "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/villanovauniversity/"
     },
     "VincaCulture": {
       "episode_count": 1,

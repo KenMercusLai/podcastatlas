@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "d"
-wiki_total_pages: 14961
+wiki_total_pages: 14963
 wiki_pages:
   - key: "DictionaryOfTheEnglishLanguage"
     title: "A Dictionary of the English Language"
@@ -881,6 +881,9 @@ wiki_pages:
   - key: "DinaPowellMcCormick"
     title: "Dina Powell McCormick"
     url: "/wiki/entities/dinapowellmccormick/"
+  - key: "DinaWeisberg"
+    title: "Dina Weisberg"
+    url: "/wiki/entities/dinaweisberg/"
   - key: "DingKefeng"
     title: "Ding Kefeng / 丁克峰"
     url: "/wiki/entities/dingkefeng/"

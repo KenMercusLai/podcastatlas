@@ -5464,6 +5464,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Reign in Spain: the right wins victory](sources/reign-in-spain-the-right-wins-victory-8df367a2b99ab329a6b8234d5fdcb7c0.md) — Economist Podcasts on Spain's right-wing majority, Colombia's underimplemented FARC peace agreement, and the campaign to repeal America's onion-futures ban.
 
 - [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38](sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0.md) — What's Next 与 Next Token 年终串台，讨论 Personal Agent、模型组合、中外生态、AI 供给同质化及信任与服务型创业。
+- [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 ## Entities
 - [Carol Loomis](entities/CarolLoomis.md) — Fortune reporter and documentary witness presented as the biographer of Buffett's index-fund wager.
@@ -20532,6 +20533,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Juzi / 菊子 (Next Token)](entities/JuziNextToken.md) — Next Token co-host and hands-on agent user across product development, email follow-up, and insurance administration.
 - [Next Token](entities/NextTokenPodcast.md) — AI-focused program represented by Yang Fan and Juzi in the 2026 What's Next crossover.
 - [Blink (Yang Fan company)](entities/BlinkYangFanCompany.md) — Disambiguated company identified in the source through founder Yang Fan.
+- [Dina Weisberg](entities/DinaWeisberg.md) — Villanova researcher studying reader preference for and detection of AI-generated fiction.
+- [Villanova University](entities/VillanovaUniversity.md) — Academic affiliation for Dina Weisberg's reported AI-fiction research.
 
 ## Concepts
 - [Prospective Manager Selection](concepts/ProspectiveManagerSelection.md) — Difficulty of identifying before the outcome which active managers have repeatable, suitable, after-fee skill.
@@ -32555,5 +32558,6 @@ This file is maintained by the LLM. Updated on every ingest.
 
 - [AI Capability Democratization Paradox](concepts/AICapabilityDemocratizationParadox.md) — Why symmetric AI productivity can expand supply and compress differentiation faster than user demand grows.
 - [Personal Agent Service Aggregation](concepts/PersonalAgentServiceAggregation.md) — Personal agents as cross-service interfaces that learn preferences while calling travel, food, shopping, and mobility platforms.
+- [AI Fiction Preference](concepts/AIFictionPreference.md) — Divergence between readers' immediate response to generated prose and the value they assign to perceived human authorship.
 
 ## Syntheses

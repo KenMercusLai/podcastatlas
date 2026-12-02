@@ -2,24 +2,46 @@
 title: "Machine Creativity Threat"
 type: concept
 tags: [ai, creativity, authorship, labor]
-sources: [45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112]
-last_updated: 2026-07-14
+sources:
+  - 45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112
+  - tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128
+last_updated: 2026-12-02
+knowledge_schema: synthesis-v1
 ---
 
 # Machine Creativity Threat
 
-Machine creativity threat is the anxiety that a machine can enter a prestige creative domain, produce acceptable or superior work, and change the social position of human creators. In [[45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112]], the frame comes from the electronic-poet story in [[TheCyberiad|《机器人大师》]], where [[Trurl|特鲁勒]] builds a machine poet by simulating the conditions that could produce poetry.
+## Definition
+Machine creativity threat is the anxiety and institutional disruption produced when machines enter prestige creative domains, generate acceptable or preferred work at scale, and weaken the link among creative output, human inwardness, status, and livelihood.
 
-The episode reads the story as strongly resonant with [[ChatGPT]] and post-ChatGPT generative AI. The threat is not only that a machine writes poems. It is that editors value unlimited supply, human poets lose prestige in contests, and creative identity becomes unstable when production is no longer proof of human inwardness.
+## Current Synthesis
+[[45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112]] supplies the literary prehistory through [[TheCyberiad|The Cyberiad]]: an electronic poet overwhelms editors with good work and destabilizes human poets' prestige. The threat comes from competent abundance and institutional response, not only from low-quality synthetic material.
+
+The newer [[tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128]] evidence creates empirical tension. Readers reportedly preferred AI stories while still favoring stories they believed were human-written. Machine output can therefore succeed aesthetically in a preference task before audiences or institutions surrender the value they attach to human authorship, honest disclosure, or unaided achievement.
 
 ## Key Claims
-- Machine creative output can threaten status before it fully settles questions of meaning, authorship, or value.
-- Supply shock matters: a system that can produce many acceptable works under many names changes publishing incentives.
-- Human creators may experience machine performance as humiliation even when readers or editors experience it as useful abundance.
-- The threat is partly psychological and institutional, not only aesthetic.
+- Machine creative output can threaten status before questions of meaning, consciousness, or artistic value are settled.
+- Scalable competent supply can change editorial incentives and human creators' bargaining position.
+- Readers may prefer generated work while separately valuing perceived human origin.
+- The threat is psychological, economic, and institutional as well as aesthetic.
+- Disclosure rules and prize eligibility can remain important even when generated work is enjoyable.
 
-## Connections
-- [[TheCyberiad|《机器人大师》 / The Cyberiad]], [[StanislawLem|斯坦尼斯拉夫·莱姆]], and [[Trurl|特鲁勒]] - source story and author context.
-- [[ChatGPT]] - contemporary trigger for the episode's AI creativity discussion.
-- [[AIContentDevaluation]], [[AIAuthorshipPresence]], and [[CreativeLaborAIBacklash]] - existing AI-content pages extended by the electronic poet.
-- [[HumanJudgmentUnderAI]] - judgment and taste remain the scarce layer after machine production becomes cheap.
+## Evidence
+- Competent-abundance thought experiment - [[45-jiqirendashi-duo-xiwang-laimu-neng-pingjia-yixia-chatgpt-a-621855112]] uses Lem's electronic poet to connect unlimited output, editor demand, and lost human prestige.
+- Split reader response - [[tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128]] reports preference for AI stories alongside a bias toward stories believed to be human-written.
+- Institutional stakes - [[tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128]] separates output quality from honest submission and eligibility for publishing or literary recognition.
+
+## Counterevidence & Qualifications
+Lem's electronic poet is a satirical thought experiment, and the Marketplace episode does not provide the underlying study design or prove that all readers, genres, or markets prefer generated fiction. Machine abundance can also broaden participation and support human creators. Preference, literary excellence, economic substitution, authorship value, and institutional legitimacy require separate evidence.
+
+## What Changed
+- Added reader-preference evidence showing that machine creativity can succeed at the text level while human-origin value persists.
+- Separated aesthetic response from disclosure and prestige-institution rules.
+
+## Related Concepts
+- [[AIFictionPreference]] - provides the split between text-level enjoyment and attributed human value.
+- [[AIContentDevaluation]] - explains how abundance can reduce attention and perceived scarcity.
+- [[HumanAuthorshipPremium]] - captures the residual value assigned to human-led origin.
+- [[AIAuthorshipPresence]] - tracks how perceived creator identity changes response.
+- [[CreativeLaborAIBacklash]] - connects creative evaluation to employment and fairness concerns.
+- [[HumanJudgmentUnderAI]] - retains selection and accountability when generation becomes cheap.

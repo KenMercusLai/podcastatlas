@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3984
+topic_total_pages: 3988
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -565,6 +565,9 @@ topic_concepts:
   - key: "AIFatalisticAcceleration"
     title: "AI Fatalistic Acceleration"
     url: "/wiki/concepts/aifatalisticacceleration/"
+  - key: "AIFictionPreference"
+    title: "AI Fiction Preference"
+    url: "/wiki/concepts/aifictionpreference/"
   - key: "AIFileManagement"
     title: "AI File Management"
     url: "/wiki/concepts/aifilemanagement/"
@@ -6500,6 +6503,9 @@ topic_entities:
   - key: "DinaPowellMcCormick"
     title: "Dina Powell McCormick"
     url: "/wiki/entities/dinapowellmccormick/"
+  - key: "DinaWeisberg"
+    title: "Dina Weisberg"
+    url: "/wiki/entities/dinaweisberg/"
   - key: "DingTalk"
     title: "DingTalk"
     url: "/wiki/entities/dingtalk/"
@@ -9101,6 +9107,9 @@ topic_entities:
   - key: "ViktorMayerSchonberger"
     title: "Viktor Mayer-Schonberger / 维克托·迈尔-舍恩伯格"
     url: "/wiki/entities/viktormayerschonberger/"
+  - key: "VillanovaUniversity"
+    title: "Villanova University"
+    url: "/wiki/entities/villanovauniversity/"
   - key: "Visa"
     title: "Visa"
     url: "/wiki/entities/visa/"
@@ -10404,6 +10413,9 @@ topic_sources:
   - key: "all-in-with-chamath-jason-sacks-friedberg-can-the-ai-industry-regulate-itself-stripe-wants-paypal-china-catches-up-ny-bans-datacenters-42134305"
     title: "Can the AI Industry Regulate Itself? Stripe Wants PayPal, China Catches Up, NY Bans Datacenters"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-can-the-ai-industry-regulate-itself-stripe-wants-paypal-china-catches-up-ny-bans-datacenters-42134305/"
+  - key: "tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128"
+    title: "Can you tell the difference between human- and AI-written fiction?"
+    url: "/wiki/sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128/"
   - key: "cede-of-doubt-a-nato-offer-to-ukraine-6afae373b2404cde2fe7d916"
     title: "Cede of doubt: a NATO offer to Ukraine"
     url: "/wiki/sources/cede-of-doubt-a-nato-offer-to-ukraine-6afae373b2404cde2fe7d916/"

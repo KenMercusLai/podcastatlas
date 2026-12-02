@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "a"
-wiki_total_pages: 11899
+wiki_total_pages: 11900
 wiki_pages:
   - key: "AShareAuctionPricing"
     title: "A-Share Auction Pricing / A股拍卖机制"
@@ -1193,6 +1193,9 @@ wiki_pages:
   - key: "AIFatalisticAcceleration"
     title: "AI Fatalistic Acceleration"
     url: "/wiki/concepts/aifatalisticacceleration/"
+  - key: "AIFictionPreference"
+    title: "AI Fiction Preference"
+    url: "/wiki/concepts/aifictionpreference/"
   - key: "AIFileManagement"
     title: "AI File Management"
     url: "/wiki/concepts/aifilemanagement/"

@@ -44476,3 +44476,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-02] ingest | Can you tell the difference between human- and AI-written fiction?
+
+Added the [[MarketplaceTech]] interview with [[DinaWeisberg|Dina Weisberg]] of [[VillanovaUniversity|Villanova University]] on reader preference for AI-generated stories, perceived human authorship, processing ease, disclosure, and detection.
+
+Created synthesis-first pages for Weisberg, Villanova University, and [[AIFictionPreference]]. Resynthesized [[AIWritingDetection]], [[MachineCreativityThreat]], and [[HumanAuthorshipPremium]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: readers can prefer AI-written fiction while separately assigning value to work they believe a person wrote. Immediate enjoyment, literary excellence, perceived origin, disclosure integrity, and eligibility for prizes or publication therefore require distinct judgments. Greater AI familiarity may slightly improve average detection, but style, expertise, and detector results do not establish reliable individual authorship judgments.
+
+No settled contradiction was adopted. The preference result qualifies a simple human-authorship-premium claim without eliminating origin value, and the proposed processing-ease mechanism, expertise anecdote, and detection advantage remain preliminary or source-scoped. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,331 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

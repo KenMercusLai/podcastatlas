@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "v"
-wiki_total_pages: 14961
+wiki_total_pages: 14963
 wiki_pages:
   - key: "VacheronConstantin"
     title: "Vacheron Constantin"
@@ -236,6 +236,9 @@ wiki_pages:
   - key: "VillaDiodati"
     title: "Villa Diodati / 迪奥达蒂别墅"
     url: "/wiki/entities/villadiodati/"
+  - key: "VillanovaUniversity"
+    title: "Villanova University"
+    url: "/wiki/entities/villanovauniversity/"
   - key: "VinceGiudice"
     title: "Vince Giudice"
     url: "/wiki/entities/vincegiudice/"
