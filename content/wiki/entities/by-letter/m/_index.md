@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "m"
-wiki_total_pages: 14963
+wiki_total_pages: 14965
 wiki_pages:
   - key: "MarchOnWashington1963"
     title: "1963 March on Washington"
@@ -1730,6 +1730,9 @@ wiki_pages:
   - key: "MiriamCornell"
     title: "Miriam Cornell / 米里亚姆·康奈尔"
     url: "/wiki/entities/miriamcornell/"
+  - key: "MirrorParticle"
+    title: "Mirror Particle"
+    url: "/wiki/entities/mirrorparticle/"
   - key: "MissMarple"
     title: "Miss Marple"
     url: "/wiki/entities/missmarple/"

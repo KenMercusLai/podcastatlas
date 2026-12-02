@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3988
+topic_total_pages: 3989
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -2965,6 +2965,9 @@ topic_concepts:
   - key: "HumanAuthorshipPremium"
     title: "Human Authorship Premium"
     url: "/wiki/concepts/humanauthorshippremium/"
+  - key: "HumanBehaviorModeling"
+    title: "Human Behavior Modeling"
+    url: "/wiki/concepts/humanbehaviormodeling/"
   - key: "HumanCommunityDataLicensing"
     title: "Human Community Data Licensing"
     url: "/wiki/concepts/humancommunitydatalicensing/"

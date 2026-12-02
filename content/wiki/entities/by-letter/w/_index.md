@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "w"
-wiki_total_pages: 14963
+wiki_total_pages: 14965
 wiki_pages:
   - key: "WarOfTheWorlds"
     title: "The War of the Worlds / 《世界大战》"
@@ -581,6 +581,9 @@ wiki_pages:
   - key: "WillOremus"
     title: "Will Oremus"
     url: "/wiki/entities/willoremus/"
+  - key: "WillSong"
+    title: "Will Song"
+    url: "/wiki/entities/willsong/"
   - key: "WangTianfan"
     title: "Will Wang Tianfan / 汪天凡"
     url: "/wiki/entities/wangtianfan/"

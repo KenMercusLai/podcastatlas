@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "b"
-wiki_total_pages: 11900
+wiki_total_pages: 11903
 wiki_pages:
   - key: "BTypeRVMotorhome"
     title: "B-Type RV Motorhome"
@@ -332,6 +332,12 @@ wiki_pages:
   - key: "BehavioralLieDetectionLimits"
     title: "Behavioral Lie-Detection Limits"
     url: "/wiki/concepts/behavioralliedetectionlimits/"
+  - key: "BehavioralModelGovernance"
+    title: "Behavioral Model Governance"
+    url: "/wiki/concepts/behavioralmodelgovernance/"
+  - key: "BehavioralPredictionInterventionBoundary"
+    title: "Behavioral Prediction–Intervention Boundary"
+    url: "/wiki/concepts/behavioralpredictioninterventionboundary/"
   - key: "BehavioralSignalProcessing"
     title: "Behavioral Signal Processing"
     url: "/wiki/concepts/behavioralsignalprocessing/"

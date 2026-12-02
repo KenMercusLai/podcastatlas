@@ -50603,6 +50603,13 @@
       "url": "/topics/culture/"
     }
   ],
+  "HumanBehaviorModeling": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "HumanCapitalDevelopment": [
     {
       "key": "culture",

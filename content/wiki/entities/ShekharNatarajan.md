@@ -20,17 +20,18 @@ sources:
   - default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490-default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490
   - default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190-default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190
   - defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583
-last_updated: 2026-11-27
+  - default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730
+last_updated: 2026-12-02
 knowledge_schema: synthesis-v1
 ---
 
 # Shekhar Natarajan
 
 ## Overview
-Shekhar Natarajan is the host and narrator of [[TomorrowToday]] across the wiki's current sources. His interviews and one short dramatized family story use biography to explore branding, resilience, spirituality, survival, cognitive difference, elite sport, public institutions, creative work, acting, comedy, grief, inequality, leadership, organizational transformation, and the human and governance questions raised by AI.
+Shekhar Natarajan is the host and narrator of [[TomorrowToday]] across the wiki's current sources. His interviews and one short dramatized family story use biography to explore branding, resilience, spirituality, survival, cognitive difference, elite sport, public institutions, creative work, acting, comedy, grief, inequality, behavioral prediction, leadership, organizational transformation, and the human and governance questions raised by AI.
 
 ## Current Profile
-The bounded sources present Shekhar primarily as an interviewer who turns life stories into operating questions. Across guests, he connects values to branding, uncertainty to judgment, compassion to alignment, logistics to institutions, creative access to labor, survival to action, coaching to autonomy, platform production to dignity, sustainability to responsible commerce, future challenges to governance, strategy to execution, comedy to collaborative production, and robotics ambition to regulation, cyber resilience, liability, and deployment evidence. The [[VarunSharma]] interview makes opportunity search and family-supported resilience visible; the [[KikuSharda]] interview moves from costume, character, timing, parody, and grief into whether AI can reproduce a performer without reproducing human authorship.
+The bounded sources present Shekhar primarily as an interviewer who turns life stories into operating questions. Across guests, he connects values to branding, uncertainty to judgment, compassion to alignment, logistics to institutions, creative access to labor, survival to action, coaching to autonomy, platform production to dignity, sustainability to responsible commerce, future challenges to governance, strategy to execution, comedy to collaborative production, robotics ambition to deployment evidence, and behavioral prediction to causality, consent, consumerism, and manipulation. The [[WillSong]] interview is especially adversarial: Shekhar challenges whether market outcomes can be attributed to the model, whether prediction is already behavioral engineering, whether relevant advertising reduces consumption, and whether licensed downstream data use matches user consent. The [[VarunSharma]] interview makes opportunity search and family-supported resilience visible; the [[KikuSharda]] interview moves from costume, character, timing, parody, and grief into whether AI can reproduce a performer without reproducing human authorship.
 
 The short [[AshokNatarajan]] narrative changes the represented format and adds a personal, source-scoped branch. Shekhar revisits a childhood conflict, reframes his brother's mind as different rather than broken, and narrates an AI approach inspired by associative cognition. This extends [[AngelicIntelligence]] toward [[CognitiveDifferenceReframing]], while the episode's spectacular lunar, engineering, and deployment claims remain unverified. The [[AbhigyanAnand]] interview adds an explicitly contested knowledge system: Shekhar uses Jyotisha, world-order, food, institutional-trust, and smartphone questions to separate practical resilience and governance concerns from dated astrological forecasts that remain unvalidated.
 
@@ -39,8 +40,8 @@ The short [[AshokNatarajan]] narrative changes the represented format and adds a
 - Translates abstract values into organizational design, process, collaboration, and decision-making.
 - Uses concrete operating examples from logistics and business to test institutional claims.
 - Treats AI as a question of intent, human purpose, moral direction, cognition, and accountable autonomy, not only productivity.
-- Connects strategy to lived experience, including fear, vulnerability, trust, inequality, meaning, and public legitimacy.
 - Invites disagreement and cross-domain analogy to expose assumptions, incentives, and implementation gaps.
+- Tests commercial AI claims against confounders, baselines, time horizons, social effects, consent, and misuse pathways.
 - Uses personal experience to deepen or carry a story, requiring stronger source boundaries when narrative claims become scientific or technical.
 
 ## Evidence
@@ -60,14 +61,15 @@ The short [[AshokNatarajan]] narrative changes the represented format and adds a
 - Character, laughter, and synthetic likeness - [[default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490-default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490]] connects Sharda's costume-led transformation and live comic timing to public offense, grief, human imperfection, and AI-era replication.
 - Astrology, institutions, and algorithmic power - [[default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190-default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190]] develops questions about forecast verification, dharma, food resilience, sovereign algorithms, delayed gratification, and attention.
 - Robotics and infrastructure scrutiny - [[defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583]] develops questions about regulation, cyber resilience, calibration, liability, deployment readiness, and incumbent competition.
+- Behavioral prediction and consumer ethics - [[default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730]] develops questions about confounding, prediction versus engineering, advertising efficiency versus consumption, secondary consent, propaganda, and institutional safeguards.
 
 ## Qualifications
-The page is bounded to seventeen ingested Tomorrow Today episodes. It does not infer Shekhar's broader biography, company role, inventions, or independent AI projects beyond claims made in those sources. His logistics ventures, childhood conditions, corporate departure, highway near-miss, family loss, relationship to Ashok, notebook discovery, and coding story are self-reported or dramatized. The lunar-crater match, “Ashok's Sight” performance, water output, and refugee deployment are not independently established, and the episode's Shikhar/Shekhar spelling variation is normalized to the existing canonical identity without treating that normalization as verification. The Anand episode's planetary correspondences and dated geopolitical, financial, and food forecasts likewise remain source-scoped rather than accepted predictions. The Walker interview establishes Shekhar's questioning, not the truth of the company's security, liability, deployment, or moat claims.
+The page is bounded to eighteen ingested Tomorrow Today episodes. It does not infer Shekhar's broader biography, company role, inventions, or independent AI projects beyond claims made in those sources. His logistics ventures, childhood conditions, corporate departure, highway near-miss, family loss, relationship to Ashok, notebook discovery, and coding story are self-reported or dramatized. The lunar-crater match, “Ashok's Sight” performance, water output, and refugee deployment are not independently established, and the episode's Shikhar/Shekhar spelling variation is normalized to the existing canonical identity without treating that normalization as verification. The Anand episode's planetary correspondences and dated geopolitical, financial, and food forecasts likewise remain source-scoped rather than accepted predictions. The Walker and Song interviews establish Shekhar's questioning, not the truth of the companies' deployment, performance, security, causal, consent, or governance claims.
 
 ## What Changed
-- Added adversarial product questioning across regulation, cybersecurity, liability, and competitive entry.
-- Extended his infrastructure branch from logistics and governance into remote robotic inspection.
-- Preserved the difference between a persuasive resilience mission and demonstrated deployment evidence.
+- Added adversarial questioning of behavioral-prediction and personalization claims.
+- Extended his evidence tests into confounding, baselines, forecast horizons, consent, consumerism, and state misuse.
+- Preserved the difference between reported revenue lift and demonstrated general behavioral fidelity.
 
 ## Relationships
 - [[TomorrowToday]] - show he hosts in the represented sources.
@@ -87,6 +89,8 @@ The page is bounded to seventeen ingested Tomorrow Today episodes. It does not i
 - [[KikuSharda]] - actor guest who develops character embodiment, live comedy, parody risk, grief, and synthetic-performance boundaries.
 - [[AbhigyanAnand]] - Jyotisha guest who develops historical forecasting, institutional trust, algorithmic power, and attention questions.
 - [[HonorebelSWalker]] - robotics guest whose claims he tests against regulation, security, liability, and incumbent competition.
+- [[WillSong]] - behavioral-modeling guest whose claims he tests against causality, consumer welfare, consent, and misuse.
+- [[MirrorParticle]] - company whose consumer-research claims anchor the represented behavioral-modeling interview.
 - [[AngelicIntelligence]] - human-centered AI term Shekhar explains.
 - [[AthleteCenteredPerformanceCulture]] - leadership branch sharpened by his questions about purpose and coach dependence.
 - [[SyntheticContentTrainingFeedback]] - information-quality branch sharpened by his garbage-in, garbage-out example.
@@ -101,3 +105,6 @@ The page is bounded to seventeen ingested Tomorrow Today episodes. It does not i
 - [[CharacterEmbodimentThroughCostume]] - character-transition frame developed through Sharda's account.
 - [[AlgorithmicSovereignty]] - governance frame sharpened through the “Republic of Algorithms” discussion.
 - [[DelayedGratificationCapacity]] - discipline and institutional-trust frame sharpened through the Anand interview.
+- [[HumanBehaviorModeling]] - behavioral-fidelity frame sharpened through the distinction between language and action.
+- [[BehavioralPredictionInterventionBoundary]] - prediction-versus-engineering distinction sharpened through advertising examples.
+- [[BehavioralModelGovernance]] - consent, provenance, client-access, and misuse frame sharpened through the interview.

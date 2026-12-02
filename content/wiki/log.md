@@ -44492,3 +44492,19 @@ Downstream synthesis found no dirty controlled topic and global compaction was n
 ## [2026-12-02] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-02] ingest | WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan
+
+Added the [[TomorrowToday]] interview with [[WillSong]] about [[MirrorParticle]], [[HumanBehaviorModeling]], consumer research, personalization, and the boundary between behavioral prediction and intervention.
+
+Created synthesis-first pages for Will Song, Mirror Particle, [[HumanBehaviorModeling]], [[BehavioralPredictionInterventionBoundary]], and [[BehavioralModelGovernance]]. Resynthesized [[TomorrowToday]] and [[ShekharNatarajan]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: plausible persona language is not evidence of behavioral fidelity, and one reported 13% advertisement revenue lift does not validate a general human model. Prediction becomes intervention when model outputs change packaging, imagery, timing, or treatment; commercial effectiveness therefore remains distinct from consumer welfare, consent, and freedom from manipulation.
+
+No settled contradiction was adopted. The source preserves unresolved tensions between relevant advertising and increased consumption, licensed data access and meaningful secondary consent, and internal client vetting and independently auditable governance. Architecture, clients, safeguards, and the reported campaign lift remain participant-reported.
+
+The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary. Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,332 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+## [2026-12-02] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

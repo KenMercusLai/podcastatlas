@@ -20,25 +20,26 @@ sources:
   - default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490-default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490
   - default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190-default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190
   - defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583
-last_updated: 2026-11-27
+  - default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730
+last_updated: 2026-12-02
 knowledge_schema: synthesis-v1
 ---
 
 # Tomorrow Today
 
 ## Overview
-Tomorrow Today is a podcast hosted in the current sources by [[ShekharNatarajan]]. Its represented episodes pair long-form interviews and one short dramatized family narrative with questions about business identity, resilience, spirituality, survival, cognitive difference, public institutions, creative careers, acting, comedy, elite sport, inequality, organizational transformation, technology, leadership, and human meaning.
+Tomorrow Today is a podcast hosted in the current sources by [[ShekharNatarajan]]. Its represented episodes pair long-form interviews and one short dramatized family narrative with questions about business identity, resilience, spirituality, survival, cognitive difference, public institutions, creative careers, acting, comedy, elite sport, inequality, behavioral prediction, organizational transformation, technology, leadership, and human meaning.
 
 ## Current Profile
-The wiki knows Tomorrow Today through sixteen interviews and one short narrative. The interviews connect branding, mountaineering, Buddhism, government, acting, writing, survival, artistic swimming, creator operations, diplomacy, futures, transformation, comedy, Jyotisha, robotics, institutions, and attention to recurring questions about purpose, dignity, judgment, and AI. [[HonorebelSWalker]] adds remote infrastructure inspection, multi-robot orchestration, cybersecurity, regulation, data liability, and competitive-moat testing. [[AbhigyanAnand]] adds world-order cycles, food resilience, sovereign algorithms, and delayed gratification while requiring a sharper separation between practical governance arguments and unvalidated astrological forecasts. The [[AshokNatarajan]] story changes the format: it uses a childhood notebook, delayed recognition, brotherly reconciliation, and a proposed “Ashok's Sight” system to argue for [[CognitiveDifferenceReframing]]. Its inspirational value is preserved without treating the alleged lunar prediction, AI performance, or water deployment as independently documented.
+The wiki knows Tomorrow Today through seventeen interviews and one short narrative. The interviews connect branding, mountaineering, Buddhism, government, acting, writing, survival, artistic swimming, creator operations, diplomacy, futures, transformation, comedy, Jyotisha, robotics, behavioral prediction, institutions, and attention to recurring questions about purpose, dignity, judgment, and AI. [[WillSong]] adds a consumer-research case that separates plausible language from validated behavior while exposing tensions among prediction, intervention, consent, and manipulation. [[HonorebelSWalker]] adds remote infrastructure inspection, multi-robot orchestration, cybersecurity, regulation, data liability, and competitive-moat testing. [[AbhigyanAnand]] adds world-order cycles, food resilience, sovereign algorithms, and delayed gratification while requiring a sharper separation between practical governance arguments and unvalidated astrological forecasts. The [[AshokNatarajan]] story changes the format: it uses a childhood notebook, delayed recognition, brotherly reconciliation, and a proposed “Ashok's Sight” system to argue for [[CognitiveDifferenceReframing]]. Its inspirational value is preserved without treating the alleged lunar prediction, AI performance, or water deployment as independently documented.
 
 ## Key Characteristics
 - Identified in source metadata as Tomorrow, Today and hosted by [[ShekharNatarajan]].
 - Uses biography to move from personal formation into practical, social, and institutional questions.
 - Connects leadership and technology to values, trust, judgment, inequality, and purpose.
 - Returns to AI as a human, moral, cognitive, labor, and governance problem rather than only a technical tool.
-- Moves across business, extreme environments, elite sport, spirituality, logistics, government, and creator operations without abandoning implementation detail.
 - Uses guest-specific expertise and experience to test broad claims against concrete mechanisms and tradeoffs.
+- Presses company claims on causal attribution, time horizon, consent, client access, and social effects as well as reported commercial outcomes.
 - Preserves plural interpretations and uses explicit source boundaries when spiritual, scientific, clinical, or engineering claims exceed the represented evidence.
 
 ## Evidence
@@ -57,14 +58,15 @@ The wiki knows Tomorrow Today through sixteen interviews and one short narrative
 - Character embodiment, live comedy, and synthetic performance - [[default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490-default-mp3-ywr3ahjkcgo-e7b27d162b2cc1beac33f5fd47cdf71e-120218490]] adds Sharda's costume and backstory method, relational comic timing, parody arrest, laughter-and-grief account, and image-and-voice licensing offer.
 - Jyotisha, world order, and attention - [[default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190-default-mp3-ywr3ahjkcgo-cf601625e7f597f0d9bb5a437119829d-132502190]] adds Anand's historical-astrology framework, food-security scenarios, algorithmic-sovereignty argument, and long-horizon discipline frame with explicit evidence qualifications.
 - Robotics, infrastructure, and adversarial questioning - [[defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583]] adds Walker's robotic-outpost thesis while testing regulation, cybersecurity, liability, product boundaries, and moat evidence.
+- Behavioral prediction and consumer ethics - [[default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730]] adds Mirror Particle's perception-and-context thesis, reported A/B-test lift, forecast-horizon limits, and unresolved personalization, consent, and manipulation questions.
 
 ## Qualifications
-Only seventeen Tomorrow Today sources are represented. The page describes an observed editorial pattern rather than the show's complete archive, production history, official mission, or the independent accuracy of every guest claim. Several episodes rely heavily on first-person testimony and conversational interpretation. The Ashok source is more compressed and dramatized than the interview set; it does not independently establish family biography, diagnosis, lunar prediction, AI architecture, water safety or output, or refugee impact. The Anand source is a structured summary rather than a forecast archive and does not validate Jyotisha, the cited prediction record, or dated geopolitical and economic outcomes. The Walker source does not independently establish cybersecurity, liability allocation, persistent uptime, pilot impact, or moat durability.
+Only eighteen Tomorrow Today sources are represented. The page describes an observed editorial pattern rather than the show's complete archive, production history, official mission, or the independent accuracy of every guest claim. Several episodes rely heavily on first-person testimony and conversational interpretation. The Ashok source is more compressed and dramatized than the interview set; it does not independently establish family biography, diagnosis, lunar prediction, AI architecture, water safety or output, or refugee impact. The Anand source is a structured summary rather than a forecast archive and does not validate Jyotisha, the cited prediction record, or dated geopolitical and economic outcomes. The Walker source does not independently establish cybersecurity, liability allocation, persistent uptime, pilot impact, or moat durability. The Song source does not independently establish model architecture, general behavioral fidelity, the reported 13% lift, consent quality, or the effectiveness of client screening.
 
 ## What Changed
-- Added remote critical-infrastructure robotics and an observation-first product boundary.
-- Extended adversarial questioning into regulation, cybersecurity, calibration, liability, and moat testing.
-- Preserved company deployment and resilience claims as source-scoped rather than demonstrated performance.
+- Added behavioral prediction, advertising intervention, and consumer-research ethics.
+- Extended adversarial questioning into causal attribution, forecast horizon, secondary consent, consumerism, and state misuse.
+- Preserved the 13% revenue lift and governance claims as source-scoped rather than general model validation.
 
 ## Relationships
 - [[ShekharNatarajan]] - host in the represented sources.
@@ -84,6 +86,8 @@ Only seventeen Tomorrow Today sources are represented. The page describes an obs
 - [[KikuSharda]] - acting, character embodiment, television comedy, grief, and AI-performance guest.
 - [[AbhigyanAnand]] - Jyotisha and history guest who develops forecast, institution, food, attention, and algorithmic-governance questions.
 - [[HonorebelSWalker]] - robotics founder who develops remote inspection, infrastructure-security, and persistent-deployment questions.
+- [[WillSong]] - behavioral-modeling founder who develops prediction, personalization, and governance questions.
+- [[MirrorParticle]] - company case connecting consumer research to behavioral prediction and intervention.
 - [[AngelicIntelligence]] - recurring human-centered AI frame.
 - [[AthleteCenteredPerformanceCulture]] - newest team-purpose and autonomy frame.
 - [[CreatorFormatReinvention]] - creator adaptation frame added by the newest interview.
@@ -99,3 +103,6 @@ Only seventeen Tomorrow Today sources are represented. The page describes an obs
 - [[JyotishaHistoricalForecasting]] - contested forecasting method introduced by the Anand interview.
 - [[AlgorithmicSovereignty]] - public-control frame developed through the “Republic of Algorithms” discussion.
 - [[DelayedGratificationCapacity]] - long-horizon discipline and institutional-trust frame developed in the interview.
+- [[HumanBehaviorModeling]] - behavioral-fidelity frame introduced by the Song interview.
+- [[BehavioralPredictionInterventionBoundary]] - distinction between forecasting behavior and changing the decision environment.
+- [[BehavioralModelGovernance]] - consent, provenance, access, misuse, and oversight frame.

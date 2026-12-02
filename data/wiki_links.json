@@ -14823,6 +14823,14 @@
     "title": "Behavioral Lie-Detection Limits",
     "url": "/wiki/concepts/behavioralliedetectionlimits/"
   },
+  "BehavioralModelGovernance": {
+    "title": "Behavioral Model Governance",
+    "url": "/wiki/concepts/behavioralmodelgovernance/"
+  },
+  "BehavioralPredictionInterventionBoundary": {
+    "title": "Behavioral Prediction–Intervention Boundary",
+    "url": "/wiki/concepts/behavioralpredictioninterventionboundary/"
+  },
   "BehavioralSignalProcessing": {
     "title": "Behavioral Signal Processing",
     "url": "/wiki/concepts/behavioralsignalprocessing/"
@@ -48799,6 +48807,10 @@
     "title": "Human Authorship Premium",
     "url": "/wiki/concepts/humanauthorshippremium/"
   },
+  "HumanBehaviorModeling": {
+    "title": "Human Behavior Modeling",
+    "url": "/wiki/concepts/humanbehaviormodeling/"
+  },
   "HumanCapitalDevelopment": {
     "title": "Human Capital Development",
     "url": "/wiki/concepts/humancapitaldevelopment/"
@@ -67982,6 +67994,10 @@
   "MiriamCornell": {
     "title": "Miriam Cornell / 米里亚姆·康奈尔",
     "url": "/wiki/entities/miriamcornell/"
+  },
+  "MirrorParticle": {
+    "title": "Mirror Particle",
+    "url": "/wiki/entities/mirrorparticle/"
   },
   "MisappliedHistoricalAnalogy": {
     "title": "Misapplied Historical Analogy",
@@ -104879,6 +104895,10 @@
     "title": "Will Oremus",
     "url": "/wiki/entities/willoremus/"
   },
+  "WillSong": {
+    "title": "Will Song",
+    "url": "/wiki/entities/willsong/"
+  },
   "WillaRemus": {
     "title": "Willa Remus",
     "url": "/wiki/entities/willaremus/"
@@ -114126,6 +114146,10 @@
   "default-mp3-ywr3ahjkcgo-4373ce96943021ca49ae0133e4030078-81739952-default-mp3-ywr3ahjkcgo-4373ce96943021ca49ae0133e4030078-81739952": {
     "title": "Leadership Beyond Strategy With Pilar Mendiola Fernandez | Shekhar Natarajan",
     "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4373ce96943021ca49ae0133e4030078-81739952-default-mp3-ywr3ahjkcgo-4373ce96943021ca49ae0133e4030078-81739952/"
+  },
+  "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730": {
+    "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+    "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
   },
   "default-mp3-ywr3ahjkcgo-46737d7a8d9d9f10b8b002c9b1c7913a-43634634-default-mp3-ywr3ahjkcgo-46737d7a8d9d9f10b8b002c9b1c7913a-43634634": {
     "title": "AI, Education and the Fight for Equal Opportunity | Tara Chklovski x Shekhar Natarajan",

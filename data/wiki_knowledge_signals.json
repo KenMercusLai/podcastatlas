@@ -35557,6 +35557,38 @@
       "updated": "2026-11-17",
       "url": "/wiki/concepts/behavioralliedetectionlimits/"
     },
+    "BehavioralModelGovernance": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/behavioralmodelgovernance/"
+    },
+    "BehavioralPredictionInterventionBoundary": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/behavioralpredictioninterventionboundary/"
+    },
     "BeibeiDistrict": {
       "episode_count": 1,
       "show_count": 1,
@@ -159870,6 +159902,22 @@
       "updated": "2026-12-02",
       "url": "/wiki/concepts/humanauthorshippremium/"
     },
+    "HumanBehaviorModeling": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/concepts/humanbehaviormodeling/"
+    },
     "HumanCareAutomationBoundary": {
       "episode_count": 1,
       "show_count": 1,
@@ -228908,6 +228956,22 @@
       ],
       "updated": "2026-10-27",
       "url": "/wiki/entities/miriamcornell/"
+    },
+    "MirrorParticle": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/mirrorparticle/"
     },
     "MisappliedHistoricalAnalogy": {
       "episode_count": 1,
@@ -301817,9 +301881,9 @@
       "url": "/wiki/entities/sheikhjarrah/"
     },
     "ShekharNatarajan": {
-      "episode_count": 17,
+      "episode_count": 18,
       "show_count": 1,
-      "source_note_count": 17,
+      "source_note_count": 18,
       "sources": [
         {
           "episode_file": "128_default_tc [128_default_tc].md",
@@ -301939,9 +302003,16 @@
           "show": "Tomorrow, Today",
           "title": "THE HIDDEN THREATS TO OUR POWER, PORTS AND ENERGY SYSTEMS | Shekhar Natarajan x Honorebel S. Walker",
           "url": "/wiki/sources/defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
         }
       ],
-      "updated": "2026-11-27",
+      "updated": "2026-12-02",
       "url": "/wiki/entities/shekharnatarajan/"
     },
     "SheldonHeavyweight": {
@@ -334073,9 +334144,9 @@
       "url": "/wiki/entities/tomoegozen/"
     },
     "TomorrowToday": {
-      "episode_count": 17,
+      "episode_count": 18,
       "show_count": 1,
-      "source_note_count": 17,
+      "source_note_count": 18,
       "sources": [
         {
           "episode_file": "128_default_tc [128_default_tc].md",
@@ -334195,9 +334266,16 @@
           "show": "Tomorrow, Today",
           "title": "THE HIDDEN THREATS TO OUR POWER, PORTS AND ENERGY SYSTEMS | Shekhar Natarajan x Honorebel S. Walker",
           "url": "/wiki/sources/defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583-defaultmp3-ywr3ahjkcgo-88af56d4a4570dc2f86f2102752f8496-21472583/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
         }
       ],
-      "updated": "2026-11-27",
+      "updated": "2026-12-02",
       "url": "/wiki/entities/tomorrowtoday/"
     },
     "TomoyukiYamashita": {
@@ -354468,6 +354546,22 @@
       ],
       "updated": "2026-10-02",
       "url": "/wiki/entities/willoremus/"
+    },
+    "WillSong": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730 [default.mp3_ywr3ahjkcgo_4669b4ebcd0beb2f9e3f10c1dc474ba3_29072730].md",
+          "key": "default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730",
+          "show": "Tomorrow, Today",
+          "title": "WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan",
+          "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730/"
+        }
+      ],
+      "updated": "2026-12-02",
+      "url": "/wiki/entities/willsong/"
     },
     "WilliamBrydon": {
       "episode_count": 1,

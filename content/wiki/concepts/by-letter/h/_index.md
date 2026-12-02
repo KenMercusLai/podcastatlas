@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "h"
-wiki_total_pages: 11900
+wiki_total_pages: 11903
 wiki_pages:
   - key: "HuaxianEarthquake1556"
     title: "1556 Huaxian Earthquake / 1556年华县大地震"
@@ -1055,6 +1055,9 @@ wiki_pages:
   - key: "HumanAuthorshipPremium"
     title: "Human Authorship Premium"
     url: "/wiki/concepts/humanauthorshippremium/"
+  - key: "HumanBehaviorModeling"
+    title: "Human Behavior Modeling"
+    url: "/wiki/concepts/humanbehaviormodeling/"
   - key: "HumanCapitalDevelopment"
     title: "Human Capital Development"
     url: "/wiki/concepts/humancapitaldevelopment/"

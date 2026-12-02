@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730.md) — Tomorrow Today interview on behavior-specific AI, consumer research, reported advertising lift, prediction limits, consent, and manipulation risk.
 - [Remembering Warren Buffett's big bet](sources/default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969-default-mp3-ywr3ahjkcgo-35b8edb02351859cf250bf23706a0465-21496969.md) — Planet Money revisits Buffett's index-versus-hedge-fund wager, Bogle's retail index-fund case, fee compounding, and the difficulty of selecting exceptional managers in advance.
 - [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](sources/d7fb0d26-b036-4b72-89db-cbe5babc3e57-d7fb0d26-b036-4b72-89db-cbe5babc3e57.md) — 硅谷101对话OceanBase CTO杨传辉，讨论Agent驱动的数据库负载融合、数据分支、湖库弹性、确定性交易边界及开源全球化。
 - [When fisheries monitoring raises surveillance concerns](sources/tech-20261201-1201-mp-tech-pod-128-tech-20261201-1201-mp-tech-pod-128.md) — Marketplace Tech and Matthew Cutler on camera-and-GPS fisheries monitoring, privacy, operator costs, trust, and the limits of AI video review.
@@ -5467,6 +5468,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 ## Entities
+- [Will Song](entities/WillSong.md) — Mirror Particle co-founder explaining behavior-specific AI, commercial validation, personalization, and governance limits.
+- [Mirror Particle](entities/MirrorParticle.md) — Beta-stage company applying perception-and-context models to consumer research, packaging, and advertising.
 - [Carol Loomis](entities/CarolLoomis.md) — Fortune reporter and documentary witness presented as the biographer of Buffett's index-fund wager.
 - [Ted Seides](entities/TedSeides.md) — Hedge-fund counterparty whose belief in rare manager skill coexists with an ordinary-investor indexing recommendation.
 - [杨传辉 / Yang Chuanhui](entities/YangChuanhui.md) — OceanBase CTO connecting Agent-era database convergence, branching, transaction reliability, open source, and globalization.
@@ -20537,6 +20540,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Villanova University](entities/VillanovaUniversity.md) — Academic affiliation for Dina Weisberg's reported AI-fiction research.
 
 ## Concepts
+- [Human Behavior Modeling](concepts/HumanBehaviorModeling.md) — Prediction framework separating plausible persona language from validated action under perception and context.
+- [Behavioral Prediction–Intervention Boundary](concepts/BehavioralPredictionInterventionBoundary.md) — Boundary between estimating behavior and changing the decision environment to produce a response.
+- [Behavioral Model Governance](concepts/BehavioralModelGovernance.md) — Provenance, consent, access, validation, oversight, and recourse controls for behavioral inference and influence.
 - [Prospective Manager Selection](concepts/ProspectiveManagerSelection.md) — Difficulty of identifying before the outcome which active managers have repeatable, suitable, after-fee skill.
 - [Agent Database Workload Convergence / Agent数据库工作负载融合](concepts/AgentDatabaseWorkloadConvergence.md) — Pressure to integrate transaction, analytics, search, vector, multimodal, and context workloads for end-to-end Agent tasks.
 - [Agent Database Branching / Agent数据库分支](concepts/AgentDatabaseBranching.md) — Isolated logical data versions for testing, promoting, or discarding stateful Agent strategies.
