@@ -17048,6 +17048,36 @@
       "updated": "2026-08-29",
       "url": "/wiki/entities/alicefullwood/"
     },
+    "AliceInWonderland": {
+      "episode_count": 3,
+      "show_count": 2,
+      "source_note_count": 3,
+      "sources": [
+        {
+          "episode_file": "180.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（下） [975539611].md",
+          "key": "180-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-xia-975539611",
+          "show": "蜜獾吃书",
+          "title": "180.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（下）",
+          "url": "/wiki/sources/180-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-xia-975539611/"
+        },
+        {
+          "episode_file": "179.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（上） [975483805].md",
+          "key": "179-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-shang-975483805",
+          "show": "蜜獾吃书",
+          "title": "179.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（上）",
+          "url": "/wiki/sources/179-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-shang-975483805/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/aliceinwonderland/"
+    },
     "AliceWeidel": {
       "episode_count": 1,
       "show_count": 1,
@@ -90261,6 +90291,22 @@
       "updated": "2026-11-16",
       "url": "/wiki/entities/dodgecity/"
     },
+    "Dodo": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/dodo/"
+    },
     "DogBloodCase": {
       "episode_count": 3,
       "show_count": 1,
@@ -133927,9 +133973,9 @@
       "url": "/wiki/entities/georgescouthon/"
     },
     "GeorgesCuvier": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GLT1518892138 [GLT1518892138].md",
@@ -133937,9 +133983,16 @@
           "show": "The Rest Is History",
           "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
           "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "url": "/wiki/entities/georgescuvier/"
     },
     "GeorgesDanton": {
@@ -171067,9 +171120,9 @@
       "url": "/wiki/entities/invasionofpoland1939/"
     },
     "InvasiveSpeciesManagement": {
-      "episode_count": 4,
-      "show_count": 2,
-      "source_note_count": 4,
+      "episode_count": 5,
+      "show_count": 3,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "97.花粉症与人类：从尼安德特人（啊啾！）到空气净化器… [728113059].md",
@@ -171098,9 +171151,16 @@
           "show": "端聞 | 端傳媒新聞播客",
           "title": "「人人喊打」的八哥，與台灣的「外來物種」難題",
           "url": "/wiki/sources/wailai-bage-yeying-zhibo-yu-taiwan-wailai-wuzhong-nanti-db02e7aa04c129b49b1f36f750155b42/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
         }
       ],
-      "updated": "2026-09-09",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/invasivespeciesmanagement/"
     },
     "InvasiveSpeciesMoralization": {
@@ -173014,6 +173074,43 @@
       ],
       "updated": "2026-10-03",
       "url": "/wiki/concepts/islandconnectivitydevelopmentconstraint/"
+    },
+    "IslandExtinctionAfterHumanArrival": {
+      "episode_count": 4,
+      "show_count": 2,
+      "source_note_count": 4,
+      "sources": [
+        {
+          "episode_file": "120.蓝狐岛：伟大事业中的雄心与现实 [772998218].md",
+          "key": "120-lanhudao-weida-shiye-zhong-de-yexin-yu-xianshi-772998218",
+          "show": "蜜獾吃书",
+          "title": "120.蓝狐岛：伟大事业中的雄心与现实",
+          "url": "/wiki/sources/120-lanhudao-weida-shiye-zhong-de-yexin-yu-xianshi-772998218/"
+        },
+        {
+          "episode_file": "186.让你笑到头掉仍不忘思考，伟大的《消逝世界漫游指南》 [998655210].md",
+          "key": "186-rang-ni-xiao-dao-tou-diao-reng-bu-wang-sikao-weida-de-xiaoshi-shijie-manyou-zhinan-998655210",
+          "show": "蜜獾吃书",
+          "title": "186.让你笑到头掉仍不忘思考，伟大的《消逝世界漫游指南》",
+          "url": "/wiki/sources/186-rang-ni-xiao-dao-tou-diao-reng-bu-wang-sikao-weida-de-xiaoshi-shijie-manyou-zhinan-998655210/"
+        },
+        {
+          "episode_file": "59.克里特岛：阳光、海龟、神话和二战战场 [646904469].md",
+          "key": "59-kelitedao-yangguang-haigui-shenhua-he-erzhan-zhanchang-646904469",
+          "show": "蜜獾吃书",
+          "title": "59.克里特岛：阳光、海龟、神话和二战战场",
+          "url": "/wiki/sources/59-kelitedao-yangguang-haigui-shenhua-he-erzhan-zhanchang-646904469/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/islandextinctionafterhumanarrival/"
     },
     "IslandVariationEvolutionaryEvidence": {
       "episode_count": 1,
@@ -194895,6 +194992,36 @@
       ],
       "updated": "2026-08-29",
       "url": "/wiki/entities/lewisandclarkexpedition/"
+    },
+    "LewisCarroll": {
+      "episode_count": 3,
+      "show_count": 2,
+      "source_note_count": 3,
+      "sources": [
+        {
+          "episode_file": "180.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（下） [975539611].md",
+          "key": "180-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-xia-975539611",
+          "show": "蜜獾吃书",
+          "title": "180.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（下）",
+          "url": "/wiki/sources/180-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-xia-975539611/"
+        },
+        {
+          "episode_file": "179.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（上） [975483805].md",
+          "key": "179-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-shang-975483805",
+          "show": "蜜獾吃书",
+          "title": "179.爱丽丝梦游仙境：世界多荒诞，我也是自己的主宰（上）",
+          "url": "/wiki/sources/179-ailisi-mengyou-xianjing-shijie-duo-huangdan-wo-yeshi-ziji-de-zhuzai-shang-975483805/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/lewiscarroll/"
     },
     "LewisMerrill": {
       "episode_count": 1,
@@ -219829,9 +219956,9 @@
       "url": "/wiki/concepts/massdelusion/"
     },
     "MassExtinctionPlanetaryWarning": {
-      "episode_count": 2,
+      "episode_count": 3,
       "show_count": 1,
-      "source_note_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "GLT4328792494 [GLT4328792494].md",
@@ -219846,9 +219973,16 @@
           "show": "The Rest Is History",
           "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
           "url": "/wiki/sources/727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/massextinctionplanetarywarning/"
     },
     "MassInternetAdoption": {
@@ -220766,6 +220900,22 @@
       ],
       "updated": "2026-09-24",
       "url": "/wiki/entities/mauricepaleologue/"
+    },
+    "Mauritius": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/mauritius/"
     },
     "MausoleumCountyEliteRelocation": {
       "episode_count": 2,
@@ -254039,9 +254189,9 @@
       "url": "/wiki/concepts/passengerlineratrocitypropaganda/"
     },
     "PassengerPigeon": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GLT2770080110 [GLT2770080110].md",
@@ -254049,9 +254199,16 @@
           "show": "The Rest Is History",
           "title": "216. Pigeons",
           "url": "/wiki/sources/216-pigeons-glt2770080110/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
         }
       ],
-      "updated": "2026-10-01",
+      "updated": "2026-12-03",
       "url": "/wiki/entities/passengerpigeon/"
     },
     "PassionDiscoveryThroughEngagement": {
@@ -260520,9 +260677,9 @@
       "url": "/wiki/concepts/pigbutcheringscam/"
     },
     "Pigeon": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GLT2770080110 [GLT2770080110].md",
@@ -260530,9 +260687,16 @@
           "show": "The Rest Is History",
           "title": "216. Pigeons",
           "url": "/wiki/sources/216-pigeons-glt2770080110/"
+        },
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
         }
       ],
-      "updated": "2026-10-01",
+      "updated": "2026-12-03",
       "url": "/wiki/entities/pigeon/"
     },
     "PiggyLordOfTheFlies": {
@@ -288999,6 +289163,22 @@
       ],
       "updated": "2026-09-23",
       "url": "/wiki/entities/rodneyrobinson/"
+    },
+    "RoelantSavery": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "GLT3945549370 [GLT3945549370].md",
+          "key": "728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370",
+          "show": "The Rest Is History",
+          "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+          "url": "/wiki/sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/roelantsavery/"
     },
     "RogerAscham": {
       "episode_count": 1,

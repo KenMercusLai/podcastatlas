@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "r"
-wiki_total_pages: 14968
+wiki_total_pages: 14971
 wiki_pages:
   - key: "RugbyWorldCup1995"
     title: "1995 Rugby World Cup"
@@ -896,6 +896,9 @@ wiki_pages:
   - key: "RodoSayagues"
     title: "Rodo Sayagues"
     url: "/wiki/entities/rodosayagues/"
+  - key: "RoelantSavery"
+    title: "Roelant Savery"
+    url: "/wiki/entities/roelantsavery/"
   - key: "RogerLordOfTheFlies"
     title: "Roger / 罗杰（《蝇王》）"
     url: "/wiki/entities/rogerlordoftheflies/"

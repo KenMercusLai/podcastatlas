@@ -44556,3 +44556,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | 728. Age of Extinction: The Strangest Creature of All Time (Part 2)
+
+Added a [[TheRestIsHistory|The Rest Is History]] episode reconstructing the [[Dodo|dodo]] as a successful island-adapted pigeon rather than an evolutionary failure. Created [[Dodo]], [[Mauritius]], and [[RoelantSavery|Roelant Savery]], migrated [[LewisCarroll|Lewis Carroll]], [[AliceInWonderland|Alice's Adventures in Wonderland]], and [[IslandExtinctionAfterHumanArrival]] to synthesis-v1, and resynthesized [[Pigeon]], [[PassengerPigeon]], [[GeorgesCuvier]], [[MassExtinctionPlanetaryWarning]], and [[InvasiveSpeciesManagement]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: the dodo's large body, flightlessness, ground nesting, and low fear were successful adaptations to predator-light [[Mauritius]]. They became vulnerabilities only after hunting and introduced rats, pigs, macaques, and other animals rapidly changed the island baseline. Savery's painting, Tenniel's illustration, Carroll's Dodo, and Victorian adaptation rhetoric then converted this ecological disruption into a misleading stereotype of stupidity and deserved obsolescence.
+
+No settled contradiction was adopted. Savery's model, the word “dodo,” precise extinction chronology, reproductive behavior, passenger-pigeon population estimates, the slender-billed curlew's reported status, and the relative causal weight of hunting versus introduced species remain source-scoped. The imagined final dodo is explicitly literary reconstruction. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic. Global compaction ran because the age gate was due, and the renderer refreshed corpus counts to 5,336 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

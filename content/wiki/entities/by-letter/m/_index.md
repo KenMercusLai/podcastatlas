@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "m"
-wiki_total_pages: 14968
+wiki_total_pages: 14971
 wiki_pages:
   - key: "MarchOnWashington1963"
     title: "1963 March on Washington"
@@ -956,6 +956,9 @@ wiki_pages:
   - key: "MauricePaleologue"
     title: "Maurice Paléologue"
     url: "/wiki/entities/mauricepaleologue/"
+  - key: "Mauritius"
+    title: "Mauritius"
+    url: "/wiki/entities/mauritius/"
   - key: "Maveron"
     title: "Maveron"
     url: "/wiki/entities/maveron/"

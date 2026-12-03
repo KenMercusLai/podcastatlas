@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [728. Age of Extinction: The Strangest Creature of All Time (Part 2)](sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370.md) — The Rest Is History reconstructs the dodo as a successful Mauritian island pigeon and traces how hunting, introduced species, art, literature, and Victorian adaptation rhetoric shaped its extinction and reputation.
 - [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334.md) — 晚点聊访谈王小康，讨论证明过剩与理解稀缺、数学 taste、AI 原生审稿、职业冲击，以及 Euler Vertex 的知识治理设想。
 - [Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？](sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g.md) — 商业就是这样以佳明说明共享技术、专业用户、自有制造、渠道和收购如何把航空、航海、户外、运动与汽车等小众市场组合成规模化硬件业务。
 - [Prophet and loss: remembering Warren Buffett](sources/prophet-and-loss-remembering-warren-buffett.md) — Economist Podcasts on Buffett and Berkshire's compounding system, China-North Korea nuclear diplomacy, and wine's global material and commercial history.
@@ -5471,6 +5472,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 ## Entities
+- [Dodo](entities/Dodo.md) — Extinct Mauritian pigeon whose island adaptations became vulnerable under hunting and introduced-species disruption.
+- [Mauritius](entities/Mauritius.md) — Volcanic Indian Ocean island whose isolation shaped the dodo and whose colonial route use transformed its ecology.
+- [Roelant Savery](entities/RoelantSavery.md) — Painter whose influential 1626 dodo image helped define the species' later visual stereotype.
 - [Wang Xiaokang / 王小康](entities/WangXiaokang.md) — Mathematician and entrepreneur framing AI-era mathematics around proof abundance, scarce understanding, research taste, and knowledge governance.
 - [Euler Vertex](entities/EulerVertex.md) — Project proposed to map machine mathematical progress against human understanding and organize expert explanation and teaching.
 - [Kathleen Burk](entities/KathleenBurk.md) — Historian whose reviewed Wine: A Global History connects everyday drinking, trade, taxation, storage technology, and declining consumption.

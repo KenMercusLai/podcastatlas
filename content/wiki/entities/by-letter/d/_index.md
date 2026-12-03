@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "d"
-wiki_total_pages: 14968
+wiki_total_pages: 14971
 wiki_pages:
   - key: "DictionaryOfTheEnglishLanguage"
     title: "A Dictionary of the English Language"
@@ -965,6 +965,9 @@ wiki_pages:
   - key: "DodgeCity"
     title: "Dodge City"
     url: "/wiki/entities/dodgecity/"
+  - key: "Dodo"
+    title: "Dodo"
+    url: "/wiki/entities/dodo/"
   - key: "Dolby"
     title: "Dolby"
     url: "/wiki/entities/dolby/"

@@ -4,10 +4,10 @@ schema_version: 1
 generated: true
 synthesis_source: compact
 last_updated: 2026-11-23
-as_of_overview_commit: 2a5156c5a9c991fd1f2d0a947ea1c95ddb502a9b
+as_of_overview_commit: 1aad385c36451ef199978a9b5bf4b18bce6cf688
 summary: "Durable knowledge and value are systems problems: capability matters when evidence, infrastructure, economics, institutions, judgment, and implementation stay aligned."
-episode_count: 5328
-source_count: 5328
+episode_count: 5336
+source_count: 5336
 paragraph_count: 812
 topic_count: 9
 ---
@@ -36,7 +36,7 @@ AI value emerges from a coupled stack of compute, power, memory, data, models, r
 
 ### Business and Markets
 
-Durable business value depends on demand quality, cash flow, unit economics, capital structure, governance, distribution, execution, and price paid, while financing loops, concentrated demand, valuation stories, and founder dependence require independent evidence.
+Durable business value depends on demand quality, cash flow, unit economics, capital structure, governance, distribution, execution, and price paid, while concentrated demand, financing loops, valuation stories, and founder dependence require independent evidence.
 
 - [[504-lin-xingzhi-xinbao-yu-xianggang-jingji-huangjin-niandai-lsqh0b2fi11uc5udp330ibwuyih|Episode 504]] adds a financial-media market case: [[HongKongEconomicJournal|《信报》]] created value through [[FinancialCommentaryKnowledgeTranslation]], joining markets to economics, institutions, policy, and international affairs in accessible Chinese, while [[LuoYoumei|骆友梅]]'s organizational work and [[AdvertiserPressureEditorialIndependence]] show that public knowledge requires both editorial judgment and a business able to absorb pressure. Evidence: [[504-lin-xingzhi-xinbao-yu-xianggang-jingji-huangjin-niandai-lsqh0b2fi11uc5udp330ibwuyih]], [[HongKongEconomicJournal]], [[FinancialCommentaryKnowledgeTranslation]], [[LinXingzhi]], [[LuoYoumei]], [[AdvertiserPressureEditorialIndependence]], [[ZhangWuchang]], [[LiKaShing]], [[LiTzarKai]].
 - [[defaultmp3-ywr3ahjkcgo-e89a7f2ce2a2debd81a21c8497515090-80330029-defaultmp3-ywr3ahjkcgo-e89a7f2ce2a2debd81a21c8497515090-80330029|The Natalia Olson interview]] adds that public institutions can shape markets through demand and network rules: [[PublicProcurementAsMarketCatalyst]] can give smaller or excluded suppliers revenue-bearing contracts, while [[LastMileNetworkConsolidation]] can separate upstream competition from duplicated physical routes when shared data, capacity, and accountability make consolidation workable. Evidence: [[defaultmp3-ywr3ahjkcgo-e89a7f2ce2a2debd81a21c8497515090-80330029-defaultmp3-ywr3ahjkcgo-e89a7f2ce2a2debd81a21c8497515090-80330029]], [[PublicProcurementAsMarketCatalyst]], [[LastMileNetworkConsolidation]], [[PolicyLeverageForSystemChange]].

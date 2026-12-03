@@ -5,7 +5,8 @@ tags: [mass-extinction, dinosaurs, climate-change, planetary-risk, environmental
 sources:
   - 109-dinosaurs-glt4328792494
   - 727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138
-last_updated: 2026-11-30
+  - 728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370
+last_updated: 2026-12-03
 knowledge_schema: synthesis-v1
 ---
 
@@ -21,6 +22,8 @@ Mass extinction as planetary warning is the use of past abrupt biological catast
 
 [[727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138]] moves the analogy from prospective warning toward deep human ecological history. It compares global human expansion with an asteroid because human arrival repeatedly preceded severe large-animal loss, but its actual mechanism is gradual and interactive: hunting, fire, habitat alteration, prey depletion, possible disease, and climatic stress act through vulnerable populations.
 
+The [[Dodo|dodo]] corrects moralized extinction stories: the bird flourished under Mauritian conditions for millions of years, and its rapid loss followed hunting and introduced-species disruption rather than inherent stupidity. Moa, great auk, [[PassengerPigeon|passenger pigeon]], and slender-billed curlew comparisons extend the warning from remote islands to continental abundance and contemporary loss. [[728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370]]
+
 The analogy is morally and culturally powerful, but it is not a literal equivalence. An impact event, late-Pleistocene human expansion, and modern industrial environmental change differ in mechanism, time scale, intention, evidence, and available capacity for mitigation.
 
 ## Key Claims
@@ -31,6 +34,7 @@ The analogy is morally and culturally powerful, but it is not a literal equivale
 - Modern dinosaur imagery increasingly links extinction to climate anxiety, planetary limits, and human hubris.
 - Human-caused ecological disruption can be cumulative, geographically uneven, and mediated through demography rather than one abrupt event.
 - Human agency makes present risk ethically different from an asteroid because causes can be understood and some harms can be reduced.
+- Extinction stories can conceal causation when cultural stereotypes blame supposedly obsolete animals rather than abrupt human disruption.
 
 ## Evidence
 
@@ -46,6 +50,11 @@ The analogy is morally and culturally powerful, but it is not a literal equivale
 ### Demographic and geographic qualification
 
 - [[727-age-of-extinction-the-last-beast-of-the-ice-age-part-1-glt1518892138]] emphasizes uneven continental loss, long coexistence, earlier climatic survival, slow megafaunal reproduction, and flexible human prey switching rather than one instantaneous global catastrophe.
+- [[728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370]] contrasts the restricted dodo with the formerly enormous passenger-pigeon population, showing that vulnerability can arise through different demographic and geographic pathways.
+
+### Cultural blame and causal recovery
+
+- [[728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370]] traces how art, literature, and Victorian adaptation rhetoric turned the dodo into a failed-animal stereotype before modern ecological reconstruction restored the role of hunting and introduced predators.
 
 ## Counterevidence & Qualifications
 
@@ -54,11 +63,14 @@ The analogy is morally and culturally powerful, but it is not a literal equivale
 - Human arrival correlations and archaeological kill evidence do not independently settle the magnitude of human causation in every region.
 - The episode's focus on catastrophe can understate slower ecological change, uneven vulnerability, and the political distribution of both causes and harms.
 - Specific impact chronology, megafaunal loss rates, arrival dates, and causal contributions are summarized at popular-history level rather than independently evaluated here.
+- The newer source's dodo chronology, introduced-species weighting, passenger-pigeon abundance, and slender-billed curlew status remain episode-reported rather than independently verified here.
 
 ## What Changed
 
 - Extended the “humanity as asteroid” analogy from industrial warning to prehistoric megafaunal loss.
 - Reframed human ecological disruption as cumulative and multicausal rather than physically impact-like.
+- Added the dodo as a case where cultural ridicule obscured evolutionary success and external disruption.
+- Extended the warning from island specialization to extinction despite continental abundance.
 
 ## Related Concepts
 
@@ -68,3 +80,5 @@ The analogy is morally and culturally powerful, but it is not a literal equivale
 - [[DinosaurAsLivingAnimal]] - animal-centered view that makes extinction a loss of living diversity rather than an abstract spectacle.
 - [[LatePleistoceneMegafaunalExtinction]] - deep-history case for interacting climate, habitat, demography, and human pressure.
 - [[HumanApexPredation]] - collective and technological mechanism behind part of the human-impact analogy.
+- [[IslandExtinctionAfterHumanArrival]] - island mechanism combining adaptation, hunting, introduced species, and demographic fragility.
+- [[InvasiveSpeciesManagement]] - prevention and intervention framework motivated by losses that cannot be reversed after extinction.
