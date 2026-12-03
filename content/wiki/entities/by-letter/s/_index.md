@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "s"
-wiki_total_pages: 14977
+wiki_total_pages: 14979
 wiki_pages:
   - key: "StatenIslandSecession1993"
     title: "1993 Staten Island Secession Referendum"
@@ -1097,6 +1097,9 @@ wiki_pages:
   - key: "SimoneDeBeauvoir"
     title: "Simone de Beauvoir / 西蒙娜·德·波伏娃"
     url: "/wiki/entities/simonedebeauvoir/"
+  - key: "SimpleKaul"
+    title: "Simple Kaul"
+    url: "/wiki/entities/simplekaul/"
   - key: "SimplyInsured"
     title: "Simply Insured"
     url: "/wiki/entities/simplyinsured/"

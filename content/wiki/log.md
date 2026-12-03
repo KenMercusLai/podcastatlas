@@ -44620,3 +44620,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan
+
+Added a [[TomorrowToday]] interview with [[ChaitannyaChaudhry]] and [[SimpleKaul]] on theatre, modelling, auditions, film and television work, uncertain employment, hospitality, service, AI, and digital attention. Created qualified profiles for both guests plus [[TelevisionAsActingTraining]] and [[RejectionAsRoleFitInformation]], then resynthesized [[TomorrowToday]] and [[ShekharNatarajan]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: acting careers combine preparation, unpaid search, allocated opportunity, repeated production, and recovery from outcomes that are only partly controllable. High-volume television can train dialogue, speed, continuity, camera awareness, and responsibility to a wider crew, while a lost role often reports local production fit rather than global artistic worth. That reframing remains compatible with genuine suitability gaps, useful feedback, emotional distress, financial pressure, and structural bias.
+
+No settled contradiction was adopted. The source title identifies Chaitannya Chaudhry, while the supplied body repeatedly calls the male guest “Dhruv”; the wiki follows the explicit title identity and records the inconsistency rather than creating a false entity. Career chronology, casting reasons, company growth, funding, immigration, production practice, likeness law, AI substitution, and spiritual interpretations remain source-scoped because the supplied file is a structured summary rather than a transcript, contract, legal analysis, business record, or capability evaluation. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,340 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

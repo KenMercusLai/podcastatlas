@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3991
+topic_total_pages: 3992
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -10860,6 +10860,9 @@ topic_sources:
   - key: "even-more-maximum-pressure-sanctions-on-iran-6a8d6a9b66c4a1e81a4c86a9"
     title: "Even-more-maximum pressure: sanctions on Iran"
     url: "/wiki/sources/even-more-maximum-pressure-sanctions-on-iran-6a8d6a9b66c4a1e81a4c86a9/"
+  - key: "default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578"
+    title: "FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan"
+    url: "/wiki/sources/default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578/"
   - key: "tech-20260107-0107-mp-tech-pod-128-tech-20260107-0107-mp-tech-pod-128"
     title: "Farming in the digital age"
     url: "/wiki/sources/tech-20260107-0107-mp-tech-pod-128-tech-20260107-0107-mp-tech-pod-128/"

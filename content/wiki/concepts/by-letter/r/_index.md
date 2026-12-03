@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "r"
-wiki_total_pages: 11909
+wiki_total_pages: 11911
 wiki_pages:
   - key: "RabiesExposurePostExposureCare"
     title: "Rabies Exposure and Post-Exposure Care / 狂犬病暴露与暴露后处置"
@@ -524,6 +524,9 @@ wiki_pages:
   - key: "RejectedCounselDefectionCascade"
     title: "Rejected Counsel Defection Cascade / 进言拒绝叛逃级联"
     url: "/wiki/concepts/rejectedcounseldefectioncascade/"
+  - key: "RejectionAsRoleFitInformation"
+    title: "Rejection as Role-Fit Information"
+    url: "/wiki/concepts/rejectionasrolefitinformation/"
   - key: "RejectionTolerancePractice"
     title: "Rejection Tolerance Practice"
     url: "/wiki/concepts/rejectiontolerancepractice/"

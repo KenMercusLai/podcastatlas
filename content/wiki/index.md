@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578.md) — Tomorrow Today interview on theatre, auditions, television as intensive acting practice, role-fit rejection, routine, hospitality, service, AI likeness risk, and digital attention.
 - [Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)](sources/vmp8553671103-vmp8553671103.md) — How I Built This traces Kathleen King from farm-stand cookies through loss of control at Kathleen’s Bake Shop to Tate’s margin-focused, forecast-led restart and reported $500 million acquisition.
 - [728. Age of Extinction: The Strangest Creature of All Time (Part 2)](sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370.md) — The Rest Is History reconstructs the dodo as a successful Mauritian island pigeon and traces how hunting, introduced species, art, literature, and Victorian adaptation rhetoric shaped its extinction and reputation.
 - [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334.md) — 晚点聊访谈王小康，讨论证明过剩与理解稀缺、数学 taste、AI 原生审稿、职业冲击，以及 Euler Vertex 的知识治理设想。
@@ -11465,6 +11466,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Andy Stalman](entities/AndyStalman.md) — Branding strategist and entrepreneur whose Tomorrow Today interview frames brand as identity, behavior, culture, AI readiness, and human meaning.
 - [Shekhar Natarajan](entities/ShekharNatarajan.md) — Tomorrow Today host and narrator connecting biography to survival, institutions, cognitive difference, leadership, authorship, and accountable AI.
 - [Tomorrow Today](entities/TomorrowToday.md) — Podcast joining long-form interviews and a short dramatized narrative to business, resilience, cognition, creative labor, AI, and human meaning.
+- [Chaitannya Chaudhry](entities/ChaitannyaChaudhry.md) — Actor whose Tomorrow Today interview links nonlinear career development, television craft, routine, friendship, and AI likeness concerns.
+- [Simple Kaul](entities/SimpleKaul.md) — Actor and hospitality entrepreneur whose Tomorrow Today interview links theatre, opportunity search, role fit, service, and digital attention.
 - [Juan Verde](entities/JuanVerde.md) — Diplomat and sustainability strategist connecting generosity, public service, responsible commerce, long-term competitiveness, and dignity-aware AI transition.
 - [Al Gore](entities/AlGore.md) — U.S. political and climate leader presented by Juan Verde as a climate-awareness advocate and source of the business-case lesson for sustainability.
 - [Araceli Segarra](entities/AraceliSegarra.md) — Mountaineer and Tomorrow Today guest whose Everest account connects fear, uncertainty, team trust, rescue, resilience, and AI-era judgment.
@@ -23870,6 +23873,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Protopia](concepts/Protopia.md) — Story of an imperfect but meaningfully better future that can orient present action.
 - [Sedentary Behavior Interruption / 久坐中断与姿势切换](concepts/SedentaryBehaviorInterruption.md) — Multi-system workplace-health principle of breaking fixed posture through movement, ankle pumping, hydration or toilet breaks, visual rest, and gradual strength-building.
 - [Acting Opportunity Readiness](concepts/ActingOpportunityReadiness.md) — Distinction between training to use an acting opportunity and controlling access, casting, networks, or type-breaking roles.
+- [Television as Acting Training](concepts/TelevisionAsActingTraining.md) — High-volume production as repeated practice in dialogue, speed, continuity, camera craft, and collective reliability.
+- [Rejection as Role-Fit Information](concepts/RejectionAsRoleFitInformation.md) — Casting outcomes treated as local compatibility evidence rather than a total verdict on personal or artistic worth.
 - [Microplastic Human-Health Evidence](concepts/MicroplasticHumanHealthEvidence.md) — Evidence ladder separating particle detection, mechanisms, associations, and causal human disease claims.
 - [Microplastic Exposure Reduction](concepts/MicroplasticExposureReduction.md) — Precautionary hierarchy for heated plastic, bottled water, food contact, filtration, and bounded excretion claims.
 - [Wartime Constitutional Monarchy Collapse](concepts/WartimeConstitutionalMonarchyCollapse.md) — Process joining military failure, executive obstruction or duplicity, economic distress, institutional paralysis, and armed popular mobilization.

@@ -5,7 +5,7 @@ description: "Literature, media, art, film, music, books, education, sport, and 
 outputs: ["html"]
 topic_page: true
 topic_key: "culture"
-topic_total_pages: 3845
+topic_total_pages: 3846
 topic_concepts:
   - key: "SeventyMillimeterFilmProjection"
     title: "70mm Film Projection"
@@ -4802,6 +4802,9 @@ topic_entities:
   - key: "CesarMillan"
     title: "Cesar Millan"
     url: "/wiki/entities/cesarmillan/"
+  - key: "ChaitannyaChaudhry"
+    title: "Chaitannya Chaudhry"
+    url: "/wiki/entities/chaitannyachaudhry/"
   - key: "CharlesJohnson"
     title: "Charles Johnson"
     url: "/wiki/entities/charlesjohnson/"

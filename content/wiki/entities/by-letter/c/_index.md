@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "c"
-wiki_total_pages: 14977
+wiki_total_pages: 14979
 wiki_pages:
   - key: "Chicago1968DemocraticConvention"
     title: "1968 Democratic National Convention in Chicago"
@@ -650,6 +650,9 @@ wiki_pages:
   - key: "Chagee"
     title: "Chagee / 霸王茶姬"
     url: "/wiki/entities/chagee/"
+  - key: "ChaitannyaChaudhry"
+    title: "Chaitannya Chaudhry"
+    url: "/wiki/entities/chaitannyachaudhry/"
   - key: "Chalcuchima"
     title: "Chalcuchima"
     url: "/wiki/entities/chalcuchima/"

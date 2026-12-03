@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "t"
-wiki_total_pages: 11909
+wiki_total_pages: 11911
 wiki_pages:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -407,6 +407,9 @@ wiki_pages:
   - key: "TeenagerHistoricalIdentity"
     title: "Teenager as Historical Identity"
     url: "/wiki/concepts/teenagerhistoricalidentity/"
+  - key: "TelevisionAsActingTraining"
+    title: "Television as Acting Training"
+    url: "/wiki/concepts/televisionasactingtraining/"
   - key: "TelevisionSyndicationEconomics"
     title: "Television Syndication Economics"
     url: "/wiki/concepts/televisionsyndicationeconomics/"
