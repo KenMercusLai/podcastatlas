@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3990
+topic_total_pages: 3991
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -2794,6 +2794,9 @@ topic_concepts:
   - key: "GovernanceFirstLegalAI"
     title: "Governance-First Legal AI"
     url: "/wiki/concepts/governancefirstlegalai/"
+  - key: "GovernedDecisionRecords"
+    title: "Governed Decision Records"
+    url: "/wiki/concepts/governeddecisionrecords/"
   - key: "GovernedPublicSafetyTechnology"
     title: "Governed Public-Safety Technology"
     url: "/wiki/concepts/governedpublicsafetytechnology/"

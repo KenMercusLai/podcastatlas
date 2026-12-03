@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "s"
-wiki_total_pages: 14971
+wiki_total_pages: 14974
 wiki_pages:
   - key: "StatenIslandSecession1993"
     title: "1993 Staten Island Secession Referendum"
@@ -656,6 +656,9 @@ wiki_pages:
   - key: "SerenaDugan"
     title: "Serena Dugan"
     url: "/wiki/entities/serenadugan/"
+  - key: "Sereno"
+    title: "Sereno"
+    url: "/wiki/entities/sereno/"
   - key: "Seres"
     title: "Seres / 赛力斯"
     url: "/wiki/entities/seres/"
@@ -1832,6 +1835,9 @@ wiki_pages:
   - key: "StephenWestaby"
     title: "Stephen Westaby / 史蒂芬·维斯塔比"
     url: "/wiki/entities/stephenwestaby/"
+  - key: "StephenWittem"
+    title: "Stephen Wittem"
+    url: "/wiki/entities/stephenwittem/"
   - key: "SteveShiDiFuShuoHost"
     title: "Steve (史蒂夫说 host)"
     url: "/wiki/entities/steveshidifushuohost/"

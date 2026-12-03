@@ -8,8 +8,9 @@ sources:
   - e248-yi-ge-cui-fahuo-ai-yao-paotong-260-bu-he-ali-lingyang-pengxinyu-liaoliao-zhongguoshi-fde-9e923c4c-1c87-499b-90a4-9a21cc83e4b1
   - 272-cong-feishu-jizuo-dao-agent-youxian-doubao-gongzuo-all-in-one-jinzhui-workbuddy-lqmfcnfkkhoxt440qy26vwpnvswp
   - audio-99-alighodsi-databricks-audio-99-alighodsi-databricks
+  - ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down
 knowledge_schema: synthesis-v1
-last_updated: 2026-11-18
+last_updated: 2026-12-03
 ---
 
 # Enterprise Operational Memory
@@ -26,6 +27,8 @@ Operational memory is useful to an office agent only when the product can access
 
 A continuously updated ontology is the more integrated version of the same substrate. [[DatabricksGenie]] is described as connecting employees, reporting lines, projects, emails, meetings, documents, metrics, and decisions so the system can reuse context across management questions instead of starting over. The concept therefore means more than “the enterprise has memory somewhere”: the agent must be able to consume a governed, linked, current representation of how the company operates.
 
+A knowledge-lifecycle layer further requires operational memory to preserve not only current procedures but also distinct record types, decision provenance, supersession, and change history. The [[CompanyBrain]] framing in [[ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down|Data Science With Sam EP55]] also sharpens selection: messages and documents are not equally important, so graph relationships and company-specific significance may help retrieval if they are evaluated and governed rather than assumed to be accurate.
+
 ## Key Claims
 
 - Agents need business objects, workflows, rules, context, and historical exceptions before they can act on enterprise systems.
@@ -34,7 +37,7 @@ A continuously updated ontology is the more integrated version of the same subst
 - A linked organizational ontology can turn scattered records into reusable context for cross-functional analysis.
 - AI can accelerate data cleaning and support-library construction, but it does not remove the need for data governance.
 - First-party context can be more actionable than third-party connector lists because identity and permissions are already integrated.
-- Weak operational memory turns "use AI" into a vague transformation request that FDE teams must first translate.
+- Weak operational memory turns "use AI" into a vague transformation request; decision authorship, rationale, supersession, and change history make that memory more useful when later systems must understand why the organization acted.
 
 ## Evidence
 
@@ -44,6 +47,7 @@ A continuously updated ontology is the more integrated version of the same subst
 - **Connector and permission layer:** [[272-cong-feishu-jizuo-dao-agent-youxian-doubao-gongzuo-all-in-one-jinzhui-workbuddy-lqmfcnfkkhoxt440qy26vwpnvswp]] reports that Doubao Work's Feishu context access is smoother than some cross-product connector paths, while WorkBuddy and Qwen Office comparisons turn usable context into a competitive variable.
 - **Readiness constraint:** [[272-cong-feishu-jizuo-dao-agent-youxian-doubao-gongzuo-all-in-one-jinzhui-workbuddy-lqmfcnfkkhoxt440qy26vwpnvswp]] argues that office-agent adoption depends on whether enterprises have enough digitized workflow and data for agents to act on.
 - **Organizational ontology:** [[audio-99-alighodsi-databricks-audio-99-alighodsi-databricks]] describes Genie linking people, structure, projects, communications, documents, metrics, decisions, and customer requests for repeated management analysis.
+- **Governed decision memory:** [[ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down]] distinguishes decisions, issues, goals, policies, and commitments while adding provenance, supersession, permissions, audit trails, and significance-based retrieval.
 
 ## Counterevidence & Qualifications
 
@@ -51,12 +55,13 @@ A continuously updated ontology is the more integrated version of the same subst
 - First-party context advantage can become lock-in or permission risk if governance is weak.
 - The sources do not prove that operational memory alone creates willingness to pay; harness quality, model quality, reviewability, and business outcomes still matter.
 - A comprehensive ontology can increase surveillance, classification, and insider-risk exposure; the Databricks source does not independently validate its management judgments or explain employee consent and purpose limits.
+- The EP55 source does not demonstrate that all tacit knowledge can be elicited, that graph retrieval or significance scoring improves results, or that comprehensive decision histories avoid chilling effects, stale rationale, and contested interpretation.
 
 ## What Changed
 
-- Added a continuously updated organizational ontology as the linked form of enterprise memory.
-- Connected reusable company context to management analysis across structure, engineering, meetings, customers, and decisions.
-- Added workforce privacy and classification validity as explicit limits on memory completeness.
+- Added versioned decision provenance and supersession to the operational-memory substrate.
+- Distinguished significant structured memory from indiscriminate message and document capture.
+- Added incomplete elicitation, chilling effects, and contested interpretation as explicit limits.
 
 ## Related Concepts
 
@@ -70,6 +75,8 @@ A continuously updated ontology is the more integrated version of the same subst
 - [[AIOfficeAgent]] - office-agent product category that consumes this memory.
 - [[DatabricksGenie]] - organizational-ontology implementation described in the Databricks source.
 - [[AgenticManagementAnalytics]] - management use of linked operational memory.
+- [[CompanyBrain]] - governed representation that structures and retrieves operational memory.
+- [[GovernedDecisionRecords]] - provenance and supersession layer for organizational decisions.
 - [[EnterpriseAIDeploymentBottlenecks]] - framework in which missing context is one of four adoption barriers.
 - [[Feishu]] - collaboration-suite example of captured workplace context.
 - [[DingTalk]] - collaboration-suite comparator in the sources.

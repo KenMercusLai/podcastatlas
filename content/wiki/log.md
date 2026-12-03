@@ -44572,3 +44572,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten
+
+Added a [[DataScienceWithSam]] interview with [[StephenWittem]] on turning undocumented operational knowledge into governed context for AI. Created qualified profiles for Wittem, [[ConscienceAI|Conscience]], and [[Sereno]], added [[CompanyBrain]], [[GovernedDecisionRecords]], and [[BottomUpAIExperimentation]], then resynthesized [[EnterpriseOperationalMemory]] from its complete preserved evidence inventory before appending the new source once.
+
+Core synthesis: enterprise AI can fail because company-specific pricing logic, exceptions, procedures, and decision reasoning were never captured, not because the underlying model lacks general intelligence. A useful company brain therefore begins with process mapping and expert elicitation, distinguishes decisions, issues, goals, policies, and commitments, preserves provenance and supersession, and applies relevance, permissions, and auditability rather than treating every message as equally useful knowledge. Smaller firms can learn through bounded employee experiments, but promotion into shared infrastructure requires ownership, evaluation, data boundaries, and maintenance.
+
+No settled contradiction was adopted. The source title spells the guest's surname “Whitten,” while the body repeatedly uses “Wittem”; the wiki follows the body and records the discrepancy. Sereno's retrieval quality, token savings, deterministic behavior, governance effectiveness, launch timing, and business impact remain source-scoped because the supplied file is a structured summary rather than a transcript, architecture, benchmark, customer deployment, security review, or independent evaluation. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,337 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

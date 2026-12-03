@@ -40601,6 +40601,22 @@
       "updated": "2026-09-08",
       "url": "/wiki/concepts/bottledwaterchannelfragmentation/"
     },
+    "BottomUpAIExperimentation": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/bottomupaiexperimentation/"
+    },
     "BotulinumToxinInjectionSafety": {
       "episode_count": 1,
       "show_count": 1,
@@ -67299,6 +67315,22 @@
       "updated": "2026-10-03",
       "url": "/wiki/concepts/companionrobots/"
     },
+    "CompanyBrain": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/companybrain/"
+    },
     "ComparativeDeindustrialization": {
       "episode_count": 1,
       "show_count": 1,
@@ -69050,6 +69082,22 @@
       ],
       "updated": "2026-11-17",
       "url": "/wiki/entities/conradkellen/"
+    },
+    "ConscienceAI": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/conscienceai/"
     },
     "ConscienceFormationUnderDictatorship": {
       "episode_count": 1,
@@ -106478,9 +106526,9 @@
       "url": "/wiki/concepts/enterpriseopenweightdeployment/"
     },
     "EnterpriseOperationalMemory": {
-      "episode_count": 5,
-      "show_count": 4,
-      "source_note_count": 5,
+      "episode_count": 6,
+      "show_count": 5,
+      "source_note_count": 6,
       "sources": [
         {
           "episode_file": "270.大厂押注AI办公，飞书和钉钉却先成了配角 [lmb4DgcgOv3mR4CN7ciKBgHpfrO4].md",
@@ -106516,9 +106564,16 @@
           "show": "All-In with Chamath, Jason, Sacks & Friedberg",
           "title": "Databricks CEO: AGI Is Already Here, Why Companies Are Behind, and the Superintelligence Debate",
           "url": "/wiki/sources/audio-99-alighodsi-databricks-audio-99-alighodsi-databricks/"
+        },
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/enterpriseoperationalmemory/"
     },
     "EnterpriseOwnedModels": {
@@ -137872,6 +137927,22 @@
       ],
       "updated": "2026-09-21",
       "url": "/wiki/concepts/governancenormalizationparadox/"
+    },
+    "GovernedDecisionRecords": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/governeddecisionrecords/"
     },
     "GovernedPublicSafetyTechnology": {
       "episode_count": 1,
@@ -299758,6 +299829,22 @@
       "updated": "2026-10-10",
       "url": "/wiki/entities/serbia/"
     },
+    "Sereno": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/sereno/"
+    },
     "SergeLaurent": {
       "episode_count": 1,
       "show_count": 1,
@@ -316052,6 +316139,22 @@
       ],
       "updated": "2026-11-15",
       "url": "/wiki/entities/stephensmithbuildingpolicy/"
+    },
+    "StephenWittem": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "1130 [1130].md",
+          "key": "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down",
+          "show": "Data Science With Sam",
+          "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+          "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/stephenwittem/"
     },
     "SteppeExpeditionLogistics": {
       "episode_count": 1,

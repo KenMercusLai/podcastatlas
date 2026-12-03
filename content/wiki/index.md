@@ -5471,6 +5471,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38](sources/1e03a6d6-d1cb-479b-b671-5e97dc9289e0-1e03a6d6-d1cb-479b-b671-5e97dc9289e0.md) — What's Next 与 Next Token 年终串台，讨论 Personal Agent、模型组合、中外生态、AI 供给同质化及信任与服务型创业。
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
+- [EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten](sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down.md) — Data Science With Sam interview on governed company knowledge, versioned decisions, graph retrieval, permissions, and bottom-up AI experimentation.
+
 ## Entities
 - [Dodo](entities/Dodo.md) — Extinct Mauritian pigeon whose island adaptations became vulnerable under hunting and introduced-species disruption.
 - [Mauritius](entities/Mauritius.md) — Volcanic Indian Ocean island whose isolation shaped the dodo and whose colonial route use transformed its ecology.
@@ -20549,6 +20551,10 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Dina Weisberg](entities/DinaWeisberg.md) — Villanova researcher studying reader preference for and detection of AI-generated fiction.
 - [Villanova University](entities/VillanovaUniversity.md) — Academic affiliation for Dina Weisberg's reported AI-fiction research.
 
+- [Stephen Wittem](entities/StephenWittem.md) — Conscience founder and CEO describing process mapping, organizational knowledge capture, governed retrieval, and incremental AI adoption.
+- [Conscience (AI company)](entities/ConscienceAI.md) — Enterprise-AI company developing Sereno as a governed organizational context layer.
+- [Sereno](entities/Sereno.md) — Conscience product for structured company memory, relational retrieval, significance, permissions, and audit history.
+
 ## Concepts
 - [Niche Market Portfolio](concepts/NicheMarketPortfolio.md) — Strategy that combines many limited specialist markets through shared technology, users, operations, channels, and acquisitions.
 - [Insurance Float](concepts/InsuranceFloat.md) — Premium capital held before claims are paid, creating investable timing value alongside continuing insurance obligations.
@@ -32578,5 +32584,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [AI Capability Democratization Paradox](concepts/AICapabilityDemocratizationParadox.md) — Why symmetric AI productivity can expand supply and compress differentiation faster than user demand grows.
 - [Personal Agent Service Aggregation](concepts/PersonalAgentServiceAggregation.md) — Personal agents as cross-service interfaces that learn preferences while calling travel, food, shopping, and mobility platforms.
 - [AI Fiction Preference](concepts/AIFictionPreference.md) — Divergence between readers' immediate response to generated prose and the value they assign to perceived human authorship.
+
+- [Company Brain](concepts/CompanyBrain.md) — Governed, retrievable representation of company procedures, decisions, goals, policies, issues, commitments, and history.
+- [Governed Decision Records](concepts/GovernedDecisionRecords.md) — Organizational decisions preserved with provenance, authority, rationale, supersession, permissions, and outcomes.
+- [Bottom-Up AI Experimentation](concepts/BottomUpAIExperimentation.md) — Employee-led testing of bounded AI workflows before useful prototypes are promoted into shared systems.
 
 ## Syntheses

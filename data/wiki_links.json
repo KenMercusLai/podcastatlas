@@ -16623,6 +16623,10 @@
     "title": "Bottled Water Portfolio Spinout",
     "url": "/wiki/concepts/bottledwaterportfoliospinout/"
   },
+  "BottomUpAIExperimentation": {
+    "title": "Bottom-Up AI Experimentation",
+    "url": "/wiki/concepts/bottomupaiexperimentation/"
+  },
   "BottomUpEnterpriseDistribution": {
     "title": "Bottom-Up Enterprise Distribution",
     "url": "/wiki/concepts/bottomupenterprisedistribution/"
@@ -24335,6 +24339,10 @@
     "title": "Companion Robots",
     "url": "/wiki/concepts/companionrobots/"
   },
+  "CompanyBrain": {
+    "title": "Company Brain",
+    "url": "/wiki/concepts/companybrain/"
+  },
   "CompanyGameDifficultyStrategy": {
     "title": "Company Game Difficulty Strategy",
     "url": "/wiki/concepts/companygamedifficultystrategy/"
@@ -24786,6 +24794,10 @@
   "ConradKellen": {
     "title": "Conrad Kellen",
     "url": "/wiki/entities/conradkellen/"
+  },
+  "ConscienceAI": {
+    "title": "Conscience (AI company)",
+    "url": "/wiki/entities/conscienceai/"
   },
   "ConscienceFormationUnderDictatorship": {
     "title": "Conscience Formation Under Dictatorship",
@@ -43010,6 +43022,10 @@
   "GovernanceNormalizationParadox": {
     "title": "Governance Normalization Paradox / 治理规范化悖论",
     "url": "/wiki/concepts/governancenormalizationparadox/"
+  },
+  "GovernedDecisionRecords": {
+    "title": "Governed Decision Records",
+    "url": "/wiki/concepts/governeddecisionrecords/"
   },
   "GovernedPublicSafetyTechnology": {
     "title": "Governed Public-Safety Technology",
@@ -88451,6 +88467,10 @@
     "title": "Serena Dugan",
     "url": "/wiki/entities/serenadugan/"
   },
+  "Sereno": {
+    "title": "Sereno",
+    "url": "/wiki/entities/sereno/"
+  },
   "Seres": {
     "title": "Seres / 赛力斯",
     "url": "/wiki/entities/seres/"
@@ -93198,6 +93218,10 @@
   "StephenWestaby": {
     "title": "Stephen Westaby / 史蒂芬·维斯塔比",
     "url": "/wiki/entities/stephenwestaby/"
+  },
+  "StephenWittem": {
+    "title": "Stephen Wittem",
+    "url": "/wiki/entities/stephenwittem/"
   },
   "SteppeExpeditionLogistics": {
     "title": "Steppe Expedition Logistics / 草原远征后勤",
@@ -115106,6 +115130,10 @@
   "ep-54-guardrails-dont-slow-you-down-a-cto-cisos-case-for-ai-security-as-a-speed-advantage": {
     "title": "EP 54: Guardrails Don't Slow You Down - A CTO/CISO's Case for AI Security as a Speed Advantage",
     "url": "/wiki/sources/ep-54-guardrails-dont-slow-you-down-a-cto-cisos-case-for-ai-security-as-a-speed-advantage/"
+  },
+  "ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down": {
+    "title": "EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten",
+    "url": "/wiki/sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down/"
   },
   "ep-59-2026-agent-biancheng-xin-qushi-8218230840-466252": {
     "title": "Ep 59. 2026 Agent 编程新趋势",

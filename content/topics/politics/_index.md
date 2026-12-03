@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3639
+topic_total_pages: 3641
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -946,6 +946,9 @@ topic_concepts:
   - key: "CompanionAnimalPublicSymbolism"
     title: "Companion Animal Public Symbolism"
     url: "/wiki/concepts/companionanimalpublicsymbolism/"
+  - key: "CompanyBrain"
+    title: "Company Brain"
+    url: "/wiki/concepts/companybrain/"
   - key: "CompelledDNASamplingFourthAmendment"
     title: "Compelled DNA Sampling Fourth Amendment"
     url: "/wiki/concepts/compelleddnasamplingfourthamendment/"
@@ -2059,6 +2062,9 @@ topic_concepts:
   - key: "GovernanceFirstLegalAI"
     title: "Governance-First Legal AI"
     url: "/wiki/concepts/governancefirstlegalai/"
+  - key: "GovernedDecisionRecords"
+    title: "Governed Decision Records"
+    url: "/wiki/concepts/governeddecisionrecords/"
   - key: "GovernedPublicSafetyTechnology"
     title: "Governed Public-Safety Technology"
     url: "/wiki/concepts/governedpublicsafetytechnology/"

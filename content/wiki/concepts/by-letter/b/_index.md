@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "b"
-wiki_total_pages: 11906
+wiki_total_pages: 11909
 wiki_pages:
   - key: "BTypeRVMotorhome"
     title: "B-Type RV Motorhome"
@@ -797,6 +797,9 @@ wiki_pages:
   - key: "BottledWaterPortfolioSpinout"
     title: "Bottled Water Portfolio Spinout"
     url: "/wiki/concepts/bottledwaterportfoliospinout/"
+  - key: "BottomUpAIExperimentation"
+    title: "Bottom-Up AI Experimentation"
+    url: "/wiki/concepts/bottomupaiexperimentation/"
   - key: "BottomUpEnterpriseDistribution"
     title: "Bottom-Up Enterprise Distribution"
     url: "/wiki/concepts/bottomupenterprisedistribution/"

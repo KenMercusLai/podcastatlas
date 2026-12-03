@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "c"
-wiki_total_pages: 14971
+wiki_total_pages: 14974
 wiki_pages:
   - key: "Chicago1968DemocraticConvention"
     title: "1968 Democratic National Convention in Chicago"
@@ -1730,6 +1730,9 @@ wiki_pages:
   - key: "ConradKellen"
     title: "Conrad Kellen"
     url: "/wiki/entities/conradkellen/"
+  - key: "ConscienceAI"
+    title: "Conscience (AI company)"
+    url: "/wiki/entities/conscienceai/"
   - key: "ConservativePartnershipInstitute"
     title: "Conservative Partnership Institute"
     url: "/wiki/entities/conservativepartnershipinstitute/"

@@ -27952,6 +27952,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "CompanyBrain": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
   "CompanyGameDifficultyStrategy": [
     {
       "key": "economics",
@@ -45532,6 +45539,18 @@
     }
   ],
   "GovernanceNormalizationParadox": [
+    {
+      "key": "politics",
+      "label": "Politics",
+      "url": "/topics/politics/"
+    }
+  ],
+  "GovernedDecisionRecords": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    },
     {
       "key": "politics",
       "label": "Politics",
