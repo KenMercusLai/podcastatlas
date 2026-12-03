@@ -44540,3 +44540,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+
+Added a [[LateTalk]] interview with [[WangXiaokang|王小康]] on the shift from scarce proofs to abundant machine derivations and scarce human understanding. Created Wang and [[EulerVertex]], migrated LateTalk and [[MathematicalAbundance]] to the synthesis-first schema, and resynthesized [[AIForMath]] and [[AIGeneratedProofGovernance]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: formal confirmation, conceptual understanding, significance judgment, explanation, teaching, and communal absorption are separate outputs. As AI accelerates technical derivation and cross-field search, the bottleneck may move toward [[ResearchTaste]], review capacity, knowledge organization, and connections to empirical work. AI-native screening and Euler Vertex-style knowledge mapping are proposed responses, while career displacement, funding shifts, verification-cost allocation, and a new division of mathematical labor remain unresolved.
+
+No settled contradiction was adopted. The Riemann-hypothesis case remains source-scoped because the supplied document does not provide the artifact, exact statement, axiom and dependency audit, kernel-security analysis, conventional exposition, or completed community review. Claims about paper growth, field exhaustion, workforce stratification, researcher attitudes, AI-company motives, and future journals are observations or forecasts rather than independently established outcomes. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,335 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

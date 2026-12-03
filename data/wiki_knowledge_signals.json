@@ -4063,9 +4063,9 @@
       "url": "/wiki/concepts/aiforai/"
     },
     "AIForMath": {
-      "episode_count": 8,
-      "show_count": 5,
-      "source_note_count": 8,
+      "episode_count": 9,
+      "show_count": 6,
+      "source_note_count": 9,
       "sources": [
         {
           "episode_file": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的 [lha_FAiWxTGet0QMbcOSts3cb5Vb].md",
@@ -4122,9 +4122,16 @@
           "show": "硅谷101",
           "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
           "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
+        },
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/aiformath/"
     },
     "AIGeneratedAdvertising": {
@@ -4218,9 +4225,9 @@
       "url": "/wiki/concepts/aigeneratedportraitidentity/"
     },
     "AIGeneratedProofGovernance": {
-      "episode_count": 4,
-      "show_count": 3,
-      "source_note_count": 4,
+      "episode_count": 5,
+      "show_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "Out-numbered： AI’s contentious maths milestone [6aa3ce622e8bb8424c920cfb].md",
@@ -4249,9 +4256,16 @@
           "show": "硅谷101",
           "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
           "url": "/wiki/sources/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1-9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/"
+        },
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/aigeneratedproofgovernance/"
     },
     "AIGeneratedPullRequestBurden": {
@@ -108659,6 +108673,22 @@
       "updated": "2026-09-27",
       "url": "/wiki/concepts/eugenicgovernance/"
     },
+    "EulerVertex": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/eulervertex/"
+    },
     "Eumaeus": {
       "episode_count": 1,
       "show_count": 1,
@@ -191903,6 +191933,113 @@
       "updated": "2026-09-05",
       "url": "/wiki/concepts/latestageprivatecompanyvaluationrisk/"
     },
+    "LateTalk": {
+      "episode_count": 14,
+      "show_count": 2,
+      "source_note_count": 14,
+      "sources": [
+        {
+          "episode_file": "蒸馏风暴：一场无人公开谈论的技术竞赛 (1) [179-1].md",
+          "key": "zhengliu-fengbao-yichang-wuren-gongkai-tanlun-de-jishu-jingsai-1-179-1",
+          "show": "晚点聊 LateTalk",
+          "title": "179: 蒸馏风暴：一场无人公开谈论的技术竞赛",
+          "url": "/wiki/sources/zhengliu-fengbao-yichang-wuren-gongkai-tanlun-de-jishu-jingsai-1-179-1/"
+        },
+        {
+          "episode_file": "与田渊栋聊 RSI：模型自进化如何到来？ (1) [178-1].md",
+          "key": "yu-tian-yuandong-liao-rsi-moxing-zi-jinhua-ruhe-daolai-1-178-1",
+          "show": "晚点聊 LateTalk",
+          "title": "178: 与田渊栋聊 RSI：模型自进化如何到来？",
+          "url": "/wiki/sources/yu-tian-yuandong-liao-rsi-moxing-zi-jinhua-ruhe-daolai-1-178-1/"
+        },
+        {
+          "episode_file": "详解Kimi K3：强到冲击Anthropic估值的模型什么样？ (1) [177-1].md",
+          "key": "xiangjie-kimi-k3-qiangdao-chongji-anthropic-guzhi-de-moxing-shenmeyang-1-177-1",
+          "show": "晚点聊 LateTalk",
+          "title": "177: 详解Kimi K3：强到冲击Anthropic估值的模型什么样？",
+          "url": "/wiki/sources/xiangjie-kimi-k3-qiangdao-chongji-anthropic-guzhi-de-moxing-shenmeyang-1-177-1/"
+        },
+        {
+          "episode_file": "姚顺雨，来到腾讯300天 (1) [176-1].md",
+          "key": "yao-shunyu-laidao-tengxun-300tian-1-176-1",
+          "show": "晚点聊 LateTalk",
+          "title": "176: 姚顺宇，来到腾讯300天",
+          "url": "/wiki/sources/yao-shunyu-laidao-tengxun-300tian-1-176-1/"
+        },
+        {
+          "episode_file": "对话Liblib陈冕：关于活下来，以及所有接近死亡的时刻 (1) [175-1].md",
+          "key": "duihua-liblib-chenmian-guanyu-huoxialai-yiji-suoyou-jiejin-siwang-de-shike-1-175-1",
+          "show": "晚点聊 LateTalk",
+          "title": "175: 对话Liblib陈冕：关于活下来，以及所有接近死亡的时刻",
+          "url": "/wiki/sources/duihua-liblib-chenmian-guanyu-huoxialai-yiji-suoyou-jiejin-siwang-de-shike-1-175-1/"
+        },
+        {
+          "episode_file": "对话姚颂：深鉴、东方空间、再出发，「天才少年」十年后 (1) [173-1].md",
+          "key": "173-duihua-yao-song-shenjian-dongfang-kongjian-zaichufa-tiancai-shaonian-shinian-hou-1-173-1",
+          "show": "晚点聊 LateTalk",
+          "title": "173: 对话姚颂：深鉴、东方空间、再出发，「天才少年」十年后",
+          "url": "/wiki/sources/173-duihua-yao-song-shenjian-dongfang-kongjian-zaichufa-tiancai-shaonian-shinian-hou-1-173-1/"
+        },
+        {
+          "episode_file": "【AI季报 26Q2】从 coding 到 RSI，强者愈强的未来？ (1) [171-1].md",
+          "key": "ai-jibao-26q2-cong-coding-dao-rsi-qiangzhe-yu-qiang-de-weilai-1-171-1",
+          "show": "晚点聊 LateTalk",
+          "title": "171: 【AI季报 26Q2】从 coding 到 RSI，强者愈强的未来？",
+          "url": "/wiki/sources/ai-jibao-26q2-cong-coding-dao-rsi-qiangzhe-yu-qiang-de-weilai-1-171-1/"
+        },
+        {
+          "episode_file": "【具身季报 26Q2】世界模型大风不停，和不想被贴标签的人 (1) [170-1].md",
+          "key": "jushen-jibao-26q2-shijie-moxing-dafeng-buting-he-buxiang-bei-tie-biaoqian-de-ren-1-170-1",
+          "show": "晚点聊 LateTalk",
+          "title": "170: 【具身季报 26Q2】世界模型大风不停，和不想被贴标签的人",
+          "url": "/wiki/sources/jushen-jibao-26q2-shijie-moxing-dafeng-buting-he-buxiang-bei-tie-biaoqian-de-ren-1-170-1/"
+        },
+        {
+          "episode_file": "汉洋：挖坑、媒介枷锁、好内容、对谈、为什么做蜉蝣天地 [59b766f5-ee1d-4040-a650-a96b7b4b70d5].md",
+          "key": "hanyang-wakeng-meijie-jiasuo-hao-neirong-duitan-weishenme-zuo-fuyou-tiandi-59b766f5-ee1d-4040-a650-a96b7b4b70d5",
+          "show": "蜉蝣天地 Meanders",
+          "title": "汉洋：为什么做《蜉蝣天地》",
+          "url": "/wiki/sources/hanyang-wakeng-meijie-jiasuo-hao-neirong-duitan-weishenme-zuo-fuyou-tiandi-59b766f5-ee1d-4040-a650-a96b7b4b70d5/"
+        },
+        {
+          "episode_file": "许华哲再次具身创业：不想错过最大的西瓜 (1) [166-1].md",
+          "key": "166-xu-huazhe-zaici-jushen-chuangye-buxiang-cuoguo-zuida-de-xigua-1-166-1",
+          "show": "晚点聊 LateTalk",
+          "title": "166: 许华哲再次具身创业：不想错过最大的西瓜",
+          "url": "/wiki/sources/166-xu-huazhe-zaici-jushen-chuangye-buxiang-cuoguo-zuida-de-xigua-1-166-1/"
+        },
+        {
+          "episode_file": "洋葱学园杨临风：用AI制造捷径，是在杀死真学习 (1) [167-1].md",
+          "key": "167-yangcong-xueyuan-yang-lingfeng-yong-ai-zhizao-jiejing-shi-zai-shasi-zhenxuexi-1-167-1",
+          "show": "晚点聊 LateTalk",
+          "title": "167: 洋葱学园杨临风：用AI制造捷径，是在杀死真学习",
+          "url": "/wiki/sources/167-yangcong-xueyuan-yang-lingfeng-yong-ai-zhizao-jiejing-shi-zai-shasi-zhenxuexi-1-167-1/"
+        },
+        {
+          "episode_file": "Momenta IPO后再访曹旭东：就是想做没有尽头的AI (1) [172-1].md",
+          "key": "momenta-ipo-hou-zai-fang-cao-xu-dong-jiu-shi-xiang-zuo-mei-you-jin-tou-de-ai-1-172-1",
+          "show": "晚点聊 LateTalk",
+          "title": "Momenta IPO后再访曹旭东：就是想做没有尽头的AI",
+          "url": "/wiki/sources/momenta-ipo-hou-zai-fang-cao-xu-dong-jiu-shi-xiang-zuo-mei-you-jin-tou-de-ai-1-172-1/"
+        },
+        {
+          "episode_file": "AI冲击企业软件巨头？与SAP原欣聊大模型to B的颠覆与边界 (1) [174-1].md",
+          "key": "ai-chongji-qiye-ruanjian-jutou-yu-sap-yuanxin-liao-damoxing-to-b-de-dianfu-yu-bianjie-1-174-1",
+          "show": "晚点聊 LateTalk",
+          "title": "174: AI冲击企业软件巨头？与SAP原欣聊大模型to B的颠覆与边界",
+          "url": "/wiki/sources/ai-chongji-qiye-ruanjian-jutou-yu-sap-yuanxin-liao-damoxing-to-b-de-dianfu-yu-bianjie-1-174-1/"
+        },
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/latetalk/"
+    },
     "LatentMoE": {
       "episode_count": 1,
       "show_count": 1,
@@ -220124,6 +220261,29 @@
       ],
       "updated": "2026-10-10",
       "url": "/wiki/concepts/maternalsurvivalsacrificeethics/"
+    },
+    "MathematicalAbundance": {
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
+      "sources": [
+        {
+          "episode_file": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的 [lha_FAiWxTGet0QMbcOSts3cb5Vb].md",
+          "key": "137-dui-hong-letong-de-4-xiaoshi-fangtan-ai-for-math-ba-shuxue-biancheng-lean-shuxue-tianshu-zhong-de-zhengming-zhijue-bei-chuangzao-yu-bei-faxian-de-lha-faiwxtget0qmbcosts3cb5vb",
+          "show": "张小珺Jùn｜商业访谈录",
+          "title": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的",
+          "url": "/wiki/sources/137-dui-hong-letong-de-4-xiaoshi-fangtan-ai-for-math-ba-shuxue-biancheng-lean-shuxue-tianshu-zhong-de-zhengming-zhijue-bei-chuangzao-yu-bei-faxian-de-lha-faiwxtget0qmbcosts3cb5vb/"
+        },
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/mathematicalabundance/"
     },
     "MathildeWesendonck": {
       "episode_count": 1,
@@ -349219,6 +349379,22 @@
       ],
       "updated": "2026-09-25",
       "url": "/wiki/entities/wangxiaobo/"
+    },
+    "WangXiaokang": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "afa991a9-cbf3-4e71-865a-294632eac334 [afa991a9-cbf3-4e71-865a-294632eac334].md",
+          "key": "afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334",
+          "show": "晚点聊 LateTalk",
+          "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+          "url": "/wiki/sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/wangxiaokang/"
     },
     "WangXiaowei": {
       "episode_count": 1,

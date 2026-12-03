@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "w"
-wiki_total_pages: 14966
+wiki_total_pages: 14968
 wiki_pages:
   - key: "WarOfTheWorlds"
     title: "The War of the Worlds / 《世界大战》"
@@ -167,6 +167,9 @@ wiki_pages:
   - key: "WangTiezhen"
     title: "Wang Tiezhen / 王铁镇"
     url: "/wiki/entities/wangtiezhen/"
+  - key: "WangXiaokang"
+    title: "Wang Xiaokang / 王小康"
+    url: "/wiki/entities/wangxiaokang/"
   - key: "WangXingXinFourGeneral"
     title: "Wang Xing / 王兴 (Xin Four General)"
     url: "/wiki/entities/wangxingxinfourgeneral/"

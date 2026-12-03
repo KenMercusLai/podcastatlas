@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "e"
-wiki_total_pages: 14966
+wiki_total_pages: 14968
 wiki_pages:
   - key: "ETF7709HK"
     title: "7709.HK / Two-Times Long SK Hynix ETF"
@@ -809,6 +809,9 @@ wiki_pages:
   - key: "EugeneMcCarthy"
     title: "Eugene McCarthy"
     url: "/wiki/entities/eugenemccarthy/"
+  - key: "EulerVertex"
+    title: "Euler Vertex"
+    url: "/wiki/entities/eulervertex/"
   - key: "EulogyGame"
     title: "Eulogy"
     url: "/wiki/entities/eulogygame/"

@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "v"
-wiki_total_pages: 14966
+wiki_total_pages: 14968
 wiki_pages:
   - key: "VacheronConstantin"
     title: "Vacheron Constantin"

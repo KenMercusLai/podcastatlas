@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334.md) — 晚点聊访谈王小康，讨论证明过剩与理解稀缺、数学 taste、AI 原生审稿、职业冲击，以及 Euler Vertex 的知识治理设想。
 - [Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？](sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g.md) — 商业就是这样以佳明说明共享技术、专业用户、自有制造、渠道和收购如何把航空、航海、户外、运动与汽车等小众市场组合成规模化硬件业务。
 - [Prophet and loss: remembering Warren Buffett](sources/prophet-and-loss-remembering-warren-buffett.md) — Economist Podcasts on Buffett and Berkshire's compounding system, China-North Korea nuclear diplomacy, and wine's global material and commercial history.
 - [WHO IS REALLY CONTROLLING YOUR BUYING DECISIONS | Will Song x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730-default-mp3-ywr3ahjkcgo-4669b4ebcd0beb2f9e3f10c1dc474ba3-29072730.md) — Tomorrow Today interview on behavior-specific AI, consumer research, reported advertising lift, prediction limits, consent, and manipulation risk.
@@ -5470,6 +5471,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 ## Entities
+- [Wang Xiaokang / 王小康](entities/WangXiaokang.md) — Mathematician and entrepreneur framing AI-era mathematics around proof abundance, scarce understanding, research taste, and knowledge governance.
+- [Euler Vertex](entities/EulerVertex.md) — Project proposed to map machine mathematical progress against human understanding and organize expert explanation and teaching.
 - [Kathleen Burk](entities/KathleenBurk.md) — Historian whose reviewed Wine: A Global History connects everyday drinking, trade, taxation, storage technology, and declining consumption.
 - [Will Song](entities/WillSong.md) — Mirror Particle co-founder explaining behavior-specific AI, commercial validation, personalization, and governance limits.
 - [Mirror Particle](entities/MirrorParticle.md) — Beta-stage company applying perception-and-context models to consumer research, packaging, and advertising.
