@@ -5,7 +5,7 @@ description: "Literature, media, art, film, music, books, education, sport, and 
 outputs: ["html"]
 topic_page: true
 topic_key: "culture"
-topic_total_pages: 3846
+topic_total_pages: 3847
 topic_concepts:
   - key: "SeventyMillimeterFilmProjection"
     title: "70mm Film Projection"
@@ -9389,6 +9389,9 @@ topic_entities:
   - key: "TakeichiNoLongerHuman"
     title: "竹一 / Takeichi"
     url: "/wiki/entities/takeichinolongerhuman/"
+  - key: "YicaiCityResearchInstitute"
+    title: "第一财经城市研究所 / Yicai City Research Institute"
+    url: "/wiki/entities/yicaicityresearchinstitute/"
   - key: "Mihuashi"
     title: "米画师 / Mihuashi"
     url: "/wiki/entities/mihuashi/"

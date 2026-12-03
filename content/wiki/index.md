@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [#412 沈从乐：十年间城市的变身和未来丨十周年特别节目](sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c.md) — 声东击西对话沈从乐，以新一线研究回顾中国城市从扩张、流量竞争转向存量发展、商业活力、真实连接与产业差异化。
 - [Steppe ahead: Kazakhstan’s AI push](sources/3c09ab71a6e50683da59e431f816ceb9-3c09ab71a6e50683da59e431f816ceb9mp3aid6b1148b5999d920bf349f764chid-d556eb54-6160-4-282.md) — Economist Podcasts on Kazakhstan's coal- and chip-constrained physical-AI push, qualified generational economic rebalancing, and the conditional conservation case for gourmet pirarucu demand.
 - [Can AI help people find love?](sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128.md) — Marketplace Tech and Rana el Kaliouby on conversational AI matchmaking, Overtone, consent and availability limits, breakup reflection, rumination, and AI as connector rather than relationship substitute.
 - [FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578.md) — Tomorrow Today interview on theatre, auditions, television as intensive acting practice, role-fit rejection, routine, hospitality, service, AI likeness risk, and digital attention.
@@ -5479,6 +5480,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin](sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508.md) — Huberman Lab Essentials episode on exercise snacks, safe maximal intervals, maximal-aerobic work, steady-state endurance, respiratory recovery, and event-specific allocation.
 
 ## Entities
+- [沈从乐 / Shen Congle](entities/ShenCongle.md) — 第一财经城市研究所主编，以报道、商业数据和田野观察追踪中国城市从高速扩张走向存量调整。
+- [第一财经城市研究所 / Yicai City Research Institute](entities/YicaiCityResearchInstitute.md) — 从“新一线城市”报道发展而来的城市研究团队，结合商业、人口、价格、规划与田野材料比较城市变化。
 - [Overtone](entities/Overtone.md) — Early voice-AI matchmaking company described as building deeper profiles and presenting one prospective match at a time.
 - [Justin McLeod](entities/JustinMcLeod.md) — Dating-technology founder identified by the source with Hinge and Overtone.
 - [Dodo](entities/Dodo.md) — Extinct Mauritian pigeon whose island adaptations became vulnerable under hunting and introduced-species disruption.
@@ -20573,6 +20576,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Pirarucu](entities/Pirarucu.md) — Amazonian freshwater fish joining Colombian fine dining to unresolved wild-stock and aquaculture constraints.
 
 ## Concepts
+- [Urban Development Second Half / 城市下半场](concepts/UrbanDevelopmentSecondHalf.md) — 人口与建设增量放缓后，以存量空间、设施、产业和关系的有效使用寻找城市动力的阶段框架。
+- [Commercial Vitality as Urban Infrastructure / 商业活力作为城市基础设施](concepts/CommercialVitalityAsUrbanInfrastructure.md) — 将市场、物流、选择、交换与体验空间视为城市日常运转能力，而非生产建设之后的装饰。
+- [Urban Industrial Homogenization / 城市产业同质化](concepts/UrbanIndustrialHomogenization.md) — 不同城市忽略地方条件而集中追逐相同热门产业、园区和投资项目所形成的重复与内耗风险。
 - [Niche Market Portfolio](concepts/NicheMarketPortfolio.md) — Strategy that combines many limited specialist markets through shared technology, users, operations, channels, and acquisitions.
 - [Insurance Float](concepts/InsuranceFloat.md) — Premium capital held before claims are paid, creating investable timing value alongside continuing insurance obligations.
 - [Nuclear Status Diplomacy](concepts/NuclearStatusDiplomacy.md) — Framework distinguishing denuclearization, tacit accommodation, formal recognition, and arms-control bargaining.

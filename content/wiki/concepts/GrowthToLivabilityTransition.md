@@ -5,7 +5,8 @@ tags: [cities, growth, livability, public-services, housing, shenzhen]
 sources:
   - ep138-laile-jiushi-shenzhenren-cmcoosydpdsgbanyaqbwgizp
   - ep128-shiwunianyigao-de-chengshi-guihua-jiujing-zai-guihua-shenme-cmcocqgc36nfb4cpjgba98wr
-last_updated: 2026-10-29
+  - 4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c
+last_updated: 2026-12-03
 knowledge_schema: synthesis-v1
 ---
 
@@ -21,6 +22,8 @@ Growth-to-livability transition is the shift a rapidly expanding city must make 
 
 The transition is not a rejection of growth. It asks whether productive strength is converted into everyday capacity and whether informal urban life survives modernization. EP128 adds a planning mechanism: polycentric services, fifteen-minute access, urban-village affordability, and renewal that improves infrastructure without erasing low-cost housing. A city that continues to recruit workers while shifting housing to distant municipalities, redeveloping work-proximate rental supply, or leaving services behind population growth may preserve labor inflow without achieving durable settlement.
 
+[[4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c|#412]] extends the transition beyond a fast-growing Shenzhen case into [[UrbanDevelopmentSecondHalf|城市下半场]]. As population growth slows and physical supply matures, livability increasingly depends on whether existing infrastructure, commercial networks, industries, public space, and social venues sustain repeated resident use. Viral tourism and visible construction can coexist with weak local demand or connection, so resident-facing performance must be tested separately from attention.
+
 ## Key Claims
 
 - Infrastructure and industrial growth can outpace education, healthcare, housing, culture, and other resident-facing capacity.
@@ -29,6 +32,7 @@ The transition is not a rejection of growth. It asks whether productive strength
 - Informal commerce and urban villages can supply affordability, convenience, and social texture even while requiring safety and infrastructure improvement.
 - Distributed public services and short-distance daily access turn spatial growth into usable livability.
 - A mature city's competitiveness includes whether workers can become long-term residents with family and non-work lives.
+- Under slower or shrinking growth, the transition also requires useful reuse of existing physical and commercial capacity rather than continued construction alone.
 
 ## Evidence
 
@@ -37,15 +41,16 @@ The transition is not a rejection of growth. It asks whether productive strength
 - Everyday-city value: [[ep138-laile-jiushi-shenzhenren-cmcoosydpdsgbanyaqbwgizp|EP138]] treats urban villages, breakfast stalls, boxed meals, stir-fries, and barbecue as housing and social infrastructure rather than disposable disorder.
 - Planning mechanism: [[ep128-shiwunianyigao-de-chengshi-guihua-jiujing-zai-guihua-shenme-cmcocqgc36nfb4cpjgba98wr|EP128]] connects secondary centers, work-housing proximity, urban villages, service completion, and fifteen-minute access to everyday urban quality.
 - Long-term settlement test: [[ep138-laile-jiushi-shenzhenren-cmcoosydpdsgbanyaqbwgizp|EP138]] says the decisive question is whether young workers can stay after marriage or children rather than merely arrive for work.
+- Post-expansion test: [[4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c|#412]] distinguishes usable commercial life, young people's prospects, and resident connection from new construction, visitor peaks, or online traffic.
 
 ## Counterevidence & Qualifications
 
-Both sources offer 2020 conversational diagnoses rather than current administrative or comparative evidence. Their reported GDP growth, school progression, talent-housing supply, medical travel, rent, planning effects, and project outcomes require official data and later evaluation. Public-service expansion takes time and may improve after the recording date. Urban villages and informal commerce provide access but can also involve safety, tenancy, labor, and service-quality problems that functional defense should not obscure.
+The first two sources offer 2020 conversational diagnoses rather than current administrative or comparative evidence; the 2026 source adds a national retrospective but not a common longitudinal dataset. Reported GDP growth, school progression, talent-housing supply, medical travel, rent, migration, construction saturation, and project outcomes require official data and later evaluation. Public-service expansion takes time and may improve after a recording date. Urban villages and informal commerce provide access but can also involve safety, tenancy, labor, and service-quality problems that functional defense should not obscure. Cities remain heterogeneous, so the “second half” does not establish that every place has stopped growing.
 
 ## What Changed
 
-- Added distributed centers, fifteen-minute services, and work-proximate affordable housing as planning mechanisms for the transition.
-- Clarified that renewal must evaluate replacement affordability rather than assume redevelopment improves livability.
+- Extended the transition from a rapid-growth-city settlement problem to the use of existing capacity under slower growth and shrinkage.
+- Added commercial vitality, young people's prospects, and offline resident connection as tests that construction and traffic alone cannot satisfy.
 
 ## Related Concepts
 
@@ -56,3 +61,5 @@ Both sources offer 2020 conversational diagnoses rather than current administrat
 - [[HainanGrowthResidentDistribution]] - adjacent test of whether visible development reaches ordinary residents.
 - [[UrbanVillageAffordableHousingFunction]] - low-cost housing function that makes arrival and work access possible.
 - [[PolycentricUrbanStructureAndJobHousingBalance]] - spatial distribution of jobs, housing, and public services.
+- [[UrbanDevelopmentSecondHalf]] - wider post-expansion phase in which this resident-facing transition takes place.
+- [[CommercialVitalityAsUrbanInfrastructure]] - commercial and logistical capacity supporting usable everyday life.

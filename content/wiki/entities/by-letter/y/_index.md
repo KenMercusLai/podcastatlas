@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "y"
-wiki_total_pages: 14984
+wiki_total_pages: 14986
 wiki_pages:
   - key: "YCombinator"
     title: "Y Combinator"
@@ -1103,6 +1103,9 @@ wiki_pages:
   - key: "YingdiHaike"
     title: "硬地骇客"
     url: "/wiki/entities/yingdihaike/"
+  - key: "YicaiCityResearchInstitute"
+    title: "第一财经城市研究所 / Yicai City Research Institute"
+    url: "/wiki/entities/yicaicityresearchinstitute/"
   - key: "YonezawaHonobu"
     title: "米泽穗信 / Yonezawa Honobu"
     url: "/wiki/entities/yonezawahonobu/"

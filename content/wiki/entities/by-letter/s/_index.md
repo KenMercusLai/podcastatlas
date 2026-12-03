@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "s"
-wiki_total_pages: 14984
+wiki_total_pages: 14986
 wiki_pages:
   - key: "StatenIslandSecession1993"
     title: "1993 Staten Island Secession Referendum"
@@ -2984,6 +2984,9 @@ wiki_pages:
   - key: "ShenWansan"
     title: "沈万三 / Shen Wansan"
     url: "/wiki/entities/shenwansan/"
+  - key: "ShenCongle"
+    title: "沈从乐 / Shen Congle"
+    url: "/wiki/entities/shencongle/"
   - key: "ShenBoyang"
     title: "沈伯洋 / Shen Po-yang"
     url: "/wiki/entities/shenboyang/"

@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3996
+topic_total_pages: 3997
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -5341,6 +5341,9 @@ topic_concepts:
   - key: "UnstructuredHomeRobotics"
     title: "Unstructured Home Robotics"
     url: "/wiki/concepts/unstructuredhomerobotics/"
+  - key: "UrbanDevelopmentSecondHalf"
+    title: "Urban Development Second Half / 城市下半场"
+    url: "/wiki/concepts/urbandevelopmentsecondhalf/"
   - key: "UrbanHistoricalCorridor"
     title: "Urban Historical Corridor"
     url: "/wiki/concepts/urbanhistoricalcorridor/"

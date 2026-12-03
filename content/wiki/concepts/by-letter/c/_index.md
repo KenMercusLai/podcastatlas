@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "concepts"
 wiki_letter: "c"
-wiki_total_pages: 11914
+wiki_total_pages: 11917
 wiki_pages:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -2012,6 +2012,9 @@ wiki_pages:
   - key: "CommercialVehicleIndustrialBase"
     title: "Commercial Vehicle Industrial Base"
     url: "/wiki/concepts/commercialvehicleindustrialbase/"
+  - key: "CommercialVitalityAsUrbanInfrastructure"
+    title: "Commercial Vitality as Urban Infrastructure / 商业活力作为城市基础设施"
+    url: "/wiki/concepts/commercialvitalityasurbaninfrastructure/"
   - key: "CommercialWealthDomesticMoralization"
     title: "Commercial Wealth Domestic Moralization"
     url: "/wiki/concepts/commercialwealthdomesticmoralization/"

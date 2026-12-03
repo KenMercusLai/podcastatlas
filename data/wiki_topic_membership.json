@@ -99426,6 +99426,13 @@
       "url": "/topics/politics/"
     }
   ],
+  "UrbanDevelopmentSecondHalf": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "UrbanDisorderExplanationConflict": [
     {
       "key": "politics",
@@ -105526,6 +105533,13 @@
       "key": "politics",
       "label": "Politics",
       "url": "/topics/politics/"
+    }
+  ],
+  "YicaiCityResearchInstitute": [
+    {
+      "key": "culture",
+      "label": "Culture",
+      "url": "/topics/culture/"
     }
   ],
   "YieldCurveInversion": [

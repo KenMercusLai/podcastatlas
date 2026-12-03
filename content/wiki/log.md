@@ -44541,7 +44541,6 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 
 Ran lint. See lint-report.md for details.
 
-
 ## [2026-12-03] ingest | 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 Added a [[LateTalk]] interview with [[WangXiaokang|王小康]] on the shift from scarce proofs to abundant machine derivations and scarce human understanding. Created Wang and [[EulerVertex]], migrated LateTalk and [[MathematicalAbundance]] to the synthesis-first schema, and resynthesized [[AIForMath]] and [[AIGeneratedProofGovernance]] from their complete preserved evidence inventories before appending the new source once.
@@ -44663,6 +44662,22 @@ Core synthesis: industrial assets can give physical AI real deployment settings,
 No settled contradiction was adopted. The episode qualifies, rather than simply rejects, narratives of expanding older-generation privilege. Its compute project, generational trend, and conservation claims remain source-scoped because the supplied file is a structured summary rather than project documentation, underlying demographic research, stock assessments, or measured conservation outcomes. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
 
 Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,342 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | #412 沈从乐：十年间城市的变身和未来丨十周年特别节目
+
+Added a [[ShengdongJixi|声东击西]] tenth-anniversary conversation with [[ShenCongle|沈从乐]] on ten years of Chinese urban change. Created profiles for Shen and [[YicaiCityResearchInstitute|第一财经城市研究所]], plus [[UrbanDevelopmentSecondHalf|城市下半场]], [[CommercialVitalityAsUrbanInfrastructure|商业活力作为城市基础设施]], and [[UrbanIndustrialHomogenization|城市产业同质化]]. Resynthesized [[GrowthToLivabilityTransition|从增长速度到城市宜居性]] and [[InterestBasedThirdPlace|兴趣型第三空间]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: the early-2010s expansion regime joined land, commercial complexes, new districts, infrastructure, population movement, and industrial recruitment. With population growth and physical construction losing momentum, city performance increasingly depends on how existing space, commerce, services, industries, and offline relationships are used. GDP, new buildings, brand counts, visitor crowds, and online traffic remain signals but cannot independently establish durable prosperity or resident life. Cross-city pursuit of the same fashionable sectors creates a separate duplication risk when labels are not grounded in local supply chains, talent, customers, execution capacity, and market demand.
+
+No settled contradiction was adopted. The source itself revises an earlier lifestyle hierarchy and qualifies construction-, GDP-, brand-, and traffic-led ranking without rejecting those measures entirely. City comparisons, population figures, brand samples, planning-document counts, and forecasts remain episode-attributed because the supplied file is a structured summary rather than a transcript, underlying dataset, planning corpus, or evaluated policy study. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,343 episodes and sources while preserving 812 overview paragraphs across nine topics.
 
 Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
 

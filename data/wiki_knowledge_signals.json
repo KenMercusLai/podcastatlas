@@ -66504,6 +66504,22 @@
       "updated": "2026-11-07",
       "url": "/wiki/concepts/commercialmanufacturingsurgecapacity/"
     },
+    "CommercialVitalityAsUrbanInfrastructure": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/commercialvitalityasurbaninfrastructure/"
+    },
     "CommercialWealthDomesticMoralization": {
       "episode_count": 1,
       "show_count": 1,
@@ -140270,9 +140286,9 @@
       "url": "/wiki/concepts/growthsystemization/"
     },
     "GrowthToLivabilityTransition": {
-      "episode_count": 2,
-      "show_count": 1,
-      "source_note_count": 2,
+      "episode_count": 3,
+      "show_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "CMCoOSYDPDsGBaNYAQBWGiZp [CMCoOSYDPDsGBaNYAQBWGiZp].md",
@@ -140287,9 +140303,16 @@
           "show": "无时差研究所",
           "title": "EP128-十五年一稿的城市规划，究竟在规划什么？",
           "url": "/wiki/sources/ep128-shiwunianyigao-de-chengshi-guihua-jiujing-zai-guihua-shenme-cmcocqgc36nfb4cpjgba98wr/"
+        },
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
         }
       ],
-      "updated": "2026-10-29",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/growthtolivabilitytransition/"
     },
     "GrowthWithoutBroadDiffusion": {
@@ -169822,9 +169845,9 @@
       "url": "/wiki/concepts/interestbasednegotiation/"
     },
     "InterestBasedThirdPlace": {
-      "episode_count": 1,
-      "show_count": 1,
-      "source_note_count": 1,
+      "episode_count": 2,
+      "show_count": 2,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "GKwRIRwOwPxKALwttgT1xwrz [GKwRIRwOwPxKALwttgT1xwrz].md",
@@ -169832,9 +169855,16 @@
           "show": "商业就是这样",
           "title": "Vol.280 星巴克中国：和开店同样重要的事",
           "url": "/wiki/sources/vol-280-xingbake-zhongguo-he-kaidian-tongyang-zhongyao-de-shi-gkwrirwowpxkalwttgt1xwrz/"
+        },
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
         }
       ],
-      "updated": "2026-11-05",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/interestbasedthirdplace/"
     },
     "InterestConsumptionRetail": {
@@ -303181,6 +303211,22 @@
       "updated": "2026-11-30",
       "url": "/wiki/entities/shenboyang/"
     },
+    "ShenCongle": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/shencongle/"
+    },
     "ShenDanLateHan": {
       "episode_count": 1,
       "show_count": 1,
@@ -342702,6 +342748,22 @@
       "updated": "2026-09-28",
       "url": "/wiki/concepts/urbancrisisfeedbackloop/"
     },
+    "UrbanDevelopmentSecondHalf": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/urbandevelopmentsecondhalf/"
+    },
     "UrbanDisorderExplanationConflict": {
       "episode_count": 1,
       "show_count": 1,
@@ -342781,6 +342843,22 @@
       ],
       "updated": "2026-10-10",
       "url": "/wiki/concepts/urbanhistoricalcorridor/"
+    },
+    "UrbanIndustrialHomogenization": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/urbanindustrialhomogenization/"
     },
     "UrbanNightlifeSpatialLayering": {
       "episode_count": 1,
@@ -368163,6 +368241,22 @@
       ],
       "updated": "2026-09-14",
       "url": "/wiki/entities/yianprincesswesternhan/"
+    },
+    "YicaiCityResearchInstitute": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c [4b4237a9-3ed6-49b1-b00b-54bc6cd2176c].md",
+          "key": "4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c",
+          "show": "声东击西",
+          "title": "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目",
+          "url": "/wiki/sources/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c-4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/yicaicityresearchinstitute/"
     },
     "YidaiZhao": {
       "episode_count": 1,
