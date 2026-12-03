@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)](sources/vmp8553671103-vmp8553671103.md) — How I Built This traces Kathleen King from farm-stand cookies through loss of control at Kathleen’s Bake Shop to Tate’s margin-focused, forecast-led restart and reported $500 million acquisition.
 - [728. Age of Extinction: The Strangest Creature of All Time (Part 2)](sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370.md) — The Rest Is History reconstructs the dodo as a successful Mauritian island pigeon and traces how hunting, introduced species, art, literature, and Victorian adaptation rhetoric shaped its extinction and reputation.
 - [192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？](sources/afa991a9-cbf3-4e71-865a-294632eac334-afa991a9-cbf3-4e71-865a-294632eac334.md) — 晚点聊访谈王小康，讨论证明过剩与理解稀缺、数学 taste、AI 原生审稿、职业冲击，以及 Euler Vertex 的知识治理设想。
 - [Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？](sources/vol-284-shenme-gongsi-neng-tongshi-zuo-xingche-jiluyi-diandong-tuodiao-mada-he-mayong-xinlv-jianceqi-gkwriw4o5flsarz-rauf9f1g.md) — 商业就是这样以佳明说明共享技术、专业用户、自有制造、渠道和收购如何把航空、航海、户外、运动与汽车等小众市场组合成规模化硬件业务。
@@ -20554,6 +20555,10 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Stephen Wittem](entities/StephenWittem.md) — Conscience founder and CEO describing process mapping, organizational knowledge capture, governed retrieval, and incremental AI adoption.
 - [Conscience (AI company)](entities/ConscienceAI.md) — Enterprise-AI company developing Sereno as a governed organizational context layer.
 - [Sereno](entities/Sereno.md) — Conscience product for structured company memory, relational retrieval, significance, permissions, and audit history.
+
+- [Kathleen King](entities/KathleenKing.md) — Baker and founder who lost control of Kathleen’s Bake Shop, rebuilt Tate’s, and kept irrecoverable time inside her assessment of success.
+- [Tate’s Bake Shop](entities/TatesBakeShop.md) — Cookie company designed around product focus, financial forecasting, staged distribution, and a planned founder exit.
+- [Kathleen’s Bake Shop](entities/KathleensBakeShop.md) — King’s first bakery, whose aligned-partner control failure and concentrated workload became the negative template for Tate’s.
 
 ## Concepts
 - [Niche Market Portfolio](concepts/NicheMarketPortfolio.md) — Strategy that combines many limited specialist markets through shared technology, users, operations, channels, and acquisitions.

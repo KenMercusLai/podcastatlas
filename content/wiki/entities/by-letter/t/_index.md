@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "t"
-wiki_total_pages: 14974
+wiki_total_pages: 14977
 wiki_pages:
   - key: "TwelveGigs"
     title: "12gigs"
@@ -212,6 +212,9 @@ wiki_pages:
   - key: "TateWalker"
     title: "Tate Walker / 泰特"
     url: "/wiki/entities/tatewalker/"
+  - key: "TatesBakeShop"
+    title: "Tate’s Bake Shop"
+    url: "/wiki/entities/tatesbakeshop/"
   - key: "TatianaCirasano"
     title: "Tatiana Cirasano"
     url: "/wiki/entities/tatianacirasano/"

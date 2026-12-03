@@ -5,7 +5,7 @@ description: "Government, governance, law, diplomacy, elections, regulation, civ
 outputs: ["html"]
 topic_page: true
 topic_key: "politics"
-topic_total_pages: 3641
+topic_total_pages: 3642
 topic_concepts:
   - key: "ChileanCoup1973"
     title: "1973 Chilean Coup"
@@ -10224,6 +10224,9 @@ topic_sources:
   - key: "tech-20260108-0108-mp-tech-pod-128-tech-20260108-0108-mp-tech-pod-128"
     title: "Surveillance cameras livestreamed for the internet to see"
     url: "/wiki/sources/tech-20260108-0108-mp-tech-pod-128-tech-20260108-0108-mp-tech-pod-128/"
+  - key: "vmp8553671103-vmp8553671103"
+    title: "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)"
+    url: "/wiki/sources/vmp8553671103-vmp8553671103/"
   - key: "all-in-with-chamath-jason-sacks-friedberg-the-1-hour-worker-four-robotics-ceos-on-humanoids-at-home-chinas-threat-and-the-end-of-dangerous-jobs-42245680"
     title: "The $1/Hour Worker: Four Robotics CEOs on Humanoids at Home, China's Threat, and the End of Dangerous Jobs"
     url: "/wiki/sources/all-in-with-chamath-jason-sacks-friedberg-the-1-hour-worker-four-robotics-ceos-on-humanoids-at-home-chinas-threat-and-the-end-of-dangerous-jobs-42245680/"

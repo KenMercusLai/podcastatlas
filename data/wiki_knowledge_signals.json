@@ -122687,6 +122687,64 @@
       "updated": "2026-11-15",
       "url": "/wiki/concepts/founderboardrelationshipmaintenance/"
     },
+    "FounderControl": {
+      "episode_count": 7,
+      "show_count": 4,
+      "source_note_count": 7,
+      "sources": [
+        {
+          "episode_file": "An interview with Elon Musk [6a6212214fac21e67f9b8c8c].md",
+          "key": "an-interview-with-elon-musk-6a6212214fac21e67f9b8c8c",
+          "show": "Economist Podcasts",
+          "title": "An interview with Elon Musk",
+          "url": "/wiki/sources/an-interview-with-elon-musk-6a6212214fac21e67f9b8c8c/"
+        },
+        {
+          "episode_file": "TSR-YCOffsite-JenHerbach-v1-Audio [TSR-YCOffsite-JenHerbach-v1-Audio].md",
+          "key": "tsr-ycoffsite-jenherbach-v1-audio-tsr-ycoffsite-jenherbach-v1-audio",
+          "show": "The Social Radars",
+          "title": "Founder Mode: Jen Herbach, Founder & CEO, Adventris Pharmaceuticals",
+          "url": "/wiki/sources/tsr-ycoffsite-jenherbach-v1-audio-tsr-ycoffsite-jenherbach-v1-audio/"
+        },
+        {
+          "episode_file": "TSR-S4-DrewHouston-v5 [TSR-S4-DrewHouston-v5].md",
+          "key": "tsr-s4-drewhouston-v5-tsr-s4-drewhouston-v5",
+          "show": "The Social Radars",
+          "title": "Drew Houston on Dropbox: Origin, Survival, and Reinvention",
+          "url": "/wiki/sources/tsr-s4-drewhouston-v5-tsr-s4-drewhouston-v5/"
+        },
+        {
+          "episode_file": "TSR-S3-YinWu-v2 [TSR-S3-YinWu-v2].md",
+          "key": "tsr-s3-yinwu-v2-tsr-s3-yinwu-v2",
+          "show": "The Social Radars",
+          "title": "Yin Wu on Pulley, Equity, and Founder Resilience",
+          "url": "/wiki/sources/tsr-s3-yinwu-v2-tsr-s3-yinwu-v2/"
+        },
+        {
+          "episode_file": "TSR-YCOffsite-BrianChesky-AudioOnly-Final [TSR-YCOffsite-BrianChesky-AudioOnly-Final].md",
+          "key": "tsr-ycoffsite-brianchesky-audioonly-final-tsr-ycoffsite-brianchesky-audioonly-final",
+          "show": "The Social Radars",
+          "title": "Founder Mode: Brian Chesky, Founder & CEO, Airbnb",
+          "url": "/wiki/sources/tsr-ycoffsite-brianchesky-audioonly-final-tsr-ycoffsite-brianchesky-audioonly-final/"
+        },
+        {
+          "episode_file": "default.mp3_ywr3ahjkcgo_badf7b36a0fd8b0e507fb0f6302a1df6_30631995 [default.mp3_ywr3ahjkcgo_badf7b36a0fd8b0e507fb0f6302a1df6_30631995].md",
+          "key": "how-black-hair-care-grew-black-power",
+          "show": "Planet Money",
+          "title": "How Black hair care grew Black power",
+          "url": "/wiki/sources/how-black-hair-care-grew-black-power/"
+        },
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/concepts/foundercontrol/"
+    },
     "FounderDelegationDiscipline": {
       "episode_count": 13,
       "show_count": 4,
@@ -123513,9 +123571,9 @@
       "url": "/wiki/concepts/founderresilience/"
     },
     "FounderRestartAfterFailure": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "Bogg Bag： Kim Vaccarella. The $100 Million Business She Almost Abandoned [e1aadd32-1dc4-43fb-b654-32148b3f6cee].md",
@@ -123523,9 +123581,16 @@
           "show": "How I Built This with Guy Raz",
           "title": "Bogg Bag: Kim Vaccarella. The $100 Million Business She Almost Abandoned",
           "url": "/wiki/sources/bogg-bag-kim-vaccarella-the-100-million-business-she-almost-abandoned-e1aadd32-1dc4-43fb-b654-32148b3f6cee/"
+        },
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
         }
       ],
-      "updated": "2026-09-07",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/founderrestartafterfailure/"
     },
     "FounderRiskCalibration": {
@@ -123637,9 +123702,9 @@
       "url": "/wiki/concepts/founderuniquevaluepreservation/"
     },
     "FounderWorkBoundaries": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 3,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "EP119 对话刘可凡：用 try-catch-finally，给独立做产品的内耗写个处理流程 🐛 [ludjc3AB_JBwpCI6TPAAjTFfsBLx].md",
@@ -123668,9 +123733,16 @@
           "show": "How I Built This with Guy Raz",
           "title": "Airbnb CEO Brian Chesky: \"I Was a Great Founder and a Terrible CEO\"",
           "url": "/wiki/sources/airbnb-ceo-brian-chesky-i-was-a-great-founder-and-a-terrible-ceo-vmp9745758647/"
+        },
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
         }
       ],
-      "updated": "2026-11-02",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/founderworkboundaries/"
     },
     "FoundingCommanderSuspicionManagement": {
@@ -186441,6 +186513,38 @@
       ],
       "updated": "2026-12-02",
       "url": "/wiki/entities/kathleenburk/"
+    },
+    "KathleenKing": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/kathleenking/"
+    },
+    "KathleensBakeShop": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/kathleensbakeshop/"
     },
     "KathrineSwitzer": {
       "episode_count": 1,
@@ -325965,6 +326069,22 @@
       ],
       "updated": "2026-09-06",
       "url": "/wiki/entities/tatewalker/"
+    },
+    "TatesBakeShop": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "VMP8553671103 [VMP8553671103].md",
+          "key": "vmp8553671103-vmp8553671103",
+          "show": "How I Built This with Guy Raz",
+          "title": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+          "url": "/wiki/sources/vmp8553671103-vmp8553671103/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/tatesbakeshop/"
     },
     "Tawantinsuyu": {
       "episode_count": 1,

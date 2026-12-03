@@ -5,7 +5,7 @@ description: "Markets, finance, investing, trade, companies, entrepreneurship, a
 outputs: ["html"]
 topic_page: true
 topic_key: "economics"
-topic_total_pages: 2450
+topic_total_pages: 2451
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -4796,6 +4796,9 @@ topic_entities:
   - key: "KathleenClaussen"
     title: "Kathleen Claussen"
     url: "/wiki/entities/kathleenclaussen/"
+  - key: "KathleenKing"
+    title: "Kathleen King"
+    url: "/wiki/entities/kathleenking/"
   - key: "KeithGill"
     title: "Keith Gill"
     url: "/wiki/entities/keithgill/"

@@ -44588,3 +44588,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)
+
+Added an archival [[HowIBuiltThis]] interview with [[KathleenKing|Kathleen King]] on building [[KathleensBakeShop|Kathleen’s Bake Shop]], losing control to two aligned one-third partners, and rebuilding [[TatesBakeShop|Tate’s Bake Shop]]. Created canonical pages for King and both companies, migrated [[FounderControl]] to synthesis-v1, and resynthesized [[FounderRestartAfterFailure]] and [[FounderWorkBoundaries]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: ownership percentages cannot be interpreted one holder at a time; two aligned one-third partners formed a controlling bloc that could dismiss King while deferred payment and debt exposure remained unresolved. Tate’s became a capability-led restart built from retained craft, property, employees, vendor trust, community support, margin analysis, scenario forecasts, staged distribution, professional advice, and an explicit exit plan. The reported $500 million outcome does not settle whether the extreme early workload was worth it because later wealth cannot recover surrendered time.
+
+No settled contradiction was adopted. The source strengthens the boundary between governed delegation and blind transfer of control, and expands founder restart from renewed product demand to a successor company built from capabilities that survive loss of the original vehicle. Debt, ownership, revenue, growth, transaction, media-recognition, and causal claims remain source-scoped because the supplied file is a structured retrospective rather than a transcript, governing document, court record, audited statement, buyer material, or multi-party reconstruction. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,338 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.
