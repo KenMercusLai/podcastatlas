@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "d"
-wiki_total_pages: 14981
+wiki_total_pages: 14984
 wiki_pages:
   - key: "DictionaryOfTheEnglishLanguage"
     title: "A Dictionary of the English Language"
@@ -302,6 +302,9 @@ wiki_pages:
   - key: "Dashengkui"
     title: "Dashengkui / 大盛魁"
     url: "/wiki/entities/dashengkui/"
+  - key: "DataCenterValley"
+    title: "Data Center Valley"
+    url: "/wiki/entities/datacentervalley/"
   - key: "DataReady"
     title: "Data Ready"
     url: "/wiki/entities/dataready/"

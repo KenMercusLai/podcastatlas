@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "k"
-wiki_total_pages: 14981
+wiki_total_pages: 14984
 wiki_pages:
   - key: "KumagayaSixMurders2015"
     title: "2015 Kumagaya Six Murders / 2015年熊谷六人遇害事件"
@@ -281,6 +281,9 @@ wiki_pages:
   - key: "KayleeRobbins"
     title: "Kaylee Robbins"
     url: "/wiki/entities/kayleerobbins/"
+  - key: "Kazakhstan"
+    title: "Kazakhstan"
+    url: "/wiki/entities/kazakhstan/"
   - key: "Kearney"
     title: "Kearney"
     url: "/wiki/entities/kearney/"

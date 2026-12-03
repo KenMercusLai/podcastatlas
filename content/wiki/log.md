@@ -44653,3 +44653,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | Steppe ahead: Kazakhstan’s AI push
+
+Added an [[EconomistPodcasts]] episode spanning [[Kazakhstan]]'s industrial physical-AI ambitions, a reported turn in rich-country generational economic advantage, and [[Pirarucu]]'s move into high-end Colombian cuisine. Created qualified profiles for Kazakhstan, [[DataCenterValley]], and pirarucu, plus [[IndustrialPhysicalAIStrategy]], [[GenerationalEconomicRebalancing]], and [[CulinaryDemandConservation]].
+
+Core synthesis: industrial assets can give physical AI real deployment settings, but Kazakhstan's strategy remains bounded by foreign chip licences, electricity shortages, coal dependence, project execution, and limited public scrutiny. Younger cohorts may be improving relative to older cohorts through labor markets, policy, inflation, and asset trends, but a turning gap is not a closed gap and cohort averages conceal substantial differences. Culinary demand may finance fish protection or farming only when traceability, enforcement, wild-stock management, and viable aquaculture prevent higher prices from intensifying extraction.
+
+No settled contradiction was adopted. The episode qualifies, rather than simply rejects, narratives of expanding older-generation privilege. Its compute project, generational trend, and conservation claims remain source-scoped because the supplied file is a structured summary rather than project documentation, underlying demographic research, stock assessments, or measured conservation outcomes. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,342 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

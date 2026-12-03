@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Steppe ahead: Kazakhstan’s AI push](sources/3c09ab71a6e50683da59e431f816ceb9-3c09ab71a6e50683da59e431f816ceb9mp3aid6b1148b5999d920bf349f764chid-d556eb54-6160-4-282.md) — Economist Podcasts on Kazakhstan's coal- and chip-constrained physical-AI push, qualified generational economic rebalancing, and the conditional conservation case for gourmet pirarucu demand.
 - [Can AI help people find love?](sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128.md) — Marketplace Tech and Rana el Kaliouby on conversational AI matchmaking, Overtone, consent and availability limits, breakup reflection, rumination, and AI as connector rather than relationship substitute.
 - [FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578.md) — Tomorrow Today interview on theatre, auditions, television as intensive acting practice, role-fit rejection, routine, hospitality, service, AI likeness risk, and digital attention.
 - [Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)](sources/vmp8553671103-vmp8553671103.md) — How I Built This traces Kathleen King from farm-stand cookies through loss of control at Kathleen’s Bake Shop to Tate’s margin-focused, forecast-led restart and reported $500 million acquisition.
@@ -20567,6 +20568,10 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Tate’s Bake Shop](entities/TatesBakeShop.md) — Cookie company designed around product focus, financial forecasting, staged distribution, and a planned founder exit.
 - [Kathleen’s Bake Shop](entities/KathleensBakeShop.md) — King’s first bakery, whose aligned-partner control failure and concentrated workload became the negative template for Tate’s.
 
+- [Kazakhstan](entities/Kazakhstan.md) — Central Asian country pursuing industrial physical AI and compute exports under grid, coal, foreign-technology, and accountability constraints.
+- [Data Center Valley](entities/DataCenterValley.md) — Planned Kazakhstan AI-compute cluster whose one-gigawatt ambition remains conditional on chips, licences, power, and demand.
+- [Pirarucu](entities/Pirarucu.md) — Amazonian freshwater fish joining Colombian fine dining to unresolved wild-stock and aquaculture constraints.
+
 ## Concepts
 - [Niche Market Portfolio](concepts/NicheMarketPortfolio.md) — Strategy that combines many limited specialist markets through shared technology, users, operations, channels, and acquisitions.
 - [Insurance Float](concepts/InsuranceFloat.md) — Premium capital held before claims are paid, creating investable timing value alongside continuing insurance obligations.
@@ -32602,5 +32607,9 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Company Brain](concepts/CompanyBrain.md) — Governed, retrievable representation of company procedures, decisions, goals, policies, issues, commitments, and history.
 - [Governed Decision Records](concepts/GovernedDecisionRecords.md) — Organizational decisions preserved with provenance, authority, rationale, supersession, permissions, and outcomes.
 - [Bottom-Up AI Experimentation](concepts/BottomUpAIExperimentation.md) — Employee-led testing of bounded AI workflows before useful prototypes are promoted into shared systems.
+
+- [Industrial Physical-AI Strategy](concepts/IndustrialPhysicalAIStrategy.md) — National strategy linking industrial sites, logistics, public services, compute, energy, and governance for physical-AI deployment.
+- [Generational Economic Rebalancing](concepts/GenerationalEconomicRebalancing.md) — Change in relative age-group income, wealth, public support, and opportunity that does not imply completed equality.
+- [Culinary Demand for Conservation](concepts/CulinaryDemandConservation.md) — Conditional pathway from premium food demand to protection or farming, bounded by supply governance and overharvest risk.
 
 ## Syntheses

@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3994
+topic_total_pages: 3996
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -3139,6 +3139,9 @@ topic_concepts:
   - key: "IndustrialInspectionRobotics"
     title: "Industrial Inspection Robotics"
     url: "/wiki/concepts/industrialinspectionrobotics/"
+  - key: "IndustrialPhysicalAIStrategy"
+    title: "Industrial Physical-AI Strategy"
+    url: "/wiki/concepts/industrialphysicalaistrategy/"
   - key: "IndustrialGradeFilmModels"
     title: "Industrial-Grade Film Models"
     url: "/wiki/concepts/industrialgradefilmmodels/"
@@ -7376,6 +7379,9 @@ topic_entities:
   - key: "KateMoran"
     title: "Kate Moran"
     url: "/wiki/entities/katemoran/"
+  - key: "Kazakhstan"
+    title: "Kazakhstan"
+    url: "/wiki/entities/kazakhstan/"
   - key: "KeithZhai"
     title: "Keith Zhai"
     url: "/wiki/entities/keithzhai/"

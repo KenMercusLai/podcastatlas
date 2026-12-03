@@ -52280,6 +52280,13 @@
       "url": "/topics/technology/"
     }
   ],
+  "IndustrialPhysicalAIStrategy": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
+    }
+  ],
   "IndustrialRevolution": [
     {
       "key": "science",
@@ -57161,6 +57168,13 @@
       "key": "science",
       "label": "Science",
       "url": "/topics/science/"
+    }
+  ],
+  "Kazakhstan": [
+    {
+      "key": "technology",
+      "label": "Technology",
+      "url": "/topics/technology/"
     }
   ],
   "KeikoGazeFilm": [

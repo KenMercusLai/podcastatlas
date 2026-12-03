@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "p"
-wiki_total_pages: 14981
+wiki_total_pages: 14984
 wiki_pages:
   - key: "PearlHarborAttack"
     title: "Attack on Pearl Harbor"
@@ -809,6 +809,9 @@ wiki_pages:
   - key: "PiotrZilevsky"
     title: "Piotr Zilevsky"
     url: "/wiki/entities/piotrzilevsky/"
+  - key: "Pirarucu"
+    title: "Pirarucu"
+    url: "/wiki/entities/pirarucu/"
   - key: "PirateWires"
     title: "Pirate Wires"
     url: "/wiki/entities/piratewires/"
