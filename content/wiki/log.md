@@ -44604,3 +44604,19 @@ Changed-page wikilinks, canonical index coverage, source inventories, identities
 ## [2026-12-03] lint | Wiki health check
 
 Ran lint. See lint-report.md for details.
+
+## [2026-12-03] ingest | Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin
+
+Added a [[HubermanLab]] Essentials conversation with [[AndyGalpin]] and [[AndrewHuberman]] on exercise snacks, short maximal intervals, maximal-aerobic work, steady-state endurance, respiratory fatigue, and event-specific programming. Resynthesized [[EnduranceTrainingModalities]], [[ExerciseSnacks]], [[BreathingGearsCO2Tolerance]], and [[AndyGalpin]] from their complete preserved evidence inventories before appending the new source once.
+
+Core synthesis: endurance is a portfolio of distinct but overlapping capacities. Brief distributed efforts can lower time barriers; high-intensity work needs familiar low-eccentric-risk movements and enough recovery to preserve output; maximal-aerobic work occupies a longer continuous range; and steady-state training supplies sustained movement and tissue exposure. General programs can combine all three, while event preparation should devote most work to target-specific moderate practice and use speed and maximal-aerobic sessions as support. Major postural or technical breakdown remains a stop signal rather than a test of willpower.
+
+No settled contradiction was adopted. This Essentials release condenses the earlier full Galpin endurance conversation and is not independent confirmation. Its interval ratios, weekly doses, progression rates, heart-rate frequency, event-allocation percentages, cardiorespiratory and cognitive outcomes, mortality association, and respiratory-training claims remain source-scoped because the supplied file is a structured summary rather than a transcript, study report, or individualized assessment. The automatic `wiki/overview.md` was read for context and not manually rewritten under the downstream-synthesis hard boundary.
+
+Downstream synthesis found no dirty controlled topic and global compaction was not due. The renderer refreshed corpus counts to 5,339 episodes and sources while preserving 812 overview paragraphs across nine topics.
+
+Changed-page wikilinks, canonical index coverage, source inventories, identities, synthesis-v1 structure, whitespace, health, derived synthesis, and publish validation passed. The corpus-wide link scan still reports 66 pre-existing broken wikilinks outside this ingest's changed pages.
+
+## [2026-12-03] lint | Wiki health check
+
+Ran lint. See lint-report.md for details.

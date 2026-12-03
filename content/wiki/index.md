@@ -5473,6 +5473,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Can you tell the difference between human- and AI-written fiction?](sources/tech-20261202-1202-mp-tech-pod-128-tech-20261202-1202-mp-tech-pod-128.md) — Marketplace Tech on AI-story preference, perceived human authorship, disclosure ethics, and preliminary detection effects from AI familiarity.
 
 - [EP 55: The Company Brain: Why AI Fails Without the Knowledge Your Team Never Wrote Down | Stephen Whitten](sources/ep-55-the-company-brain-why-ai-fails-without-the-knowledge-your-team-never-wrote-down.md) — Data Science With Sam interview on governed company knowledge, versioned decisions, graph retrieval, permissions, and bottom-up AI experimentation.
+- [Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin](sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508.md) — Huberman Lab Essentials episode on exercise snacks, safe maximal intervals, maximal-aerobic work, steady-state endurance, respiratory recovery, and event-specific allocation.
 
 ## Entities
 - [Dodo](entities/Dodo.md) — Extinct Mauritian pigeon whose island adaptations became vulnerable under hunting and introduced-species disruption.

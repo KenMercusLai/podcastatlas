@@ -20975,9 +20975,9 @@
       "url": "/wiki/entities/andyburnham/"
     },
     "AndyGalpin": {
-      "episode_count": 10,
+      "episode_count": 11,
       "show_count": 1,
-      "source_note_count": 10,
+      "source_note_count": 11,
       "sources": [
         {
           "episode_file": "SCIM5641095924 [SCIM5641095924].md",
@@ -21048,9 +21048,16 @@
           "show": "Huberman Lab",
           "title": "Essentials: How to Build Strength, Muscle Size & Endurance | Dr. Andy Galpin",
           "url": "/wiki/sources/essentials-how-to-build-strength-muscle-size-endurance-dr-andy-galpin-scim9369885937/"
+        },
+        {
+          "episode_file": "SCIM4573943508 [SCIM4573943508].md",
+          "key": "essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508",
+          "show": "Huberman Lab",
+          "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+          "url": "/wiki/sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508/"
         }
       ],
-      "updated": "2026-10-04",
+      "updated": "2026-12-03",
       "url": "/wiki/entities/andygalpin/"
     },
     "AndyPettitte": {
@@ -42064,9 +42071,9 @@
       "url": "/wiki/concepts/breathfulpresence/"
     },
     "BreathingGearsCO2Tolerance": {
-      "episode_count": 2,
+      "episode_count": 3,
       "show_count": 1,
-      "source_note_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "SCIM1818614492 [SCIM1818614492].md",
@@ -42081,9 +42088,16 @@
           "show": "Huberman Lab",
           "title": "How to Build Endurance in Your Brain & Body",
           "url": "/wiki/sources/scim8024795061-scim8024795061/"
+        },
+        {
+          "episode_file": "SCIM4573943508 [SCIM4573943508].md",
+          "key": "essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508",
+          "show": "Huberman Lab",
+          "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+          "url": "/wiki/sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508/"
         }
       ],
-      "updated": "2026-10-03",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/breathinggearsco2tolerance/"
     },
     "BrendaSmithGeorgetown": {
@@ -105397,9 +105411,9 @@
       "url": "/wiki/concepts/enduranceeffortpersistence/"
     },
     "EnduranceTrainingModalities": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 1,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "SCIM1120276865 [SCIM1120276865].md",
@@ -105428,9 +105442,16 @@
           "show": "Huberman Lab",
           "title": "How to Build Endurance in Your Brain & Body",
           "url": "/wiki/sources/scim8024795061-scim8024795061/"
+        },
+        {
+          "episode_file": "SCIM4573943508 [SCIM4573943508].md",
+          "key": "essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508",
+          "show": "Huberman Lab",
+          "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+          "url": "/wiki/sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508/"
         }
       ],
-      "updated": "2026-10-03",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/endurancetrainingmodalities/"
     },
     "EnergyAbundanceClimateStrategy": {
@@ -110834,9 +110855,9 @@
       "url": "/wiki/concepts/exerciseselfmasteryforprocrastination/"
     },
     "ExerciseSnacks": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 1,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "SCIM7037527631 [SCIM7037527631].md",
@@ -110865,9 +110886,16 @@
           "show": "Huberman Lab",
           "title": "How to Use Exercise to Improve Your Brain’s Health, Longevity & Performance",
           "url": "/wiki/sources/how-to-use-exercise-to-improve-your-brains-health-longevity-performance-scim5355702949/"
+        },
+        {
+          "episode_file": "SCIM4573943508 [SCIM4573943508].md",
+          "key": "essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508",
+          "show": "Huberman Lab",
+          "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+          "url": "/wiki/sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508/"
         }
       ],
-      "updated": "2026-10-11",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/exercisesnacks/"
     },
     "ExerciseSpecificBrainAdaptation": {
