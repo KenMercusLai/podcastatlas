@@ -1193,9 +1193,9 @@
       "url": "/wiki/concepts/aiasbrandmirror/"
     },
     "AIAsPersonalMirror": {
-      "episode_count": 2,
+      "episode_count": 3,
       "show_count": 2,
-      "source_note_count": 2,
+      "source_note_count": 3,
       "sources": [
         {
           "episode_file": "tech_20261026_1026_MP_TECH_pod_128 [tech_20261026_1026_MP_TECH_pod_128].md",
@@ -1210,9 +1210,16 @@
           "show": "知行小酒馆",
           "title": "E257 对话少楠：明明 AI 有问必答，我怎么还总是信息焦虑？",
           "url": "/wiki/sources/lgvsxbt7tstj2vhxupcrxnrf3g4v-lgvsxbt7tstj2vhxupcrxnrf3g4v/"
+        },
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-11-06",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/aiaspersonalmirror/"
     },
     "AIAsTutor": {
@@ -4608,9 +4615,9 @@
       "url": "/wiki/concepts/aihowhumanwhyboundary/"
     },
     "AIHumanHybridMatchmaking": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "tech_20261021_1021_MP_TECH_pod_128 [tech_20261021_1021_MP_TECH_pod_128].md",
@@ -4618,9 +4625,16 @@
           "show": "Marketplace Tech",
           "title": "Bumble didn't find its match on the stock market",
           "url": "/wiki/sources/tech-20261021-1021-mp-tech-pod-128-tech-20261021-1021-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-10-21",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/aihumanhybridmatchmaking/"
     },
     "AIIPOValuation": {
@@ -81440,9 +81454,9 @@
       "url": "/wiki/entities/databricksgenie/"
     },
     "DatingAppMarketplaceDynamics": {
-      "episode_count": 4,
+      "episode_count": 5,
       "show_count": 3,
-      "source_note_count": 4,
+      "source_note_count": 5,
       "sources": [
         {
           "episode_file": "SCIM9984287085 [SCIM9984287085].md",
@@ -81471,9 +81485,16 @@
           "show": "无时差研究所",
           "title": "EP88-年轻一代丧失的X生活",
           "url": "/wiki/sources/ep88-nianqing-yidai-sangshi-de-x-shenghuo-wkgo1v5-2scd6kefbtupxkbpxv0223/"
+        },
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/datingappmarketplacedynamics/"
     },
     "DatingPlatformGrowthConstraint": {
@@ -185173,6 +185194,22 @@
       "updated": "2026-10-29",
       "url": "/wiki/entities/justinkittredge/"
     },
+    "JustinMcLeod": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/justinmcleod/"
+    },
     "JustinRichmond": {
       "episode_count": 1,
       "show_count": 1,
@@ -251222,6 +251259,22 @@
       "updated": "2026-09-08",
       "url": "/wiki/concepts/overseaswarehouseinventoryrisk/"
     },
+    "Overtone": {
+      "episode_count": 1,
+      "show_count": 1,
+      "source_note_count": 1,
+      "sources": [
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
+        }
+      ],
+      "updated": "2026-12-03",
+      "url": "/wiki/entities/overtone/"
+    },
     "OvertureSupersonicAirliner": {
       "episode_count": 3,
       "show_count": 2,
@@ -277950,9 +278003,9 @@
       "url": "/wiki/entities/rameshsharma/"
     },
     "RanaElKaliouby": {
-      "episode_count": 1,
+      "episode_count": 2,
       "show_count": 1,
-      "source_note_count": 1,
+      "source_note_count": 2,
       "sources": [
         {
           "episode_file": "tech_20260921_0921_MP_TECH_pod_128 [tech_20260921_0921_MP_TECH_pod_128].md",
@@ -277960,9 +278013,16 @@
           "show": "Marketplace Tech",
           "title": "How attitudes toward AI differ across generations",
           "url": "/wiki/sources/tech-20260921-0921-mp-tech-pod-128-tech-20260921-0921-mp-tech-pod-128/"
+        },
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-10-04",
+      "updated": "2026-12-03",
       "url": "/wiki/entities/ranaelkaliouby/"
     },
     "RanaMitter": {
@@ -292132,9 +292192,9 @@
       "url": "/wiki/concepts/rulerwillaslaw/"
     },
     "RuminationVsReflection": {
-      "episode_count": 6,
-      "show_count": 5,
-      "source_note_count": 6,
+      "episode_count": 7,
+      "show_count": 6,
+      "source_note_count": 7,
       "sources": [
         {
           "episode_file": "132.当过度思考的打工人遇上低欲望的时代 [luAQsWjQEZBAkxDRcsHifxI0eRmO].md",
@@ -292177,9 +292237,16 @@
           "show": "Hidden Brain",
           "title": "You 2.0: Regrets, I Have a Few...",
           "url": "/wiki/sources/default-mp3-ywr3ahjkcgo-e3af8fff4431a2e0de997f372a273cac-28609793-default-mp3-ywr3ahjkcgo-e3af8fff4431a2e0de997f372a273cac-28609793/"
+        },
+        {
+          "episode_file": "tech_20261203_1203_MP_TECH_pod_128 [tech_20261203_1203_MP_TECH_pod_128].md",
+          "key": "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128",
+          "show": "Marketplace Tech",
+          "title": "Can AI help people find love?",
+          "url": "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-03",
       "url": "/wiki/concepts/ruminationvsreflection/"
     },
     "Ruminawi": {

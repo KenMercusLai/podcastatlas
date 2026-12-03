@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "o"
-wiki_total_pages: 14979
+wiki_total_pages: 14981
 wiki_pages:
   - key: "OneX"
     title: "1X"
@@ -482,6 +482,9 @@ wiki_pages:
   - key: "OverStory"
     title: "OverStory"
     url: "/wiki/entities/overstory/"
+  - key: "Overtone"
+    title: "Overtone"
+    url: "/wiki/entities/overtone/"
   - key: "OvertureSupersonicAirliner"
     title: "Overture Supersonic Airliner"
     url: "/wiki/entities/overturesupersonicairliner/"

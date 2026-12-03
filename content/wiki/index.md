@@ -6,6 +6,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Can AI help people find love?](sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128.md) — Marketplace Tech and Rana el Kaliouby on conversational AI matchmaking, Overtone, consent and availability limits, breakup reflection, rumination, and AI as connector rather than relationship substitute.
 - [FAME, STRUGGLE & THE FUTURE OF ACTING | Chaitannya Chaudhry & Simple Kaul x Shekhar Natarajan](sources/default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578-default-mp3-ywr3ahjkcgo-98fca4500c7da2ef006992c773d4530b-119760578.md) — Tomorrow Today interview on theatre, auditions, television as intensive acting practice, role-fit rejection, routine, hospitality, service, AI likeness risk, and digital attention.
 - [Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)](sources/vmp8553671103-vmp8553671103.md) — How I Built This traces Kathleen King from farm-stand cookies through loss of control at Kathleen’s Bake Shop to Tate’s margin-focused, forecast-led restart and reported $500 million acquisition.
 - [728. Age of Extinction: The Strangest Creature of All Time (Part 2)](sources/728-age-of-extinction-the-strangest-creature-of-all-time-part-2-glt3945549370.md) — The Rest Is History reconstructs the dodo as a successful Mauritian island pigeon and traces how hunting, introduced species, art, literature, and Victorian adaptation rhetoric shaped its extinction and reputation.
@@ -5477,6 +5478,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin](sources/essentials-how-to-build-physical-fitness-endurance-dr-andy-galpin-scim4573943508.md) — Huberman Lab Essentials episode on exercise snacks, safe maximal intervals, maximal-aerobic work, steady-state endurance, respiratory recovery, and event-specific allocation.
 
 ## Entities
+- [Overtone](entities/Overtone.md) — Early voice-AI matchmaking company described as building deeper profiles and presenting one prospective match at a time.
+- [Justin McLeod](entities/JustinMcLeod.md) — Dating-technology founder identified by the source with Hinge and Overtone.
 - [Dodo](entities/Dodo.md) — Extinct Mauritian pigeon whose island adaptations became vulnerable under hunting and introduced-species disruption.
 - [Mauritius](entities/Mauritius.md) — Volcanic Indian Ocean island whose isolation shaped the dodo and whose colonial route use transformed its ecology.
 - [Roelant Savery](entities/RoelantSavery.md) — Painter whose influential 1626 dodo image helped define the species' later visual stereotype.
@@ -7722,7 +7725,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Brian Rudolph](entities/BrianRudolph.md) — Banza co-founder combining personal product fit, opportunity seeking, manufacturing persistence, and later crisis-response revision.
 - [Scott Rudolph](entities/ScottRudolph.md) — Banza co-founder and Brian Rudolph's early adviser and operating partner.
 - [Chris Thompson](entities/ChrisThompson.md) — Gastroenterologist and interventional-endoscopy guest connecting digestive physiology, microbiome support, metabolic risk, and mechanism-matched obesity treatment.
-- [Rana el Kaliouby](entities/RanaElKaliouby.md) — AI scientist and investor advocating task-specific judgment, critical experimentation, and human-connection boundaries.
+- [Rana el Kaliouby](entities/RanaElKaliouby.md) — AI scientist and investor exploring critical AI literacy, archival access, conversational matchmaking, reflective use, and human-connection boundaries.
 - [Tarath](entities/Tarath.md) — AI archival project using historical context to improve access to difficult Arabic documents.
 - [Naveen Rao](entities/NaveenRao.md) — AI-hardware entrepreneur connecting neuroscience, chips, infrastructure, and physical dynamical computing.
 - [Unconventional AI](entities/UnconventionalAI.md) — Company developing coupled-oscillator hardware and a rack-scale AI product roadmap.
@@ -21478,7 +21481,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Historical Contingency in Life Narrative / 人生叙事中的历史偶然性](concepts/HistoricalContingencyInLifeNarrative.md) — 公共事件改变私人行动条件，却不被简化为单一决定性原因的叙事框架。
 - [Art–Family Tradeoff / 艺术创作与家庭代价](concepts/ArtFamilyTradeoff.md) — 在创作、照护、亲密、性别规范与公共成就之间承认真实机会成本而不做单一排名。
 - [Story Without a Lesson / 不必成为教训的故事](concepts/StoryWithoutLesson.md) — 允许故事以体验、陪伴、歧义和持续解释产生价值，而不必收束为一条可提取教训。
-- [AI as a Personal Mirror](concepts/AIAsPersonalMirror.md) — Selective reflection and amplification of accumulated user context into a personal narrative or pattern account.
+- [AI as a Personal Mirror](concepts/AIAsPersonalMirror.md) — Selective reflection of accumulated user context, useful for pattern recognition but bounded by privacy, rumination, and human revision.
 - [Synthetic Younger-Self Reflection](concepts/SyntheticYoungerSelfReflection.md) — Autobiographical AI practice using earlier personal records to model a constrained, interpretive dialogue with a past self.
 - [Flexible Motivational Portfolio](concepts/FlexibleMotivationalPortfolio.md) — Resilience model that deliberately switches among commitment, affiliation, anger, gratitude, enjoyment, service, and meaning as their potency changes.
 - [Delegated Endurance Stop Rules](concepts/DelegatedEnduranceStopRules.md) — Advance authority for trusted crew or medical decision-makers to stop an effort when persistence makes self-assessment unsafe.
@@ -28709,7 +28712,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Relationship Need Diversification / 关系需求分散](concepts/RelationshipNeedDiversification.md) — Practice of distributing companionship, interests, social support, and emotional needs across partners, friends, and communities instead of overloading one romantic tie.
 - [Sincerity As Relationship Trust / 真诚作为亲密关系信任](concepts/SincerityAsRelationshipTrust.md) — Everyday intimate trust built through truthful speech, received honesty, and low avoidable uncertainty.
 - [Idiosyncratic Attraction](concepts/IdiosyncraticAttraction.md) — Relationship-science frame where attraction becomes pair-specific through repeated interaction rather than only broad desirability ranking.
-- [Dating-App Marketplace Dynamics](concepts/DatingAppMarketplaceDynamics.md) — Dating-app selection pattern where profiles, swipes, filters, and first impressions concentrate romantic attention.
+- [Dating-App Marketplace Dynamics](concepts/DatingAppMarketplaceDynamics.md) — Profile, swipe, filter, and AI-curation dynamics that shape discovery without settling compatibility or relationship development.
 - [Repeated-Contact Dating](concepts/RepeatedContactDating.md) — Dating strategy using recurring groups and shared activities to reveal behavior and let attraction accumulate.
 - [Perceived Similarity In Relationships](concepts/PerceivedSimilarityInRelationships.md) — Felt commonality between partners, distinguished from measured trait similarity as a predictor of attraction.
 - [Shared Relationship Narrative](concepts/SharedRelationshipNarrative.md) — Couple-level story world built from in-jokes, private moments, partner perception, and life-history meaning.
@@ -30872,7 +30875,7 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Knowing Enough](concepts/KnowingEnough.md) — Restraint practice for defining when more revenue, products, trading, achievement, or status no longer serves trust, relationships, or life.
 - [Benfen / 本分](concepts/Benfen.md) — Practice of doing what should be done after stripping away pressure, temptation, ego, and external scoring.
 - [As It Is Practice / 如其所是](concepts/AsItIsPractice.md) — Seeing and acting within the situation as it is, with proportionate agency rather than ego-driven interpretation.
-- [Rumination Vs Reflection](concepts/RuminationVsReflection.md) — Functional distinction between intrusive repetition and thought that revises understanding or enables action.
+- [Rumination Vs Reflection](concepts/RuminationVsReflection.md) — Functional distinction between intrusive repetition and thought that revises understanding or enables action, including personalized AI use.
 - [Open Source Infrastructure Trust](concepts/OpenSourceInfrastructureTrust.md) — Trust pattern where infrastructure users rely on visible source, documentation, roadmap, process, issue history, and technical direction rather than code release alone.
 - [Database Cloud Service Commercialization](concepts/DatabaseCloudServiceCommercialization.md) — Open-source database monetization route where managed cloud service sells operational reliability without undermining community trust.
 - [Founder-Led Software Globalization](concepts/FounderLedSoftwareGlobalization.md) — Globalization pattern where founders move presence, language, documentation, hiring, sales, and organization into the target software market.
@@ -32364,7 +32367,7 @@ This file is maintained by the LLM. Updated on every ingest.
 
 - [Public-to-Private Strategic Reset](concepts/PublicToPrivateStrategicReset.md) — Ownership transition that can widen the experimentation window while reducing visibility and increasing governance risk.
 - [Dating-Platform Growth Constraint](concepts/DatingPlatformGrowthConstraint.md) — Combined local-liquidity, generational-relevance, scalability, retention, satisfaction, and monetization problem in dating services.
-- [AI–Human Hybrid Matchmaking](concepts/AIHumanHybridMatchmaking.md) — Proposed combination of platform data, algorithmic filtering, and human judgment for selective or premium matching.
+- [AI–Human Hybrid Matchmaking](concepts/AIHumanHybridMatchmaking.md) — AI-supported conversational profiling or filtering bounded by reciprocal consent, availability, human judgment, and real-world handoff.
 
 - [Bank Animal Symbolism / 银行动物象征](concepts/BankAnimalSymbolism.md) — Multi-origin use of lions, bixie, and other animals to express bank authority, stability, cultural identity, and auspicious meaning.
 

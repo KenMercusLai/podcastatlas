@@ -5,7 +5,7 @@ description: "AI, software, infrastructure, computing, robotics, security, chips
 outputs: ["html"]
 topic_page: true
 topic_key: "technology"
-topic_total_pages: 3992
+topic_total_pages: 3994
 topic_concepts:
   - key: "TenXParadox"
     title: "10X Paradox"
@@ -8135,6 +8135,9 @@ topic_entities:
   - key: "Outrank"
     title: "Outrank"
     url: "/wiki/entities/outrank/"
+  - key: "Overtone"
+    title: "Overtone"
+    url: "/wiki/entities/overtone/"
   - key: "Palantir"
     title: "Palantir"
     url: "/wiki/entities/palantir/"
@@ -10395,6 +10398,9 @@ topic_sources:
   - key: "tech-20260825-mp-tech-pod-128-tech-20260825-mp-tech-pod-128"
     title: "California's data and privacy laws aren't being followed"
     url: "/wiki/sources/tech-20260825-mp-tech-pod-128-tech-20260825-mp-tech-pod-128/"
+  - key: "tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128"
+    title: "Can AI help people find love?"
+    url: "/wiki/sources/tech-20261203-1203-mp-tech-pod-128-tech-20261203-1203-mp-tech-pod-128/"
   - key: "default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036"
     title: "CAN AI PRESERVE HUMAN EXPERTISE BEFORE IT DISAPPEARS | DREW HARRIS & DR. ALAN KADISH | SHEKHAR NATARAJAN"
     url: "/wiki/sources/default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036-default-mp3-ywr3ahjkcgo-b2e7195d073c9bba42b0d145c13c1339-51026036/"

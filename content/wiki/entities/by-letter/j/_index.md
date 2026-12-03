@@ -6,7 +6,7 @@ outputs: ["html"]
 wiki_alphabetical: true
 wiki_section: "entities"
 wiki_letter: "j"
-wiki_total_pages: 14979
+wiki_total_pages: 14981
 wiki_pages:
   - key: "JinghuHighSpeedRail"
     title: "Beijing-Shanghai High-Speed Railway / 京沪高铁"
@@ -1700,6 +1700,9 @@ wiki_pages:
   - key: "JustinKittredge"
     title: "Justin Kittredge"
     url: "/wiki/entities/justinkittredge/"
+  - key: "JustinMcLeod"
+    title: "Justin McLeod"
+    url: "/wiki/entities/justinmcleod/"
   - key: "JustinRichmond"
     title: "Justin Richmond"
     url: "/wiki/entities/justinrichmond/"
